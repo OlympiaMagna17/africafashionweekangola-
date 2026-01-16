@@ -1,0 +1,282 @@
+{
+  "metadata": {
+    "title": "Africa Fashion Week Angola",
+    "description": "Celebrando a excelência da moda africana. Afrofuturismo. Outubro 2026, Luanda, Angola."
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "designers": "Designers",
+    "sponsors": "Patrocinadores",
+    "partnerships": "Parcerias",
+    "contact": "Contacto",
+    "back": "Voltar",
+    "organization": "Organização",
+    "menu": "Menu"
+  },
+  "hero": {
+    "logo": "AFWA",
+    "title": "Africa Fashion Week Angola",
+    "theme": "AFROFUTURISMO",
+    "dates": "OUTUBRO 2026",
+    "location": "Luanda, Angola"
+  },
+  "apresentacao": {
+    "label": "Apresentação",
+    "title": "Uma Celebração do Futuro Africano",
+    "paragraph1": "O Africa Fashion Week Angola (AFWA) é um evento que decorrerá na Província de Luanda, Angola, em Outubro de 2026. Sob o tema «Afrofuturismo», a nossa missão é estabelecer o AFWA como uma plataforma global que celebra a moda africana e os talentos excepcionalmente criativos dos designers do continente.",
+    "paragraph2": "Comprometemo-nos a ser pioneiros num empreendimento transformador que evidencia o espírito vibrante de África através da moda. O nosso objetivo é demonstrar a força cultural africana, encantando o público com desfiles, exposições imersivas e um programa abrangente de desenvolvimento empresarial."
+  },
+  "missao": {
+    "label": "Missão",
+    "title": "A Nossa Missão",
+    "description": "No Africa Fashion Week Angola (AFWA), a nossa missão consiste em exibir a rica herança cultural de Angola e de toda a África através do poder transformador da moda. Comprometemo-nos em estabelecer uma plataforma que impulsiona e exalta os designers e estilistas angolanos e africanos, promovendo a inovação, a sustentabilidade e a responsabilidade social.",
+    "quote": "Por meio de experiências imersivas e colaborações estratégicas, ambicionamos capacitar os talentos emergentes, fomentar mudanças positivas e gerar um impacto global que celebre a diversidade, competência, versatilidade e criatividade inerentes ao nosso continente.",
+    "quoteAuthor": "AFWA 2026"
+  },
+  "visao": {
+    "label": "Visão",
+    "title": "A Nossa Visão",
+    "paragraph1": "A nossa visão é estabelecer o Africa Fashion Week Angola (AFWA) como um evento de moda de referência que define novos padrões na indústria, ultrapassando fronteiras e elevando a indústria da moda angolana ao palco internacional.",
+    "paragraph2": "Aspiramos a ser um catalisador de inovação, intercâmbio cultural e desenvolvimento económico. Promovendo a sustentabilidade, a diversidade e a responsabilidade social, vislumbramos um futuro no qual a moda africana não apenas fascina o mundo, mas também se transforma num meio de mudanças positivas e de empoderamento de comunidades em todo o continente.",
+    "stats": {
+      "days": "Dias de Evento",
+      "possibilities": "Possibilidades Criativas",
+      "continent": "Continente Unido"
+    }
+  },
+  "valores": {
+    "label": "Valores Fundamentais",
+    "title": "Os Pilares do AFWA",
+    "creativity": {
+      "title": "Criatividade e Inovação",
+      "description": "Estimulamos a expressão criativa sem limites e a inovação constante, impulsionando os designers a explorar novas fronteiras na moda africana contemporânea."
+    },
+    "culture": {
+      "title": "Celebração Cultural",
+      "description": "Honramos e celebramos a riqueza da herança cultural africana, preservando tradições enquanto as projectamos para o futuro através da linguagem universal da moda."
+    },
+    "sustainability": {
+      "title": "Sustentabilidade",
+      "description": "Promovemos práticas sustentáveis e responsáveis na indústria da moda, conscientes do nosso impacto no ambiente e nas comunidades que servimos."
+    },
+    "empowerment": {
+      "title": "Empoderamento",
+      "description": "Capacitamos talentos emergentes e fomentamos colaborações estratégicas que fortalecem a indústria da moda africana no cenário global."
+    },
+    "philanthropy": {
+      "title": "Filantropia",
+      "description": "A AFWA utiliza a moda como ferramenta de transformação social, colaborando com empresas que partilham os mesmos valores para apoiar causas solidárias e criar oportunidades para quem mais precisa."
+    }
+  },
+  "designers": {
+    "pageTitle": "Designers | Africa Fashion Week Angola",
+    "pageDescription": "Conheça os 20 designers visionários que estão redefinindo a moda africana no AFWA 2026. Alta costura, streetwear, moda sustentável e mais.",
+    "hero": {
+      "label": "AFWA 2026",
+      "title": "Designers",
+      "subtitle": "Conheça os visionários que estão redefinindo a moda africana contemporânea"
+    },
+    "intro": {
+      "textBefore": "Uma seleção curada de 20 designers excepcionais que vão participar do ",
+      "linkText": "Africa Fashion Week Angola 2026",
+      "textAfter": ". Cada um traz uma perspectiva única, fundindo tradição ancestral com inovação contemporânea."
+    },
+    "emptyCard": {
+      "comingSoon": "Em breve",
+      "toConfirm": "Designer a confirmar"
+    }
+  },
+  "sponsors": {
+    "pageTitle": "Patrocinadores | Africa Fashion Week Angola",
+    "pageDescription": "Conheça os 20 patrocinadores visionários que apoiam o AFWA 2026. Marcas que acreditam no poder da moda africana.",
+    "hero": {
+      "label": "AFWA 2026",
+      "title": "Patrocinadores",
+      "subtitle": "As marcas visionárias que tornam possível a celebração da moda africana"
+    },
+    "intro": {
+      "textBefore": "O nosso profundo agradecimento às marcas visionárias que acreditam e investem no ",
+      "linkText": "Africa Fashion Week Angola 2026",
+      "textAfter": ". A vossa confiança transforma sonhos em realidade e impulsiona o futuro da moda africana."
+    },
+    "emptyCard": {
+      "toConfirm": "A confirmar"
+    }
+  },
+  "partnerships": {
+    "pageTitle": "Parcerias | Africa Fashion Week Angola",
+    "pageDescription": "Conheça os parceiros, apoios institucionais e países convidados do AFWA 2026. Uma rede global pela moda africana.",
+    "hero": {
+      "label": "AFWA 2026",
+      "title": "Parcerias / Apoios / Convidados",
+      "subtitle": "Parceiros estratégicos, apoios institucionais e países convidados que se unem para celebrar a excelência da moda africana"
+    },
+    "sections": {
+      "partners": {
+        "label": "Parcerias",
+        "description": "Empresas e organizações que colaboram connosco para tornar o AFWA uma realidade.",
+        "emptyText": "Parceiro a confirmar"
+      },
+      "institutional": {
+        "label": "Apoios Institucionais",
+        "description": "Instituições que reconhecem e apoiam a importância da moda africana.",
+        "emptyText": "Apoio a confirmar"
+      },
+      "hostCountry": {
+        "label": "País Anfitrião",
+        "name": "Angola",
+        "organization": "Organização"
+      },
+      "countries": {
+        "label": "Países Africanos Convidados",
+        "description": "Nações africanas representadas no AFWA 2026, celebrando a diversidade do continente."
+      },
+      "specialGuests": {
+        "label": "Convidados de Exceção",
+        "description": "Países e organizações internacionais que honram o evento com a sua presença."
+      }
+    },
+    "countries": {
+      "za": "África do Sul",
+      "bw": "Botswana",
+      "cv": "Cabo Verde",
+      "ci": "Costa do Marfim",
+      "gh": "Gana",
+      "gw": "Guiné-Bissau",
+      "gq": "Guiné Equatorial",
+      "ls": "Lesotho",
+      "ml": "Mali",
+      "mu": "Maurícias",
+      "mz": "Moçambique",
+      "na": "Namíbia",
+      "ng": "Nigéria",
+      "cd": "R.D. Congo",
+      "st": "São Tomé e Príncipe",
+      "sn": "Senegal",
+      "sz": "Suazilândia",
+      "tz": "Tanzânia",
+      "zm": "Zâmbia",
+      "zw": "Zimbabwe"
+    }
+  },
+  "victoria": {
+    "pageTitle": "Victória Garcia | Africa Fashion Week Angola",
+    "pageDescription": "Conheça Victória Garcia, a empresária visionária que há mais de 20 anos internacionaliza a moda africana com especial comprometimento com a moda angolana.",
+    "header": {
+      "back": "Voltar",
+      "brand": "VICTORIA Models"
+    },
+    "hero": {
+      "label": "Fundadora da Victoria Models",
+      "title": "Victória Garcia",
+      "description": "Uma mulher cuja visão transcende fronteiras e cuja paixão pela moda africana ilumina passerelles em todo o mundo. Há mais de 20 anos a transformar a indústria da moda angolana."
+    },
+    "quote1": "A moda africana não é apenas tecido e cor. É história, é alma, é o pulsar de um continente inteiro.",
+    "visionary": {
+      "label": "A Visionária",
+      "title": "A Primeira Editora de Moda em Angola",
+      "paragraph1": "Empresária, pioneira e força motriz por detrás da Victoria Models, Victória começou a sua jornada como modelo, fez história ao tornar-se a primeira editora de moda em Angola, e hoje dirige uma das agências mais prestigiadas do país.",
+      "paragraph2": "Com um olhar apurado para a beleza e uma determinação inabalável, ela constrói pontes entre culturas, transformando cada desfile numa celebração da herança africana. Através da Victoria Models, organiza eventos que se tornaram referências nacionais."
+    },
+    "legacy": {
+      "label": "Um Legado de Excelência",
+      "title": "Eventos de Referência Nacional",
+      "stats": {
+        "editions": "Edições Huila Fashion",
+        "experience": "Anos de Experiência",
+        "events": "Eventos Nacionais"
+      },
+      "description": "O Huila Fashion, que celebra a elegância do sul angolano; o Benguela Fashion Week, que traz a vibração costeira; e o Miss Angola Namibia, que projecta a beleza angolana além-fronteiras."
+    },
+    "quote2": "Estes eventos são o coração pulsante da nossa indústria. Transformam sonhos em carreiras, ideias em negócios, e talento local em reconhecimento global. Cada passerelle é uma declaração de que Angola não apenas consome moda — nós a criamos, a vivemos e a exportamos.",
+    "impact": {
+      "label": "Impacto e Reconhecimento",
+      "title": "Construindo Carreiras Globais",
+      "paragraph1": "A Victoria Models nasceu pequena mas com grandes ambições. Através dos seus eventos, construiu uma reputação sólida que transcende fronteiras. Hoje, quando agências internacionais procuram modelos angolanos, a Victoria Models é a primeira referência.",
+      "paragraph2": "Os números falam por si: após cada Benguela Fashion Week, regista-se um aumento de 40% nas solicitações de agenciamento. Maria Borges, que hoje desfila para Victoria's Secret, começou na Victoria Models. Sharam Diniz, outro nome internacional, passou por estas passerelles."
+    },
+    "philosophy": {
+      "label": "Filosofia e Identidade",
+      "title": "Arquitectos de Sonhos",
+      "description": "A estratégia da Victoria Models é criar experiências memoráveis, não apenas eventos. Cada evento tem a sua narrativa visual única. É marketing emocional aliado a profissionalismo impecável.",
+      "excellence": {
+        "title": "Excelência",
+        "description": "Compromisso absoluto com a qualidade, elevando cada detalhe ao mais alto padrão internacional."
+      },
+      "authenticity": {
+        "title": "Autenticidade",
+        "description": "Mantendo o equilíbrio perfeito entre aspiração internacional e orgulho africano."
+      },
+      "empowerment": {
+        "title": "Empoderamento",
+        "description": "Curadores de cultura, embaixadores de elegância angolana, transformando talentos em estrelas."
+      }
+    },
+    "perspectives": {
+      "label": "Perspectivas",
+      "title": "Desafios e Oportunidades",
+      "challenges": {
+        "title": "Os Desafios",
+        "description": "O maior desafio é transformar perceções. Muitos ainda veem eventos de moda como superficialidade, quando na verdade são motores económicos e culturais. Há limitações de infraestrutura, o desafio do financiamento, e a necessidade de formar uma nova geração de profissionais."
+      },
+      "opportunities": {
+        "title": "As Oportunidades",
+        "description": "Há um apetite global genuíno por moda africana autêntica. Marcas internacionais procuram a Victoria Models para casting, universidades querem parcerias, investidores veem potencial no sector. O turismo de moda está a emergir."
+      }
+    },
+    "future": {
+      "label": "Perspectivas Futuras",
+      "title": "O Futuro da Moda Angolana",
+      "quote": "Vejo um futuro onde \"Made in Angola\" seja sinónimo de qualidade, criatividade e autenticidade global. Estamos no limiar de uma revolução criativa — uma geração que cresceu em paz, com acesso a tecnologia e educação, pronta para conquistar o mundo.",
+      "paragraph1": "O Africa Fashion Week Angola, com o seu tema «Afrofuturismo», representa esta visão — não é apenas mais um evento, é uma declaração de intenções. O objetivo é que Angola seja reconhecida como um hub criativo essencial.",
+      "paragraph2": "Imagino nossas marcas em Paris, Milão, Nova York — não como curiosidades exóticas, mas como players respeitados. Em 10 anos, prevejo uma indústria madura, sustentável, que emprega milhares e exporta milhões."
+    },
+    "cta": {
+      "invitation": "Victória Garcia convida-o a fazer parte desta jornada extraordinária. Juntos, celebramos a beleza, a criatividade e o espírito indomável de África.",
+      "button": "Descobrir o AFWA 2026"
+    }
+  },
+  "footer": {
+    "logo": "AFWA 2026",
+    "allRightsReserved": "Todos os direitos reservados",
+    "copyright": "Africa Fashion Week Angola",
+    "location": "Luanda, Angola",
+    "by": "por"
+  },
+  "sectionNav": {
+    "home": "Início",
+    "about": "Sobre",
+    "mission": "Missão",
+    "vision": "Visão",
+    "stats": "Números",
+    "values": "Valores",
+    "contact": "Contacto",
+    "navigateTo": "Navegar para"
+  },
+  "contact": {
+    "pageTitle": "Contacto | Africa Fashion Week Angola",
+    "pageDescription": "Entre em contacto com a Africa Fashion Week Angola. Parcerias, colaborações, imprensa e mais.",
+    "hero": {
+      "label": "AFWA 2026",
+      "title": "Contacto"
+    },
+    "intro": {
+      "paragraph1Before": "A ",
+      "paragraph1Highlight": "Africa Fashion Week Angola",
+      "paragraph1After": " está aberta a conexões que inspiram, transformam e elevam a moda africana ao seu lugar de destaque no mundo.",
+      "paragraph2": "Seja para parcerias, colaborações, imprensa ou simplesmente para partilhar a sua visão connosco — teremos todo o prazer em ouvi-lo.",
+      "paragraph3": "Entre em contacto. Vamos criar algo extraordinário juntos."
+    },
+    "info": {
+      "label": "Informações de Contacto",
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "phone": "Telefone"
+    },
+    "social": {
+      "label": "Redes Sociais",
+      "followUs": "Siga-nos nas redes sociais"
+    }
+  }
+}
