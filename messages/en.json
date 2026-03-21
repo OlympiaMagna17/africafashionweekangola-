@@ -85,6 +85,12 @@
     "emptyCard": {
       "comingSoon": "Coming soon",
       "toConfirm": "Designer to be confirmed"
+    },
+    "placeholder": {
+      "title": "Designers – Applications Open",
+      "subtitle": "First names to be revealed soon",
+      "description": "Africa Fashion Week Angola is currently selecting designers for its upcoming edition. Apply to showcase your collection.",
+      "cta": "Apply Now"
     }
   },
   "sponsors": {
@@ -102,6 +108,25 @@
     },
     "emptyCard": {
       "toConfirm": "To be confirmed"
+    },
+    "placeholder": {
+      "title": "Official Partners – Announcement Coming Soon",
+      "description": "We are finalising partnerships with leading brands across multiple sectors. Official sponsor announcements will be made in the coming weeks.",
+      "cta": "Become a Sponsor",
+      "tiers": {
+        "platinum": "Platinum",
+        "gold": "Gold",
+        "silver": "Silver"
+      },
+      "sectors": {
+        "title": "We are looking for partners in",
+        "airlines": "Airlines",
+        "hotels": "Hotels & Hospitality",
+        "textile": "Textile Industry",
+        "cosmetics": "Cosmetics & Beauty",
+        "technology": "Technology & Media",
+        "luxury": "Luxury & Lifestyle"
+      }
     }
   },
   "partnerships": {
@@ -116,12 +141,14 @@
       "partners": {
         "label": "Partnerships",
         "description": "Companies and organisations collaborating with us to make AFWA a reality.",
-        "emptyText": "Partner to be confirmed"
+        "emptyText": "Partner to be confirmed",
+        "placeholder": "Your brand, our stage."
       },
       "institutional": {
         "label": "Institutional Support",
         "description": "Institutions that recognise and support the importance of African fashion.",
-        "emptyText": "Support to be confirmed"
+        "emptyText": "Support to be confirmed",
+        "placeholder": "Your brand, our stage."
       },
       "hostCountry": {
         "label": "Host Country",

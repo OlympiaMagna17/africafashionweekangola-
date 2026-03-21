@@ -85,6 +85,12 @@
     "emptyCard": {
       "comingSoon": "Bientôt",
       "toConfirm": "Designer à confirmer"
+    },
+    "placeholder": {
+      "title": "Designers – Candidatures Ouvertes",
+      "subtitle": "Premiers noms révélés prochainement",
+      "description": "L'Africa Fashion Week Angola sélectionne actuellement des designers pour sa prochaine édition. Postulez pour présenter votre collection.",
+      "cta": "Postuler"
     }
   },
   "sponsors": {
@@ -102,6 +108,25 @@
     },
     "emptyCard": {
       "toConfirm": "À confirmer"
+    },
+    "placeholder": {
+      "title": "Partenaires Officiels – Annonce Prochainement",
+      "description": "Nous finalisons des partenariats avec des marques de premier plan dans de multiples secteurs. Les annonces officielles des sponsors seront faites dans les semaines à venir.",
+      "cta": "Devenir Sponsor",
+      "tiers": {
+        "platinum": "Platine",
+        "gold": "Or",
+        "silver": "Argent"
+      },
+      "sectors": {
+        "title": "Nous recherchons des partenaires dans les domaines",
+        "airlines": "Compagnies Aériennes",
+        "hotels": "Hôtellerie & Hospitalité",
+        "textile": "Industrie Textile",
+        "cosmetics": "Cosmétiques & Beauté",
+        "technology": "Technologie & Médias",
+        "luxury": "Luxe & Lifestyle"
+      }
     }
   },
   "partnerships": {
@@ -116,12 +141,14 @@
       "partners": {
         "label": "Partenariats",
         "description": "Entreprises et organisations qui collaborent avec nous pour faire de l'AFWA une réalité.",
-        "emptyText": "Partenaire à confirmer"
+        "emptyText": "Partenaire à confirmer",
+        "placeholder": "Votre marque, notre scène."
       },
       "institutional": {
         "label": "Soutiens Institutionnels",
         "description": "Institutions qui reconnaissent et soutiennent l'importance de la mode africaine.",
-        "emptyText": "Soutien à confirmer"
+        "emptyText": "Soutien à confirmer",
+        "placeholder": "Votre marque, notre scène."
       },
       "hostCountry": {
         "label": "Pays Hôte",

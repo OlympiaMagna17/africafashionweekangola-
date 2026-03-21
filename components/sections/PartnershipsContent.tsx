@@ -1,3 +1,4 @@
+import { getTranslations } from "next-intl/server";
 import {
   partners,
   institutionalSupport,
@@ -7,7 +8,9 @@ import {
 } from "@/lib/content/partnerships";
 import { PartnerCard } from "@/components/ui/PartnerCard";
 
-export function PartnershipsContent() {
+export async function PartnershipsContent({ locale }: { locale: string }) {
+  const t = await getTranslations({ locale, namespace: "partnerships" });
+
   return (
     <div className="bg-off-white">
       {/* Section 1: Parcerias */}
@@ -30,7 +33,7 @@ export function PartnershipsContent() {
               <PartnerCard
                 key={partner.id}
                 partner={partner}
-                emptyText="Parceiro a confirmar"
+                placeholderText={t("sections.partners.placeholder")}
               />
             ))}
           </div>
@@ -62,7 +65,7 @@ export function PartnershipsContent() {
               <PartnerCard
                 key={partner.id}
                 partner={partner}
-                emptyText="Apoio a confirmar"
+                placeholderText={t("sections.institutional.placeholder")}
               />
             ))}
           </div>

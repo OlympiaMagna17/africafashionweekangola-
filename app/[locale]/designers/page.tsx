@@ -36,13 +36,18 @@ export async function generateMetadata({
   };
 }
 
-export default function DesignersPage() {
+export default async function DesignersPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
     <>
       <InnerHeader />
       <main>
         <DesignersHero />
-        <DesignersGrid />
+        <DesignersGrid locale={locale} />
       </main>
       <Footer />
     </>

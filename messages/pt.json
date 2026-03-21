@@ -85,6 +85,12 @@
     "emptyCard": {
       "comingSoon": "Em breve",
       "toConfirm": "Designer a confirmar"
+    },
+    "placeholder": {
+      "title": "Designers – Candidaturas Abertas",
+      "subtitle": "Primeiros nomes revelados em breve",
+      "description": "O Africa Fashion Week Angola está atualmente a selecionar designers para a sua próxima edição. Candidate-se para apresentar a sua coleção.",
+      "cta": "Candidatar-se"
     }
   },
   "sponsors": {
@@ -102,6 +108,25 @@
     },
     "emptyCard": {
       "toConfirm": "A confirmar"
+    },
+    "placeholder": {
+      "title": "Parceiros Oficiais – Anúncio em Breve",
+      "description": "Estamos a finalizar parcerias com marcas líderes em diversos sectores. Os anúncios oficiais dos patrocinadores serão feitos nas próximas semanas.",
+      "cta": "Torne-se Patrocinador",
+      "tiers": {
+        "platinum": "Platina",
+        "gold": "Ouro",
+        "silver": "Prata"
+      },
+      "sectors": {
+        "title": "Procuramos parceiros nas áreas de",
+        "airlines": "Companhias Aéreas",
+        "hotels": "Hotelaria & Hospitalidade",
+        "textile": "Indústria Têxtil",
+        "cosmetics": "Cosméticos & Beleza",
+        "technology": "Tecnologia & Media",
+        "luxury": "Luxo & Lifestyle"
+      }
     }
   },
   "partnerships": {
@@ -116,12 +141,14 @@
       "partners": {
         "label": "Parcerias",
         "description": "Empresas e organizações que colaboram connosco para tornar o AFWA uma realidade.",
-        "emptyText": "Parceiro a confirmar"
+        "emptyText": "Parceiro a confirmar",
+        "placeholder": "A tua marca, o nosso palco."
       },
       "institutional": {
         "label": "Apoios Institucionais",
         "description": "Instituições que reconhecem e apoiam a importância da moda africana.",
-        "emptyText": "Apoio a confirmar"
+        "emptyText": "Apoio a confirmar",
+        "placeholder": "A tua marca, o nosso palco."
       },
       "hostCountry": {
         "label": "País Anfitrião",

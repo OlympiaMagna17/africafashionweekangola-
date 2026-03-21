@@ -36,13 +36,18 @@ export async function generateMetadata({
   };
 }
 
-export default function PatrocinadoresPage() {
+export default async function PatrocinadoresPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
     <>
       <InnerHeader />
       <main>
         <SponsorsHero />
-        <SponsorsGrid />
+        <SponsorsGrid locale={locale} />
       </main>
       <Footer />
     </>

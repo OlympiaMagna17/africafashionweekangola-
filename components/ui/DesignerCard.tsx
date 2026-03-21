@@ -25,22 +25,18 @@ export function DesignerCard({ designer, index }: DesignerCardProps) {
             fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
           />
+        ) : isEmpty ? (
+          <div className="absolute inset-4 placeholder-block rounded-lg" />
         ) : (
           <div className="absolute inset-0 flex items-center justify-center">
-            {isEmpty ? (
-              <div className="w-16 h-16 rounded-full border-2 border-dashed border-gold/30 flex items-center justify-center">
-                <span className="font-serif text-2xl text-gold/40">?</span>
-              </div>
-            ) : (
-              <div className="w-24 h-24 rounded-full bg-dark/5 flex items-center justify-center">
-                <span className="font-serif text-3xl text-dark/30">
-                  {designer.name!
-                    .split(" ")
-                    .map((n) => n[0])
-                    .join("")}
-                </span>
-              </div>
-            )}
+            <div className="w-24 h-24 rounded-full bg-dark/5 flex items-center justify-center">
+              <span className="font-serif text-3xl text-dark/30">
+                {designer.name!
+                  .split(" ")
+                  .map((n) => n[0])
+                  .join("")}
+              </span>
+            </div>
           </div>
         )}
         {/* Overlay on hover */}
@@ -50,21 +46,12 @@ export function DesignerCard({ designer, index }: DesignerCardProps) {
       {/* Content - Name & Country */}
       <div className="p-5 text-center">
         {isEmpty ? (
-          <>
-            <span className="font-sans text-xs uppercase tracking-[0.2em] text-gold/60 block mb-1">
-              Em breve
-            </span>
-            <p className="font-sans text-sm text-soft/50 italic">
-              Designer a confirmar
-            </p>
-          </>
+          <div className="placeholder-block h-4 w-2/3 mx-auto rounded" />
         ) : (
           <>
-            {/* Name */}
             <h3 className="font-serif text-lg md:text-xl text-dark group-hover:text-gold transition-colors mb-1">
               {designer.name}
             </h3>
-            {/* Country */}
             {designer.country && (
               <span className="font-sans text-sm text-gold tracking-wide">
                 {designer.country}

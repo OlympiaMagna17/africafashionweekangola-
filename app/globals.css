@@ -181,6 +181,11 @@ p, span, a, li {
   box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
 }
 
+/* PLACEHOLDER BLOCKS */
+.placeholder-block {
+  background-color: #e2dfda;
+}
+
 /* SCROLLBAR PERSONALIZADO */
 ::-webkit-scrollbar {
   width: 8px;

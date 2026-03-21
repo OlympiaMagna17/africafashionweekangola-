@@ -36,13 +36,18 @@ export async function generateMetadata({
   };
 }
 
-export default function ParceriasPage() {
+export default async function ParceriasPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
   return (
     <>
       <InnerHeader />
       <main>
         <PartnershipsHero />
-        <PartnershipsContent />
+        <PartnershipsContent locale={locale} />
       </main>
       <Footer />
     </>
