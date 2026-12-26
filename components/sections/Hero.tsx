@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 
 export function Hero() {
   const t = useTranslations("hero");
+  // El año es la última palabra y va en rojo.
+  const dates = t("dates").split(" ");
 
   return (
     <section
@@ -42,8 +44,8 @@ export function Hero() {
 
         {/* Fechas */}
         <p className="font-sans text-base md:text-lg tracking-widest mb-4 text-off-white">
-          {t("dates").split(" ")[0]}{" "}
-          <span className="text-red font-semibold">2026</span>
+          {dates.slice(0, -1).join(" ")}{" "}
+          <span className="text-red font-semibold">{dates.at(-1)}</span>
         </p>
 
         {/* Ubicacion - en off-white */}

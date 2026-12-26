@@ -9,13 +9,13 @@ export interface Designer {
 
 export const designersContent = {
   hero: {
-    label: "AFWA 2026",
+    label: "AFWA 2027",
     title: "Designers",
     subtitle: "Conheça os visionários que estão redefinindo a moda africana contemporânea",
   },
   intro: {
     textBefore: "Uma selecção curada de 20 designers excepcionais que vão participar do ",
-    linkText: "África Fashion Week Angola 2026",
+    linkText: "África Fashion Week Angola 2027",
     textAfter: ". Cada um traz uma perspectiva única, fundindo tradição ancestral com inovação contemporânea.",
   },
 };

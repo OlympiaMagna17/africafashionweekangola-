@@ -6,7 +6,7 @@ export function Stats() {
   const t = useTranslations("visao.stats");
 
   const stats = [
-    { value: "03", labelKey: "days" },
+    { value: "04", labelKey: "days" },
     { value: "\u221e", labelKey: "possibilities" },
     { value: "01", labelKey: "continent" },
   ];

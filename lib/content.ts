@@ -3,7 +3,7 @@ export const homeContent = {
     logo: "AFWA",
     title: "África Fashion Week Angola",
     theme: "AFROFUTURISMO",
-    dates: "OUTUBRO 2026",
+    dates: "27 A 30 DE JANEIRO 2027",
     location: "Luanda, Angola",
   },
 
@@ -11,7 +11,7 @@ export const homeContent = {
     label: "Apresentação",
     title: "Uma Celebração do Futuro Africano",
     paragraphs: [
-      "O África Fashion Week Angola (AFWA) é um evento que decorrerá na Província de Luanda, Angola, em Outubro de 2026. Sob o tema «Afrofuturismo», a nossa missão é estabelecer o AFWA como uma plataforma global que celebra a moda africana e os talentos excepcionalmente criativos dos designers do continente.",
+      "O África Fashion Week Angola (AFWA) é um evento que decorrerá na Província de Luanda, Angola, de 27 a 30 de Janeiro de 2027. Sob o tema «Afrofuturismo», a nossa missão é estabelecer o AFWA como uma plataforma global que celebra a moda africana e os talentos excepcionalmente criativos dos designers do continente.",
       "Comprometemo-nos a ser pioneiros num empreendimento transformador que evidencia o espírito vibrante de África através da moda. O nosso objectivo é demonstrar a força cultural africana, encantando o público com desfiles, exposições imersivas e um programa abrangente de desenvolvimento empresarial.",
     ],
   },
@@ -23,7 +23,7 @@ export const homeContent = {
       "No África Fashion Week Angola (AFWA), a nossa missão consiste em exibir a rica herança cultural de Angola e de toda a África através do poder transformador da moda. Comprometemo-nos em estabelecer uma plataforma que impulsiona e exalta os designers e estilistas angolanos e africanos, promovendo a inovação, a sustentabilidade e a responsabilidade social.",
     quote:
       "Por meio de experiências imersivas e colaborações estratégicas, ambicionamos capacitar os talentos emergentes, fomentar mudanças positivas e gerar um impacto global que celebre a diversidade, competência, versatilidade e criatividade inerentes ao nosso continente.",
-    quoteAuthor: "AFWA 2026",
+    quoteAuthor: "AFWA 2027",
   },
 
   visao: {
@@ -34,7 +34,7 @@ export const homeContent = {
       "Aspiramos a ser um catalisador de inovação, intercâmbio cultural e desenvolvimento económico. Promovendo a sustentabilidade, a diversidade e a responsabilidade social, vislumbramos um futuro no qual a moda africana não apenas fascina o mundo, mas também se transforma num meio de mudanças positivas e de empoderamento de comunidades em todo o continente.",
     ],
     stats: [
-      { value: "03", label: "Dias de Evento" },
+      { value: "04", label: "Dias de Evento" },
       { value: "∞", label: "Possibilidades Criativas" },
       { value: "01", label: "Continente Unido" },
     ],
@@ -78,7 +78,7 @@ export const homeContent = {
   },
 
   footer: {
-    logo: "AFWA 2026",
+    logo: "AFWA 2027",
     tagline: "Afrofuturismo em Movimento",
     copyright:
       "© 2026 África Fashion Week Angola. Todos os direitos reservados.",

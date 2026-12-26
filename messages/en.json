@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Africa Fashion Week Angola",
-    "description": "Celebrating African fashion excellence. Afrofuturism. October 2026, Luanda, Angola."
+    "description": "Celebrating African fashion excellence. Afrofuturism. 27–30 January 2027, Luanda, Angola."
   },
   "nav": {
     "home": "Home",
@@ -18,13 +18,13 @@
     "logo": "AFWA",
     "title": "Africa Fashion Week Angola",
     "theme": "AFROFUTURISM",
-    "dates": "OCTOBER 2026",
+    "dates": "27–30 JANUARY 2027",
     "location": "Luanda, Angola"
   },
   "apresentacao": {
     "label": "About",
     "title": "A Celebration of Africa's Future",
-    "paragraph1": "Africa Fashion Week Angola (AFWA) is an event taking place in Luanda Province, Angola, in October 2026. Under the theme 'Afrofuturism', our mission is to establish AFWA as a global platform celebrating African fashion and the exceptionally creative talents of designers from the continent.",
+    "paragraph1": "Africa Fashion Week Angola (AFWA) is an event taking place in Luanda Province, Angola, from 27 to 30 January 2027. Under the theme 'Afrofuturism', our mission is to establish AFWA as a global platform celebrating African fashion and the exceptionally creative talents of designers from the continent.",
     "paragraph2": "We are committed to pioneering a transformative venture that showcases the vibrant spirit of Africa through fashion. Our goal is to demonstrate African cultural strength, enchanting audiences with runway shows, immersive exhibitions, and a comprehensive business development program."
   },
   "missao": {
@@ -32,7 +32,7 @@
     "title": "Our Mission",
     "description": "At Africa Fashion Week Angola (AFWA), our mission is to showcase the rich cultural heritage of Angola and all of Africa through the transformative power of fashion. We are committed to establishing a platform that propels and exalts Angolan and African designers and stylists, promoting innovation, sustainability, and social responsibility.",
     "quote": "Through immersive experiences and strategic collaborations, we aim to empower emerging talents, foster positive change, and generate a global impact that celebrates the diversity, competence, versatility, and creativity inherent to our continent.",
-    "quoteAuthor": "AFWA 2026"
+    "quoteAuthor": "AFWA 2027"
   },
   "visao": {
     "label": "Vision",
@@ -71,15 +71,15 @@
   },
   "designers": {
     "pageTitle": "Designers | Africa Fashion Week Angola",
-    "pageDescription": "Meet the 20 visionary designers redefining African fashion at AFWA 2026. Haute couture, streetwear, sustainable fashion and more.",
+    "pageDescription": "Meet the 20 visionary designers redefining African fashion at AFWA 2027. Haute couture, streetwear, sustainable fashion and more.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Designers",
       "subtitle": "Meet the visionaries who are redefining contemporary African fashion"
     },
     "intro": {
       "textBefore": "A curated selection of 20 exceptional designers participating in ",
-      "linkText": "Africa Fashion Week Angola 2026",
+      "linkText": "Africa Fashion Week Angola 2027",
       "textAfter": ". Each brings a unique perspective, blending ancestral tradition with contemporary innovation."
     },
     "emptyCard": {
@@ -95,15 +95,15 @@
   },
   "sponsors": {
     "pageTitle": "Sponsors | Africa Fashion Week Angola",
-    "pageDescription": "Meet the 20 visionary sponsors supporting AFWA 2026. Brands that believe in the power of African fashion.",
+    "pageDescription": "Meet the 20 visionary sponsors supporting AFWA 2027. Brands that believe in the power of African fashion.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Sponsors",
       "subtitle": "The visionary brands making the celebration of African fashion possible"
     },
     "intro": {
       "textBefore": "Our deepest gratitude to the visionary brands that believe in and invest in ",
-      "linkText": "Africa Fashion Week Angola 2026",
+      "linkText": "Africa Fashion Week Angola 2027",
       "textAfter": ". Your trust transforms dreams into reality and propels the future of African fashion."
     },
     "emptyCard": {
@@ -131,9 +131,9 @@
   },
   "partnerships": {
     "pageTitle": "Partnerships | Africa Fashion Week Angola",
-    "pageDescription": "Meet the partners, institutional supporters and guest countries of AFWA 2026. A global network for African fashion.",
+    "pageDescription": "Meet the partners, institutional supporters and guest countries of AFWA 2027. A global network for African fashion.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Partnerships / Support / Guests",
       "subtitle": "Strategic partners, institutional support, and guest countries united to celebrate African fashion excellence"
     },
@@ -157,7 +157,7 @@
       },
       "countries": {
         "label": "Invited African Countries",
-        "description": "African nations represented at AFWA 2026, celebrating the continent's diversity."
+        "description": "African nations represented at AFWA 2027, celebrating the continent's diversity."
       },
       "specialGuests": {
         "label": "Distinguished Guests",
@@ -261,11 +261,11 @@
     },
     "cta": {
       "invitation": "Victória Garcia invites you to be part of this extraordinary journey. Together, we celebrate the beauty, creativity, and indomitable spirit of Africa.",
-      "button": "Discover AFWA 2026"
+      "button": "Discover AFWA 2027"
     }
   },
   "footer": {
-    "logo": "AFWA 2026",
+    "logo": "AFWA 2027",
     "allRightsReserved": "All rights reserved",
     "copyright": "Africa Fashion Week Angola",
     "location": "Luanda, Angola",
@@ -285,7 +285,7 @@
     "pageTitle": "Contact | Africa Fashion Week Angola",
     "pageDescription": "Get in touch with Africa Fashion Week Angola. Partnerships, collaborations, press and more.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Contact"
     },
     "intro": {

@@ -7,13 +7,13 @@ export interface Sponsor {
 
 export const sponsorsContent = {
   hero: {
-    label: "AFWA 2026",
+    label: "AFWA 2027",
     title: "Patrocinadores",
     subtitle: "As marcas visionárias que tornam possível a celebração da moda africana",
   },
   intro: {
     textBefore: "O nosso profundo agradecimento às marcas visionárias que acreditam e investem no ",
-    linkText: "África Fashion Week Angola 2026",
+    linkText: "África Fashion Week Angola 2027",
     textAfter: ". A vossa confiança transforma sonhos em realidade e impulsiona o futuro da moda africana.",
   },
 };

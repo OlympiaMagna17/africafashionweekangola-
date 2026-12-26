@@ -20,7 +20,7 @@ export interface SpecialGuest {
 
 export const partnershipsContent = {
   hero: {
-    label: "AFWA 2026",
+    label: "AFWA 2027",
     title: "Parcerias / Apoios / Convidados",
     subtitle: "Parceiros estratégicos, apoios institucionais e países convidados que se unem para celebrar a excelência da moda africana",
   },
@@ -38,7 +38,7 @@ export const partnershipsContent = {
     },
     countries: {
       label: "Países Africanos Convidados",
-      description: "Nações africanas representadas no AFWA 2026, celebrando a diversidade do continente.",
+      description: "Nações africanas representadas no AFWA 2027, celebrando a diversidade do continente.",
     },
     specialGuests: {
       label: "Convidados de Excepção",

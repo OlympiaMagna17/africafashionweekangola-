@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Africa Fashion Week Angola",
-    "description": "Célébrant l'excellence de la mode africaine. Afrofuturisme. Octobre 2026, Luanda, Angola."
+    "description": "Célébrant l'excellence de la mode africaine. Afrofuturisme. Du 27 au 30 janvier 2027, Luanda, Angola."
   },
   "nav": {
     "home": "Accueil",
@@ -18,13 +18,13 @@
     "logo": "AFWA",
     "title": "Africa Fashion Week Angola",
     "theme": "AFROFUTURISME",
-    "dates": "OCTOBRE 2026",
+    "dates": "27 AU 30 JANVIER 2027",
     "location": "Luanda, Angola"
   },
   "apresentacao": {
     "label": "Présentation",
     "title": "Une Célébration de l'Avenir Africain",
-    "paragraph1": "L'Africa Fashion Week Angola (AFWA) est un événement qui se tiendra dans la province de Luanda, Angola, en octobre 2026. Sous le thème « Afrofuturisme », notre mission est d'établir l'AFWA comme une plateforme mondiale célébrant la mode africaine et les talents exceptionnellement créatifs des designers du continent.",
+    "paragraph1": "L'Africa Fashion Week Angola (AFWA) est un événement qui se tiendra dans la province de Luanda, Angola, du 27 au 30 janvier 2027. Sous le thème « Afrofuturisme », notre mission est d'établir l'AFWA comme une plateforme mondiale célébrant la mode africaine et les talents exceptionnellement créatifs des designers du continent.",
     "paragraph2": "Nous nous engageons à être pionniers d'une entreprise transformatrice qui met en valeur l'esprit vibrant de l'Afrique à travers la mode. Notre objectif est de démontrer la force culturelle africaine, en enchantant le public avec des défilés, des expositions immersives et un programme complet de développement commercial."
   },
   "missao": {
@@ -32,7 +32,7 @@
     "title": "Notre Mission",
     "description": "À l'Africa Fashion Week Angola (AFWA), notre mission consiste à présenter le riche patrimoine culturel de l'Angola et de toute l'Afrique à travers le pouvoir transformateur de la mode. Nous nous engageons à établir une plateforme qui propulse et célèbre les designers et stylistes angolais et africains, promouvant l'innovation, la durabilité et la responsabilité sociale.",
     "quote": "À travers des expériences immersives et des collaborations stratégiques, nous aspirons à autonomiser les talents émergents, favoriser des changements positifs et générer un impact mondial qui célèbre la diversité, la compétence, la polyvalence et la créativité inhérentes à notre continent.",
-    "quoteAuthor": "AFWA 2026"
+    "quoteAuthor": "AFWA 2027"
   },
   "visao": {
     "label": "Vision",
@@ -71,15 +71,15 @@
   },
   "designers": {
     "pageTitle": "Designers | Africa Fashion Week Angola",
-    "pageDescription": "Découvrez les 20 designers visionnaires qui redéfinissent la mode africaine à l'AFWA 2026. Haute couture, streetwear, mode durable et plus encore.",
+    "pageDescription": "Découvrez les 20 designers visionnaires qui redéfinissent la mode africaine à l'AFWA 2027. Haute couture, streetwear, mode durable et plus encore.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Designers",
       "subtitle": "Découvrez les visionnaires qui redéfinissent la mode africaine contemporaine"
     },
     "intro": {
       "textBefore": "Une sélection curatée de 20 designers exceptionnels qui participeront à ",
-      "linkText": "l'Africa Fashion Week Angola 2026",
+      "linkText": "l'Africa Fashion Week Angola 2027",
       "textAfter": ". Chacun apporte une perspective unique, fusionnant tradition ancestrale et innovation contemporaine."
     },
     "emptyCard": {
@@ -95,15 +95,15 @@
   },
   "sponsors": {
     "pageTitle": "Sponsors | Africa Fashion Week Angola",
-    "pageDescription": "Découvrez les 20 sponsors visionnaires qui soutiennent l'AFWA 2026. Des marques qui croient au pouvoir de la mode africaine.",
+    "pageDescription": "Découvrez les 20 sponsors visionnaires qui soutiennent l'AFWA 2027. Des marques qui croient au pouvoir de la mode africaine.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Sponsors",
       "subtitle": "Les marques visionnaires qui rendent possible la célébration de la mode africaine"
     },
     "intro": {
       "textBefore": "Notre profonde gratitude aux marques visionnaires qui croient et investissent dans ",
-      "linkText": "l'Africa Fashion Week Angola 2026",
+      "linkText": "l'Africa Fashion Week Angola 2027",
       "textAfter": ". Votre confiance transforme les rêves en réalité et propulse l'avenir de la mode africaine."
     },
     "emptyCard": {
@@ -131,9 +131,9 @@
   },
   "partnerships": {
     "pageTitle": "Partenariats | Africa Fashion Week Angola",
-    "pageDescription": "Découvrez les partenaires, soutiens institutionnels et pays invités de l'AFWA 2026. Un réseau mondial pour la mode africaine.",
+    "pageDescription": "Découvrez les partenaires, soutiens institutionnels et pays invités de l'AFWA 2027. Un réseau mondial pour la mode africaine.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Partenariats / Soutiens / Invités",
       "subtitle": "Partenaires stratégiques, soutiens institutionnels et pays invités unis pour célébrer l'excellence de la mode africaine"
     },
@@ -157,7 +157,7 @@
       },
       "countries": {
         "label": "Pays Africains Invités",
-        "description": "Nations africaines représentées à l'AFWA 2026, célébrant la diversité du continent."
+        "description": "Nations africaines représentées à l'AFWA 2027, célébrant la diversité du continent."
       },
       "specialGuests": {
         "label": "Invités d'Exception",
@@ -261,11 +261,11 @@
     },
     "cta": {
       "invitation": "Victória Garcia vous invite à faire partie de ce voyage extraordinaire. Ensemble, nous célébrons la beauté, la créativité et l'esprit indomptable de l'Afrique.",
-      "button": "Découvrir l'AFWA 2026"
+      "button": "Découvrir l'AFWA 2027"
     }
   },
   "footer": {
-    "logo": "AFWA 2026",
+    "logo": "AFWA 2027",
     "allRightsReserved": "Tous droits réservés",
     "copyright": "Africa Fashion Week Angola",
     "location": "Luanda, Angola",
@@ -285,7 +285,7 @@
     "pageTitle": "Contact | Africa Fashion Week Angola",
     "pageDescription": "Contactez l'Africa Fashion Week Angola. Partenariats, collaborations, presse et plus.",
     "hero": {
-      "label": "AFWA 2026",
+      "label": "AFWA 2027",
       "title": "Contact"
     },
     "intro": {
