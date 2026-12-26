@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { locales, type Locale } from "@/i18n";
+import { imagenCompartir } from "@/lib/seo";
 import "../globals.css";
 
 const playfair = Playfair_Display({
@@ -54,11 +55,13 @@ export async function generateMetadata({
       siteName: "Africa Fashion Week Angola",
       locale: locale === "pt" ? "pt_AO" : locale === "fr" ? "fr_FR" : "en_US",
       type: "website",
+      images: imagenCompartir(locale),
     },
     twitter: {
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
+      images: imagenCompartir(locale),
     },
   };
 }

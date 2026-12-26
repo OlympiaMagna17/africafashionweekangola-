@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { imagenCompartir } from "@/lib/seo";
 import { VictoriaContent } from "@/components/sections/VictoriaContent";
 
 export async function generateMetadata({
@@ -24,11 +25,13 @@ export async function generateMetadata({
       description: t("pageDescription"),
       locale: locale === "pt" ? "pt_AO" : "en_US",
       type: "website",
+      images: imagenCompartir(locale),
     },
     twitter: {
       card: "summary_large_image",
       title: t("pageTitle"),
       description: t("pageDescription"),
+      images: imagenCompartir(locale),
     },
   };
 }
