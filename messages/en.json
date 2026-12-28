@@ -71,7 +71,7 @@
   },
   "designers": {
     "pageTitle": "Designers | Africa Fashion Week Angola",
-    "pageDescription": "Meet the designers of AFWA 2027 in Luanda: Alda Duarte, Nana Tamakloe, AnaLoyd, Jofre Cardoso and Rui Lopes, with their brands and collections.",
+    "pageDescription": "Meet the designers of AFWA 2027 in Luanda: {names}. Their brands and collections.",
     "hero": {
       "label": "AFWA 2027",
       "title": "Designers",

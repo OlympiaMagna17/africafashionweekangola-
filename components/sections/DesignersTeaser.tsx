@@ -1,15 +1,25 @@
+import type { CSSProperties } from "react";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 import { designers } from "@/lib/content/designers";
 import { Link } from "@/lib/i18n/navigation";
 
-// Un retrato por participante en la portada, cada uno lleva a su ficha. En el
-// ordenador van todos en una fila; en móvil y tableta, de dos en dos, y si son
-// impares el primero ocupa el ancho entero.
+const MAX_PER_ROW = 6;
+
+/** Reparte los retratos en filas parejas: 7 son 4 + 3, 11 son 6 + 5. */
+function rowSizes(total: number): number[] {
+  const rows = Math.ceil(total / MAX_PER_ROW);
+  return Array.from({ length: rows }, (_, i) => Math.ceil((total - i) / rows));
+}
+
+// Un retrato por participante, cada uno lleva a su ficha. En el ordenador llenan
+// filas enteras; en móvil y tableta van de dos en dos, y si son impares el
+// primero ocupa todo el ancho.
 export async function DesignersTeaser({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "designers.teaser" });
   const wide = designers.length % 2 === 1 ? 0 : -1;
+  const widths = rowSizes(designers.length).flatMap((n) => Array<string>(n).fill(`${100 / n}%`));
 
   return (
     <section id="designers" className="bg-dark pt-20 md:pt-24 pb-20 md:pb-24">
@@ -22,13 +32,17 @@ export async function DesignersTeaser({ locale }: { locale: Locale }) {
         </h2>
       </div>
 
-      <ul className="grid grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none gap-1">
+      <ul className="grid grid-cols-2 gap-1 lg:flex lg:flex-wrap lg:gap-0">
         {designers.map((designer, index) => (
-          <li key={designer.id} className={index === wide ? "max-lg:col-span-2" : ""}>
+          <li
+            key={designer.id}
+            style={{ "--row-width": widths[index] } as CSSProperties}
+            className={`lg:w-(--row-width) lg:p-0.5 ${index === wide ? "max-lg:col-span-2" : ""}`}
+          >
             <Link
               href={`/designers#${designer.id}`}
               locale={locale}
-              className={`group relative block overflow-hidden lg:aspect-[1/2] ${
+              className={`group relative block overflow-hidden lg:aspect-auto lg:h-[40vw] ${
                 index === wide ? "aspect-[4/5]" : "aspect-[3/5]"
               } focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-gold`}
             >

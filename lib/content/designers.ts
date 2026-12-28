@@ -23,9 +23,32 @@ export interface Designer {
   honours?: Localized<string[]>;
 }
 
-// Los textos en portugués de Alda Duarte y AnaLoyd son los que enviaron ellas.
-// El de Nana Tamakloe resume su perfil, que llegó en inglés. Los de Jofre Cardoso y
-// Rui Lopes son los que enviaron, con la ortografía corregida.
+// PARA AÑADIR UN PARTICIPANTE
+// 1. Guardar en public/designers/ la foto vertical 4:5 (webp, unos 1120 px de
+//    ancho) y el logo, si lo hay, recortado sin márgenes.
+// 2. Copiar esta ficha al final de la lista y rellenarla en los tres idiomas. Lo
+//    que no haya llegado (logo, quote, bio, collection, honours) se borra: la
+//    página se adapta. La portada, el índice y la descripción se actualizan solos.
+//
+//   {
+//     id: "nombre-apellido",
+//     name: "",
+//     country: { pt: "", en: "", fr: "" },
+//     role: { pt: "", en: "", fr: "" },
+//     photo: "/designers/nombre-apellido.webp",
+//     logo: { src: "/designers/logo-marca.webp", width: 560, height: 0, alt: "", background: "#FFFFFF" },
+//     quote: { pt: "«»", en: "“”", fr: "«  »" },
+//     bio: { pt: [""], en: [""], fr: [""] },
+//     collection: {
+//       title: { pt: "", en: "", fr: "" },
+//       visible: 1,
+//       text: { pt: [""], en: [""], fr: [""] },
+//     },
+//     honours: { pt: ["2026 · "], en: ["2026 · "], fr: ["2026 · "] },
+//   },
+//
+// Los textos en portugués son los que envía cada participante, con la ortografía
+// corregida. El de Nana Tamakloe resume su perfil, que llegó en inglés.
 export const designers: Designer[] = [
   {
     id: "alda-duarte",

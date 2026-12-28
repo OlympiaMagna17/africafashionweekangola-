@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
 import { getTranslations } from "next-intl/server";
+import { designers } from "@/lib/content/designers";
 import { imagenCompartir } from "@/lib/seo";
 import { InnerHeader } from "@/components/layout/InnerHeader";
 import { DesignersHero } from "@/components/sections/DesignersHero";
@@ -14,10 +15,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "designers" });
+  const names = new Intl.ListFormat(locale).format(designers.map(({ name }) => name));
+  const description = t("pageDescription", { names });
 
   return {
     title: t("pageTitle"),
-    description: t("pageDescription"),
+    description,
     alternates: {
       languages: {
         pt: "/pt/designers",
@@ -26,7 +29,7 @@ export async function generateMetadata({
     },
     openGraph: {
       title: t("pageTitle"),
-      description: t("pageDescription"),
+      description,
       locale: locale === "pt" ? "pt_AO" : "en_US",
       type: "website",
       images: imagenCompartir(locale),
@@ -34,7 +37,7 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
       title: t("pageTitle"),
-      description: t("pageDescription"),
+      description,
       images: imagenCompartir(locale),
     },
   };
