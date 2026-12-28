@@ -53,21 +53,23 @@ export function DesignerFeature({ designer, locale, photoRight, labels }: Design
               unoptimized
               className="relative w-full aspect-[4/5] object-cover"
             />
-            <div
-              className={`absolute -bottom-10 w-48 h-36 p-3 flex items-center justify-center shadow-subtle ${
-                photoRight ? "left-6" : "right-6"
-              }`}
-              style={{ backgroundColor: logo.background }}
-            >
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                width={logo.width}
-                height={logo.height}
-                unoptimized
-                className="max-w-full max-h-full w-auto h-auto object-contain"
-              />
-            </div>
+            {logo && (
+              <div
+                className={`absolute -bottom-10 w-48 h-36 p-3 flex items-center justify-center shadow-subtle ${
+                  photoRight ? "left-6" : "right-6"
+                }`}
+                style={{ backgroundColor: logo.background }}
+              >
+                <Image
+                  src={logo.src}
+                  alt={logo.alt}
+                  width={logo.width}
+                  height={logo.height}
+                  unoptimized
+                  className="max-w-full max-h-full w-auto h-auto object-contain"
+                />
+              </div>
+            )}
           </div>
         </div>
 

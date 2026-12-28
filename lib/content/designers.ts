@@ -11,7 +11,7 @@ export interface Designer {
   /** Foto vertical 4:5 */
   photo: string;
   /** El fondo de la placa es el del propio logo, para que no se vea el corte. */
-  logo: { src: string; width: number; height: number; alt: string; background: string };
+  logo?: { src: string; width: number; height: number; alt: string; background: string };
   quote?: Localized<string>;
   bio?: Localized<string[]>;
   collection?: {
@@ -24,7 +24,8 @@ export interface Designer {
 }
 
 // Los textos en portugués de Alda Duarte y AnaLoyd son los que enviaron ellas.
-// El de Nana Tamakloe resume su perfil, que llegó en inglés.
+// El de Nana Tamakloe resume su perfil, que llegó en inglés. Los de Jofre Cardoso y
+// Rui Lopes son los que enviaron, con la ortografía corregida.
 export const designers: Designer[] = [
   {
     id: "alda-duarte",
@@ -202,6 +203,94 @@ export const designers: Designer[] = [
           "Les corsets reviennent comme une armure et non comme une contrainte. Structurés en cuir, en satin et en matières holographiques, avec des boucles géométriques et des détails dorés, ils définissent la silhouette et confèrent une présence presque de guerrière cosmique. Ils se portent sur des robes fluides, des chemises oversize ou des capes sculpturales, affirmant que la force peut aussi être délicate.",
           "Les robes longues apportent mouvement et intensité dramatique au podium. En cascades de soie, de tulle et d'organza, elles flottent comme des nébuleuses dans des tons d'or, de bleu nuit, de violet profond, de vert émeraude et de cuivre. Longues traînes, capes plissées et volumes architecturaux créent des images de royauté intergalactique, où chaque pas semble traverser une nouvelle dimension.",
           "Dans « Couronne d'Ivoire et d'Or », AnaLoyd célèbre la femme et l'homme africains comme créateurs du futur, gardiens de l'héritage et protagonistes d'une nouvelle élégance. Plus qu'un défilé, c'est une déclaration : l'Afrofuturisme est présent, il est lumière et il est majesté.",
+        ],
+      },
+    },
+  },
+  {
+    id: "jofre-cardoso",
+    name: "Jofre Cardoso",
+    country: { pt: "Angola", en: "Angola", fr: "Angola" },
+    role: {
+      pt: "Estilista de moda alternativa",
+      en: "Alternative fashion designer",
+      fr: "Styliste de mode alternative",
+    },
+    photo: "/designers/jofre-cardoso.webp",
+    bio: {
+      pt: [
+        "Jofre Cardoso começou a trabalhar na moda em 2016, explorando essencialmente a moda alternativa, na sua dimensão mais experimental e conceptual. As suas principais referências são a moda alternativa japonesa, a era vitoriana e a moda de subculturas.",
+        "Participou em desfiles em Cabo Verde, no Huíla Fashion Week, no Angola Fashion Show e no Angola 51, entre outros.",
+      ],
+      en: [
+        "Jofre Cardoso began working in fashion in 2016, exploring above all alternative fashion in its most experimental and conceptual dimension. His main references are Japanese alternative fashion, the Victorian era and subculture fashion.",
+        "He has taken part in shows in Cape Verde and in Huíla Fashion Week, Angola Fashion Show and Angola 51, among others.",
+      ],
+      fr: [
+        "Jofre Cardoso a commencé à travailler dans la mode en 2016, en explorant surtout la mode alternative, dans sa dimension la plus expérimentale et conceptuelle. Ses principales références sont la mode alternative japonaise, l'ère victorienne et la mode des subcultures.",
+        "Il a participé à des défilés au Cap-Vert, à la Huíla Fashion Week, à l'Angola Fashion Show et à Angola 51, entre autres.",
+      ],
+    },
+    collection: {
+      title: { pt: "Afro-alternativo", en: "Afro-alternative", fr: "Afro-alternatif" },
+      visible: 1,
+      text: {
+        pt: [
+          "Nesta coleção, o estilista explora ativamente a liberdade de expressão, sem colocar limites ao processo criativo.",
+        ],
+        en: [
+          "In this collection, the designer actively explores freedom of expression, setting no limits on the creative process.",
+        ],
+        fr: [
+          "Dans cette collection, le styliste explore activement la liberté d'expression, sans poser de limites au processus créatif.",
+        ],
+      },
+    },
+  },
+  {
+    // Trayectoria: muzangala.ao (17-7-2023) y ticket.ao («Angola 51», 21-11-2026).
+    id: "rui-lopes",
+    name: "Rui Lopes",
+    country: { pt: "Angola", en: "Angola", fr: "Angola" },
+    role: {
+      pt: "Estilista da marca Afrikanus",
+      en: "Designer of the Afrikanus label",
+      fr: "Styliste de la marque Afrikanus",
+    },
+    photo: "/designers/rui-lopes.webp",
+    logo: {
+      src: "/designers/logo-afrikanus.webp",
+      width: 560,
+      height: 200,
+      alt: "Afrikanus by Rui Lopes",
+      background: "#FFFFFF",
+    },
+    bio: {
+      pt: [
+        "Rui Lopes assina a marca Afrikanus. Em 2023 celebrou 21 anos de carreira com um desfile no Palácio de Ferro, em Luanda, e em novembro de 2026 reuniu colegas e amigos no desfile «Angola 51», no Nacional Cine Teatro.",
+      ],
+      en: [
+        "Rui Lopes is the name behind the Afrikanus label. In 2023 he celebrated 21 years of career with a show at the Palácio de Ferro in Luanda, and in November 2026 he brought colleagues and friends together for the “Angola 51” show at the Nacional Cine Teatro.",
+      ],
+      fr: [
+        "Rui Lopes signe la marque Afrikanus. En 2023, il a célébré 21 ans de carrière avec un défilé au Palácio de Ferro, à Luanda, et en novembre 2026 il a réuni collègues et amis pour le défilé « Angola 51 », au Nacional Cine Teatro.",
+      ],
+    },
+    collection: {
+      title: { pt: "Tons de África", en: "Tones of Africa", fr: "Tons d'Afrique" },
+      visible: 2,
+      text: {
+        pt: [
+          "Entre o sensual, o clássico, o urbano e o glamoroso, esta coleção traz diferentes texturas numa combinação de tecidos africanos com chiffons, sedas e outras fibras naturais, com traços entre botões, fechos, pregas e folhos que realçam a diversidade da cultura africana.",
+          "Uma coleção que também chama a atenção para o ecossistema, com algumas peças recicladas.",
+        ],
+        en: [
+          "Between the sensual, the classic, the urban and the glamorous, this collection brings different textures in a combination of African fabrics with chiffons, silks and other natural fibres, with details of buttons, zips, pleats and ruffles that highlight the diversity of African culture.",
+          "A collection that also draws attention to the ecosystem, with some recycled pieces.",
+        ],
+        fr: [
+          "Entre le sensuel, le classique, l'urbain et le glamour, cette collection apporte différentes textures dans une combinaison de tissus africains avec des mousselines, des soies et d'autres fibres naturelles, avec des détails de boutons, de fermetures, de plis et de volants qui soulignent la diversité de la culture africaine.",
+          "Une collection qui attire aussi l'attention sur l'écosystème, avec quelques pièces recyclées.",
         ],
       },
     },

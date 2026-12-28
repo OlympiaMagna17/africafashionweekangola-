@@ -4,9 +4,12 @@ import type { Locale } from "@/i18n";
 import { designers } from "@/lib/content/designers";
 import { Link } from "@/lib/i18n/navigation";
 
-// Tres retratos en la portada que llevan a la ficha de cada participante.
+// Un retrato por participante en la portada, cada uno lleva a su ficha. En el
+// ordenador van todos en una fila; en móvil y tableta, de dos en dos, y si son
+// impares el primero ocupa el ancho entero.
 export async function DesignersTeaser({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "designers.teaser" });
+  const wide = designers.length % 2 === 1 ? 0 : -1;
 
   return (
     <section id="designers" className="bg-dark pt-20 md:pt-24 pb-20 md:pb-24">
@@ -19,13 +22,15 @@ export async function DesignersTeaser({ locale }: { locale: Locale }) {
         </h2>
       </div>
 
-      <ul className="grid md:grid-cols-3 gap-1">
-        {designers.slice(0, 3).map((designer) => (
-          <li key={designer.id}>
+      <ul className="grid grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none gap-1">
+        {designers.map((designer, index) => (
+          <li key={designer.id} className={index === wide ? "max-lg:col-span-2" : ""}>
             <Link
               href={`/designers#${designer.id}`}
               locale={locale}
-              className="group relative block overflow-hidden aspect-[4/5] md:aspect-[3/4] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-gold"
+              className={`group relative block overflow-hidden lg:aspect-[1/2] ${
+                index === wide ? "aspect-[4/5]" : "aspect-[3/5]"
+              } focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-gold`}
             >
               <Image
                 src={designer.photo}
@@ -38,12 +43,12 @@ export async function DesignersTeaser({ locale }: { locale: Locale }) {
                 className="absolute inset-x-0 bottom-0 h-2/3 bg-linear-to-t from-black/90 via-black/55 to-transparent"
                 aria-hidden="true"
               />
-              <span className="absolute inset-x-0 bottom-0 p-6 lg:p-10">
-                <span className="block w-10 h-0.5 bg-gold mb-5 transition-all duration-500 group-hover:w-24" />
-                <span className="block font-serif text-3xl lg:text-4xl text-off-white leading-tight mb-2">
+              <span className="absolute inset-x-0 bottom-0 p-4 sm:p-6 xl:p-8">
+                <span className="block w-10 h-0.5 bg-gold mb-5 transition-all duration-500 group-hover:w-20" />
+                <span className="block font-serif text-2xl sm:text-3xl lg:text-2xl xl:text-3xl text-off-white leading-tight mb-2">
                   {designer.name}
                 </span>
-                <span className="block font-serif italic text-base lg:text-lg text-off-white leading-snug">
+                <span className="block font-serif italic text-sm sm:text-base text-off-white leading-snug">
                   {designer.role[locale]}
                 </span>
               </span>

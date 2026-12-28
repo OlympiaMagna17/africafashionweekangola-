@@ -1,6 +1,7 @@
 import type { Locale } from "@/i18n";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Hero } from "@/components/sections/Hero";
+import { DesignersInvite } from "@/components/sections/DesignersInvite";
 import { DesignersTeaser } from "@/components/sections/DesignersTeaser";
 import { Apresentacao } from "@/components/sections/Apresentacao";
 import { Mission } from "@/components/sections/Mission";
@@ -20,6 +21,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <main>
         <Hero />
         <DesignersTeaser locale={locale as Locale} />
+        <DesignersInvite locale={locale as Locale} />
         <Apresentacao />
         <Mission />
         <Vision />
