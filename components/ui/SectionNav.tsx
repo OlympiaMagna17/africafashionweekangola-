@@ -9,6 +9,7 @@ export function SectionNav() {
 
   const sections = [
     { id: "hero", labelKey: "home" },
+    { id: "designers", labelKey: "designers" },
     { id: "apresentacao", labelKey: "about" },
     { id: "missao", labelKey: "mission" },
     { id: "visao", labelKey: "vision" },

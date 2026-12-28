@@ -71,26 +71,27 @@
   },
   "designers": {
     "pageTitle": "Designers | Africa Fashion Week Angola",
-    "pageDescription": "Découvrez les 20 designers visionnaires qui redéfinissent la mode africaine à l'AFWA 2027. Haute couture, streetwear, mode durable et plus encore.",
+    "pageDescription": "Découvrez les designers de l'AFWA 2027 à Luanda : Alda Duarte, Nana Tamakloe et AnaLoyd, avec leurs marques et leurs collections.",
     "hero": {
       "label": "AFWA 2027",
       "title": "Designers",
       "subtitle": "Découvrez les visionnaires qui redéfinissent la mode africaine contemporaine"
     },
-    "intro": {
-      "textBefore": "Une sélection curatée de 20 designers exceptionnels qui participeront à ",
-      "linkText": "l'Africa Fashion Week Angola 2027",
-      "textAfter": ". Chacun apporte une perspective unique, fusionnant tradition ancestrale et innovation contemporaine."
+    "intro": "L'AFWA a l'honneur d'accueillir quelques-uns des grands talents qui habillent l'Afrique et le monde",
+    "feature": {
+      "collection": "Collection",
+      "honours": "Distinctions",
+      "readMore": "Lire la suite"
     },
-    "emptyCard": {
-      "comingSoon": "Bientôt",
-      "toConfirm": "Designer à confirmer"
-    },
-    "placeholder": {
-      "title": "Designers – Candidatures Ouvertes",
-      "subtitle": "Premiers noms révélés prochainement",
-      "description": "L'Africa Fashion Week Angola sélectionne actuellement des designers pour sa prochaine édition. Postulez pour présenter votre collection.",
+    "more": {
+      "title": "D'autres noms bientôt",
+      "text": "L'Africa Fashion Week Angola continue de recevoir les candidatures de designers souhaitant présenter leur collection.",
       "cta": "Postuler"
+    },
+    "teaser": {
+      "label": "Designers AFWA 2027",
+      "title": "Le talent qui fait l'AFWA",
+      "cta": "Découvrir les designers"
     }
   },
   "sponsors": {
@@ -273,6 +274,7 @@
   },
   "sectionNav": {
     "home": "Accueil",
+    "designers": "Designers",
     "about": "À propos",
     "mission": "Mission",
     "vision": "Vision",

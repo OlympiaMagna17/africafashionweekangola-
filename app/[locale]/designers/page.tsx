@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { Locale } from "@/i18n";
 import { getTranslations } from "next-intl/server";
 import { imagenCompartir } from "@/lib/seo";
 import { InnerHeader } from "@/components/layout/InnerHeader";
@@ -50,7 +51,7 @@ export default async function DesignersPage({
       <InnerHeader />
       <main>
         <DesignersHero />
-        <DesignersGrid locale={locale} />
+        <DesignersGrid locale={locale as Locale} />
       </main>
       <Footer />
     </>

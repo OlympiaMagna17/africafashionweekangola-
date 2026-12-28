@@ -71,26 +71,27 @@
   },
   "designers": {
     "pageTitle": "Designers | Africa Fashion Week Angola",
-    "pageDescription": "Conheça os 20 designers visionários que estão redefinindo a moda africana no AFWA 2027. Alta costura, streetwear, moda sustentável e mais.",
+    "pageDescription": "Conheça os designers do AFWA 2027, em Luanda: Alda Duarte, Nana Tamakloe e AnaLoyd, com as suas marcas e coleções.",
     "hero": {
       "label": "AFWA 2027",
       "title": "Designers",
       "subtitle": "Conheça os visionários que estão redefinindo a moda africana contemporânea"
     },
-    "intro": {
-      "textBefore": "Uma seleção curada de 20 designers excepcionais que vão participar do ",
-      "linkText": "Africa Fashion Week Angola 2027",
-      "textAfter": ". Cada um traz uma perspectiva única, fundindo tradição ancestral com inovação contemporânea."
+    "intro": "O AFWA tem a honra de receber alguns dos grandes talentos que vestem África e o mundo",
+    "feature": {
+      "collection": "Coleção",
+      "honours": "Distinções",
+      "readMore": "Ler mais"
     },
-    "emptyCard": {
-      "comingSoon": "Em breve",
-      "toConfirm": "Designer a confirmar"
-    },
-    "placeholder": {
-      "title": "Designers – Candidaturas Abertas",
-      "subtitle": "Primeiros nomes revelados em breve",
-      "description": "O Africa Fashion Week Angola está atualmente a selecionar designers para a sua próxima edição. Candidate-se para apresentar a sua coleção.",
+    "more": {
+      "title": "Novos nomes em breve",
+      "text": "O Africa Fashion Week Angola continua a receber candidaturas de designers que queiram apresentar a sua coleção.",
       "cta": "Candidatar-se"
+    },
+    "teaser": {
+      "label": "Designers AFWA 2027",
+      "title": "O talento que faz o AFWA",
+      "cta": "Conhecer os designers"
     }
   },
   "sponsors": {
@@ -273,6 +274,7 @@
   },
   "sectionNav": {
     "home": "Início",
+    "designers": "Designers",
     "about": "Sobre",
     "mission": "Missão",
     "vision": "Visão",

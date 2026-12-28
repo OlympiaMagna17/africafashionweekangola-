@@ -71,26 +71,27 @@
   },
   "designers": {
     "pageTitle": "Designers | Africa Fashion Week Angola",
-    "pageDescription": "Meet the 20 visionary designers redefining African fashion at AFWA 2027. Haute couture, streetwear, sustainable fashion and more.",
+    "pageDescription": "Meet the designers of AFWA 2027 in Luanda: Alda Duarte, Nana Tamakloe and AnaLoyd, with their brands and collections.",
     "hero": {
       "label": "AFWA 2027",
       "title": "Designers",
       "subtitle": "Meet the visionaries who are redefining contemporary African fashion"
     },
-    "intro": {
-      "textBefore": "A curated selection of 20 exceptional designers participating in ",
-      "linkText": "Africa Fashion Week Angola 2027",
-      "textAfter": ". Each brings a unique perspective, blending ancestral tradition with contemporary innovation."
+    "intro": "AFWA is honoured to welcome some of the great talents who dress Africa and the world",
+    "feature": {
+      "collection": "Collection",
+      "honours": "Honours",
+      "readMore": "Read more"
     },
-    "emptyCard": {
-      "comingSoon": "Coming soon",
-      "toConfirm": "Designer to be confirmed"
+    "more": {
+      "title": "More names coming soon",
+      "text": "Africa Fashion Week Angola is still receiving applications from designers who wish to present their collection.",
+      "cta": "Apply now"
     },
-    "placeholder": {
-      "title": "Designers – Applications Open",
-      "subtitle": "First names to be revealed soon",
-      "description": "Africa Fashion Week Angola is currently selecting designers for its upcoming edition. Apply to showcase your collection.",
-      "cta": "Apply Now"
+    "teaser": {
+      "label": "AFWA 2027 Designers",
+      "title": "The talent that makes AFWA",
+      "cta": "Meet the designers"
     }
   },
   "sponsors": {
@@ -273,6 +274,7 @@
   },
   "sectionNav": {
     "home": "Home",
+    "designers": "Designers",
     "about": "About",
     "mission": "Mission",
     "vision": "Vision",
