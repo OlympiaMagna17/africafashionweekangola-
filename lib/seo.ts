@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 
 const alt = {
@@ -17,4 +19,42 @@ export function imagenCompartir(locale: Locale | string, tarjeta: keyof typeof a
       alt: alt[tarjeta],
     },
   ];
+}
+
+/** Datos de la portada en un idioma; también los usa la dirección sin idioma. */
+export async function metadatosPortada(locale: Locale | string): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: "metadata" });
+
+  return {
+    title: t("title"),
+    description: t("description"),
+    metadataBase: new URL("https://africafashionweekangola.com"),
+    icons: {
+      icon: "/favicon.ico",
+      apple: "/apple-touch-icon.png",
+    },
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        pt: "/pt",
+        en: "/en",
+        fr: "/fr",
+      },
+    },
+    openGraph: {
+      title: t("title"),
+      description: t("description"),
+      url: `https://africafashionweekangola.com/${locale}`,
+      siteName: "Africa Fashion Week Angola",
+      locale: locale === "pt" ? "pt_AO" : locale === "fr" ? "fr_FR" : "en_US",
+      type: "website",
+      images: imagenCompartir(locale),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+      images: imagenCompartir(locale),
+    },
+  };
 }
