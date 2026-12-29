@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { designers } from "@/lib/content/designers";
+import { designers } from "@/lib/content/participants";
 import { imagenCompartir } from "@/lib/seo";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PageHero } from "@/components/ui/PageHero";

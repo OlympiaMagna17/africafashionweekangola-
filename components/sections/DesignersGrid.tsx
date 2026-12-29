@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
-import { designers, type Designer } from "@/lib/content/designers";
-import { team } from "@/lib/content/team";
+import type { Designer } from "@/lib/content/designers";
+import { designers, team } from "@/lib/content/participants";
 import { DesignerFeature } from "@/components/ui/DesignerFeature";
 import { InviteStrip } from "@/components/ui/InviteStrip";
 import { Link } from "@/lib/i18n/navigation";

@@ -35,6 +35,7 @@ export interface Designer {
 // 2. Copiar esta ficha al final de la lista y rellenarla en los tres idiomas. Lo
 //    que no haya llegado (logo, quote, bio, collection, honours) se borra: la
 //    página se adapta. La portada, el índice y la descripción se actualizan solos.
+// 3. Su puesto se elige en lib/content/participants.ts; si no, sale al final.
 //
 //   {
 //     id: "nombre-apellido",
