@@ -334,7 +334,7 @@ export const designers: Designer[] = [
       en: "Designer, creative director and entrepreneur",
       fr: "Styliste, directrice de création et entrepreneuse",
     },
-    photo: "/designers/isa-silva.webp",
+    photo: "/designers/isa-silva-2.webp",
     quote: {
       pt: "«Acredite no seu axé»",
       en: "“Believe in your axé”",
