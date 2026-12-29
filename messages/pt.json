@@ -7,6 +7,7 @@
     "home": "Início",
     "about": "Sobre",
     "designers": "Designers",
+    "models": "Modelos",
     "beauty": "Beleza e música",
     "sponsors": "Patrocinadores",
     "partnerships": "Parcerias",
@@ -88,6 +89,15 @@
       "title": "Candidaturas abertas",
       "cta": "Apresentar a minha coleção",
       "message": "Olá! Sou designer de moda e gostaria de apresentar a minha coleção no AFWA 2027."
+    }
+  },
+  "models": {
+    "pageTitle": "Modelos | Africa Fashion Week Angola",
+    "pageDescription": "Modelos do AFWA 2027: quem desfila em Luanda, de 27 a 30 de janeiro.",
+    "hero": {
+      "label": "AFWA 2027",
+      "title": "Modelos",
+      "subtitle": "O passo, a presença e a elegância de cada desfile"
     }
   },
   "beauty": {

@@ -9,6 +9,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 
 const items = [
   { href: "/designers", key: "designers" },
+  { href: "/modelos", key: "models" },
   { href: "/beleza-e-musica", key: "beauty" },
   { href: "/patrocinadores", key: "sponsors" },
   { href: "/parcerias", key: "partnerships" },

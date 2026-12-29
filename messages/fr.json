@@ -7,6 +7,7 @@
     "home": "Accueil",
     "about": "À propos",
     "designers": "Designers",
+    "models": "Mannequins",
     "beauty": "Beauté et musique",
     "sponsors": "Sponsors",
     "partnerships": "Partenariats",
@@ -88,6 +89,15 @@
       "title": "Candidatures ouvertes",
       "cta": "Présenter ma collection",
       "message": "Bonjour ! Je suis designer de mode et j'aimerais présenter ma collection à l'AFWA 2027."
+    }
+  },
+  "models": {
+    "pageTitle": "Mannequins | Africa Fashion Week Angola",
+    "pageDescription": "Les mannequins de l'AFWA 2027, sur le podium à Luanda, du 27 au 30 janvier.",
+    "hero": {
+      "label": "AFWA 2027",
+      "title": "Mannequins",
+      "subtitle": "L'allure, la présence et l'élégance de chaque défilé"
     }
   },
   "beauty": {
