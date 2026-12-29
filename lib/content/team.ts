@@ -136,6 +136,7 @@ export const team: Designer[] = [
       en: "DJ, producer and host of the radio show MixFM",
       fr: "DJ, réalisateur et présentateur de l'émission de radio MixFM",
     },
+    photo: "/designers/paulo-alves.webp",
     quote: {
       pt: "«House Music Keep On Rocking»",
       en: "“House Music Keep On Rocking”",
