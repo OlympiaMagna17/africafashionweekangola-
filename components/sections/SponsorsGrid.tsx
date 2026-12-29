@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 import { sponsors } from "@/lib/content/sponsors";
-import { SponsorCard } from "@/components/ui/SponsorCard";
+import { SponsorFeature } from "@/components/ui/SponsorFeature";
 import { Link } from "@/lib/i18n/navigation";
 import { keepSeparators } from "@/lib/text";
 
@@ -10,45 +10,43 @@ const sectors = ["airlines", "hotels", "textile", "cosmetics", "technology", "lu
 
 export async function SponsorsGrid({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "sponsors" });
-  const confirmed = sponsors.filter((sponsor) => sponsor.name);
 
-  if (confirmed.length > 0) {
-    return (
-      <section className="band bg-white-pure">
-        <div className="wrap">
-          <p className="display t-quote mb-14 lg:mb-20">
-            {t("intro.textBefore")}
-            {t("intro.linkText")}
-            {t("intro.textAfter")}
-          </p>
-          <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {confirmed.map((sponsor) => (
-              <SponsorCard key={sponsor.id} sponsor={sponsor} />
-            ))}
-          </ul>
-        </div>
-      </section>
-    );
-  }
-
-  // Todavía sin patrocinadores confirmados: niveles, sectores e invitación.
+  // Con patrocinadores, el agradecimiento y sus logos; sin ninguno, los niveles.
+  // Los sectores y la invitación cierran siempre la página.
   return (
     <>
-      <section className="band bg-dark text-off-white">
-        <div className="wrap">
-          <div className="grid lg:grid-cols-12 gap-y-8 lg:gap-x-16 items-end">
-            <h2 className="display t-2 lg:col-span-7">{keepSeparators(t("placeholder.title"))}</h2>
-            <p className="text-lg lg:text-xl leading-relaxed lg:col-span-5">{t("placeholder.description")}</p>
+      {sponsors.length > 0 ? (
+        <section className="band bg-white-pure">
+          <div className="wrap">
+            <p className="display t-quote max-w-[26em] mb-14 lg:mb-20">
+              {t("intro.textBefore")}
+              {t("intro.linkText")}
+              {t("intro.textAfter")}
+            </p>
+            <ul className="border-b border-dark/20">
+              {sponsors.map((sponsor) => (
+                <SponsorFeature key={sponsor.id} sponsor={sponsor} locale={locale} />
+              ))}
+            </ul>
           </div>
-          <ul className="grid lg:grid-cols-3 border-y border-gold mt-14 lg:mt-20 py-6 lg:py-12 text-center">
-            {tiers.map((tier) => (
-              <li key={tier} className="display italic text-gold text-[clamp(3rem,6.4vw,6rem)] py-4">
-                {t(`placeholder.tiers.${tier}`)}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+        </section>
+      ) : (
+        <section className="band bg-dark text-off-white">
+          <div className="wrap">
+            <div className="grid lg:grid-cols-12 gap-y-8 lg:gap-x-16 items-end">
+              <h2 className="display t-2 lg:col-span-7">{keepSeparators(t("placeholder.title"))}</h2>
+              <p className="text-lg lg:text-xl leading-relaxed lg:col-span-5">{t("placeholder.description")}</p>
+            </div>
+            <ul className="grid lg:grid-cols-3 border-y border-gold mt-14 lg:mt-20 py-6 lg:py-12 text-center">
+              {tiers.map((tier) => (
+                <li key={tier} className="display italic text-gold text-[clamp(3rem,6.4vw,6rem)] py-4">
+                  {t(`placeholder.tiers.${tier}`)}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="band">
         <div className="wrap">

@@ -1,8 +1,12 @@
+import type { Locale } from "@/i18n";
+
 export interface Sponsor {
   id: string;
-  name?: string;
-  country?: string;
-  image?: string;
+  name: string;
+  /** Logo entero, sobre fondo blanco. */
+  logo: { src: string; width: number; height: number };
+  /** Lo que aporta al evento, en una línea. */
+  contribution: Record<Locale, string>;
 }
 
 export const sponsorsContent = {
@@ -18,7 +22,17 @@ export const sponsorsContent = {
   },
 };
 
-// 20 slots vacíos para los patrocinadores
-export const sponsors: Sponsor[] = Array.from({ length: 20 }, (_, i) => ({
-  id: `sponsor-${String(i + 1).padStart(2, "0")}`,
-}));
+// Patrocinadores confirmados, en el orden en que salen. Sin ninguno, la página
+// enseña solo la invitación.
+export const sponsors: Sponsor[] = [
+  {
+    id: "eal",
+    name: "EAL – Edições de Angola",
+    logo: { src: "/patrocinadores/eal-edicoes-de-angola.webp", width: 1400, height: 616 },
+    contribution: {
+      pt: "Cartazes e material gráfico do AFWA 2027",
+      en: "Posters and graphic materials for AFWA 2027",
+      fr: "Affiches et supports graphiques de l'AFWA 2027",
+    },
+  },
+];

@@ -1,8 +1,8 @@
 import Image from "next/image";
-import type { Sponsor } from "@/lib/content/sponsors";
+import type { Partner } from "@/lib/content/partnerships";
 
 /** Logo (entero, sin recortar) o, si aún no ha llegado, el nombre en grande. */
-export function SponsorCard({ sponsor }: { sponsor: Sponsor }) {
+export function SponsorCard({ sponsor }: { sponsor: Partner }) {
   const { name, country, image } = sponsor;
 
   return (
