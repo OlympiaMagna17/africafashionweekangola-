@@ -2,28 +2,28 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 
-const alt = {
-  portada: "Africa Fashion Week Angola 2027",
-  victoria: "Victória Garcia, Africa Fashion Week Angola 2027",
+const tarjetas = {
+  portada: {
+    archivo: (locale: string) => `/compartir/${locale}/afwa2027.jpg`,
+    width: 1080,
+    height: 1350,
+    alt: "Africa Fashion Week Angola 2027",
+  },
+  victoria: {
+    archivo: (locale: string) => `/compartir/victoria-2027-${locale}.jpg`,
+    width: 1200,
+    height: 630,
+    alt: "Victória Garcia, Africa Fashion Week Angola 2027",
+  },
 };
 
-const archivo = {
-  portada: "portada-nana-2027",
-  victoria: "victoria-2027",
-};
-
-// Tarjeta que sale al compartir un enlace, con la fecha en cada idioma: la
-// portada de revista en toda la web y el retrato de Victória en su página. Al
-// cambiarla hay que darle otro nombre: las imágenes se guardan un año en caché.
-export function imagenCompartir(locale: Locale | string, tarjeta: keyof typeof alt = "portada") {
-  return [
-    {
-      url: `/compartir/${archivo[tarjeta]}-${locale}.jpg`,
-      width: 1200,
-      height: 630,
-      alt: alt[tarjeta],
-    },
-  ];
+// Imagen que sale al compartir un enlace, con la fecha en cada idioma: la
+// portada de revista, vertical, en toda la web y el retrato de Victória en su
+// página. Al cambiarla hay que darle otra dirección (se guardan un año en caché):
+// el archivo se llama siempre afwa2027 y lo que cambia es la carpeta.
+export function imagenCompartir(locale: Locale | string, tarjeta: keyof typeof tarjetas = "portada") {
+  const { archivo, width, height, alt } = tarjetas[tarjeta];
+  return [{ url: archivo(locale), width, height, alt }];
 }
 
 /** Datos de la portada en un idioma; también los usa la dirección sin idioma. */
