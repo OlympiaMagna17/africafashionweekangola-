@@ -4,7 +4,7 @@ import type { Locale } from "@/i18n";
 
 const tarjetas = {
   portada: {
-    archivo: (locale: string) => `/compartir/${locale}/afwa2027.jpg`,
+    archivo: (locale: string) => `/compartir/vertical/${locale}/afwa2027.jpg`,
     width: 1080,
     height: 1350,
     alt: "Africa Fashion Week Angola 2027",
