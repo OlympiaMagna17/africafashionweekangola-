@@ -9,6 +9,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 
 const items = [
   { href: "/designers", key: "designers" },
+  { href: "/beleza-e-musica", key: "beauty" },
   { href: "/patrocinadores", key: "sponsors" },
   { href: "/parcerias", key: "partnerships" },
   { href: "/contacto", key: "contact" },
@@ -56,14 +57,14 @@ export function SiteHeader() {
           AFWA
         </Link>
 
-        <nav className="hidden lg:block ml-auto">
-          <ul className="flex items-center gap-8">
+        <nav className="hidden xl:block ml-auto">
+          <ul className="flex items-center gap-7">
             {items.map(({ href, key }) => (
               <li key={href}>
                 <Link
                   href={href}
                   aria-current={pathname === href ? "page" : undefined}
-                  className="inline-flex items-center h-11 text-base font-medium hover:text-red transition-colors aria-[current=page]:text-red"
+                  className="inline-flex items-center h-11 whitespace-nowrap text-base font-medium hover:text-red transition-colors aria-[current=page]:text-red"
                 >
                   {t(key)}
                 </Link>
@@ -72,14 +73,14 @@ export function SiteHeader() {
           </ul>
         </nav>
 
-        <div className="max-lg:ml-auto flex items-center gap-1">
+        <div className="max-xl:ml-auto flex items-center gap-1">
           <LanguageSwitcher />
           <button
             type="button"
             onClick={() => setOpen(!open)}
             aria-label={t("menu")}
             aria-expanded={open}
-            className="lg:hidden grid place-items-center w-11 h-11 -mr-2.5 cursor-pointer"
+            className="xl:hidden grid place-items-center w-11 h-11 -mr-2.5 cursor-pointer"
           >
             {open ? <X className="w-7 h-7" strokeWidth={1.5} /> : <Menu className="w-7 h-7" strokeWidth={1.5} />}
           </button>
@@ -87,7 +88,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <nav className="lg:hidden absolute inset-x-0 top-full h-[calc(100dvh-var(--head))] overflow-auto bg-off-white border-t border-dark/20">
+        <nav className="xl:hidden absolute inset-x-0 top-full h-[calc(100dvh-var(--head))] overflow-auto bg-off-white border-t border-dark/20">
           <ul className="wrap py-6">
             {[{ href: "/", key: "home" } as const, ...items].map(({ href, key }) => (
               <li key={href} className="border-b border-dark/20">

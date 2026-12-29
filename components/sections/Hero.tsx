@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
-import { participants } from "@/lib/content/participants";
+import { participants, profileHref } from "@/lib/content/participants";
 import { CoverRotator } from "@/components/ui/CoverRotator";
 
 export async function Hero({ locale }: { locale: Locale }) {
@@ -9,7 +9,10 @@ export async function Hero({ locale }: { locale: Locale }) {
   const dates = t("dates").split(" ");
   const year = dates.pop();
   const lastDay = dates.findLastIndex((word) => /^\d/.test(word)) + 1;
-  const covers = participants.map(({ id, name, role, photo }) => ({ id, name, role: role[locale], photo }));
+  // En portada, solo quien ya tiene foto.
+  const covers = participants.flatMap(({ id, name, role, photo }) =>
+    photo ? [{ id, href: profileHref(id), name, role: role[locale], photo }] : [],
+  );
 
   return (
     <section id="hero" className="cover">

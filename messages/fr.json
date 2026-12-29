@@ -7,6 +7,7 @@
     "home": "Accueil",
     "about": "À propos",
     "designers": "Designers",
+    "beauty": "Beauté et musique",
     "sponsors": "Sponsors",
     "partnerships": "Partenariats",
     "contact": "Contact",
@@ -79,11 +80,6 @@
       "honours": "Distinctions",
       "readMore": "Lire la suite"
     },
-    "team": {
-      "label": "AFWA 2027",
-      "title": "Beauté et musique",
-      "text": "Celles qui donnent à l'AFWA son visage, ses formes et son rythme"
-    },
     "more": {
       "title": "D'autres noms bientôt",
       "cta": "Postuler"
@@ -92,6 +88,15 @@
       "title": "Candidatures ouvertes",
       "cta": "Présenter ma collection",
       "message": "Bonjour ! Je suis designer de mode et j'aimerais présenter ma collection à l'AFWA 2027."
+    }
+  },
+  "beauty": {
+    "pageTitle": "Beauté et musique | Africa Fashion Week Angola",
+    "pageDescription": "Beauté et musique à l'AFWA 2027, à Luanda : {names}. Maquillage, coiffure et son pour chaque défilé.",
+    "hero": {
+      "label": "AFWA 2027",
+      "title": "Beauté et musique",
+      "subtitle": "Les talents qui donnent à l'AFWA son visage, ses formes et son rythme"
     }
   },
   "sponsors": {

@@ -8,6 +8,7 @@ import { Link } from "@/lib/i18n/navigation";
 
 export interface Cover {
   id: string;
+  href: string;
   name: string;
   role: string;
   photo: string;
@@ -31,12 +32,12 @@ export function CoverRotator({ covers }: { covers: Cover[] }) {
     return () => clearInterval(timer);
   }, [playing, covers.length]);
 
-  const { id, name, role } = covers[current];
+  const { href, name, role } = covers[current];
   const Icon = playing ? Pause : Play;
 
   return (
     <figure className="cover-figure">
-      <Link href={`/designers#${id}`} className="cover-photo" tabIndex={-1} aria-hidden="true">
+      <Link href={href} className="cover-photo" tabIndex={-1} aria-hidden="true">
         {covers.map((cover, index) => (
           <Image
             key={cover.id}
@@ -51,7 +52,7 @@ export function CoverRotator({ covers }: { covers: Cover[] }) {
         ))}
       </Link>
       <figcaption className="cover-caption">
-        <Link href={`/designers#${id}`} className="group block">
+        <Link href={href} className="group block">
           <span className="display t-3 block group-hover:underline decoration-1 underline-offset-4">{name}</span>
           <span className="block text-base mt-1">{role}</span>
         </Link>

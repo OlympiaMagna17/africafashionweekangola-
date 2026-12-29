@@ -10,8 +10,8 @@ export interface Designer {
   /** En belleza y música se rotula el oficio en lugar del país. */
   discipline?: Localized<string>;
   role: Localized<string>;
-  /** Foto vertical 4:5 */
-  photo: string;
+  /** Foto vertical 4:5. Mientras no llegue, la ficha lleva el nombre en su lugar y no sale en portada. */
+  photo?: string;
   /** El fondo de la placa es el del propio logo, para que no se vea el corte. */
   logo?: { src: string; width: number; height: number; alt: string; background: string };
   quote?: Localized<string>;

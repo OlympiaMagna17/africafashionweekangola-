@@ -34,6 +34,25 @@ function ReadMore({ texts, label, about }: { texts: string[]; label: string; abo
   );
 }
 
+/** Portada tipográfica, mientras no llega la foto: el nombre, una palabra por línea. */
+function NameCover({ name }: { name: string }) {
+  return (
+    <div
+      aria-hidden="true"
+      className="@container w-full aspect-[4/5] bg-dark text-off-white flex flex-col justify-between p-[7%]"
+    >
+      <span className="display text-gold font-extrabold text-[11cqw] leading-none">AFWA</span>
+      <span className="display text-[27cqw] leading-[0.92]">
+        {name.split(" ").map((word) => (
+          <span key={word} className="block">
+            {word}
+          </span>
+        ))}
+      </span>
+    </div>
+  );
+}
+
 export function DesignerFeature({ designer, locale, photoRight, labels }: DesignerFeatureProps) {
   const { id, name, photo, logo, quote, collection, honours } = designer;
   const bio = designer.bio?.[locale] ?? [];
@@ -52,14 +71,18 @@ export function DesignerFeature({ designer, locale, photoRight, labels }: Design
             photoRight ? "lg:order-2" : ""
           }`}
         >
-          <Image
-            src={photo}
-            alt={name}
-            width={800}
-            height={1000}
-            unoptimized
-            className="w-full aspect-[4/5] object-cover"
-          />
+          {photo ? (
+            <Image
+              src={photo}
+              alt={name}
+              width={800}
+              height={1000}
+              unoptimized
+              className="w-full aspect-[4/5] object-cover"
+            />
+          ) : (
+            <NameCover name={name} />
+          )}
           {logo && (
             <div
               className="mt-4 h-32 p-5 flex items-center justify-center border border-dark/15"
