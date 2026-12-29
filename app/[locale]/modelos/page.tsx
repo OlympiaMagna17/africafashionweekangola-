@@ -54,7 +54,7 @@ export default async function ModelsPage({
       <SiteHeader />
       <main>
         <PageHero label={t("hero.label")} title={t("hero.title")} subtitle={t("hero.subtitle")} />
-        <ModelsGrid />
+        <ModelsGrid locale={locale} />
       </main>
       <Footer locale={locale} />
     </>

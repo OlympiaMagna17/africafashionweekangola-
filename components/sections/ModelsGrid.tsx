@@ -1,31 +1,40 @@
 import Image from "next/image";
-import { models } from "@/lib/content/models";
+import { getTranslations } from "next-intl/server";
+import type { Locale } from "@/i18n";
+import { modelGroups } from "@/lib/content/models";
 
-/** Retratos en cuadrícula, con el nombre debajo y nada más. De tres en tres; desde siete, de cuatro en cuatro. */
-export function ModelsGrid() {
+/** Mujeres y hombres, cada grupo en su cuadrícula: el retrato, el nombre debajo y nada más. */
+export async function ModelsGrid({ locale }: { locale: Locale }) {
+  const t = await getTranslations({ locale, namespace: "models.groups" });
+  // De tres en tres; en cuanto un grupo pasa de seis, de cuatro en cuatro.
+  const columns = modelGroups.some(({ models }) => models.length > 6) ? "lg:grid-cols-4" : "";
+
   return (
-    <section className="pb-24 lg:pb-36">
-      <ul
-        className={`wrap grid grid-cols-2 md:grid-cols-3 gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${
-          models.length > 6 ? "lg:grid-cols-4" : ""
-        }`}
-      >
-        {models.map(({ id, name, photo }) => (
-          <li key={id}>
-            <figure>
-              <Image
-                src={photo}
-                alt={name}
-                width={900}
-                height={1200}
-                unoptimized
-                className="w-full aspect-[3/4] object-cover"
-              />
-              <figcaption className="display text-[clamp(1.3rem,2vw,1.8rem)] mt-4 lg:mt-5">{name}</figcaption>
-            </figure>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <div className="wrap pb-24 lg:pb-36 space-y-24 lg:space-y-36">
+      {modelGroups.map(({ id, models }) => (
+        <section key={id} aria-labelledby={id}>
+          <h2 id={id} className="rubric">
+            {t(id)}
+          </h2>
+          <ul className={`grid grid-cols-2 md:grid-cols-3 gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${columns}`}>
+            {models.map(({ id: model, name, photo }) => (
+              <li key={model}>
+                <figure>
+                  <Image
+                    src={photo}
+                    alt={name}
+                    width={900}
+                    height={1200}
+                    unoptimized
+                    className="w-full aspect-[3/4] object-cover"
+                  />
+                  <figcaption className="display text-[clamp(1.3rem,2vw,1.8rem)] mt-4 lg:mt-5">{name}</figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
   );
 }

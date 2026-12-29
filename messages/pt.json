@@ -98,6 +98,10 @@
       "label": "AFWA 2027",
       "title": "Modelos",
       "subtitle": "O passo, a presença e a elegância de cada desfile"
+    },
+    "groups": {
+      "women": "Mulheres",
+      "men": "Homens"
     }
   },
   "beauty": {

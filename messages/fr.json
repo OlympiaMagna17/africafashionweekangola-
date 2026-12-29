@@ -98,6 +98,10 @@
       "label": "AFWA 2027",
       "title": "Mannequins",
       "subtitle": "L'allure, la présence et l'élégance de chaque défilé"
+    },
+    "groups": {
+      "women": "Femmes",
+      "men": "Hommes"
     }
   },
   "beauty": {
