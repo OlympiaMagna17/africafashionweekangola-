@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { designers } from "@/lib/content/designers";
 import { imagenCompartir } from "@/lib/seo";
-import { InnerHeader } from "@/components/layout/InnerHeader";
-import { DesignersHero } from "@/components/sections/DesignersHero";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+import { PageHero } from "@/components/ui/PageHero";
 import { DesignersGrid } from "@/components/sections/DesignersGrid";
 import { Footer } from "@/components/sections/Footer";
 
@@ -46,17 +46,20 @@ export async function generateMetadata({
 export default async function DesignersPage({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "designers" });
+
   return (
     <>
-      <InnerHeader />
+      <SiteHeader />
       <main>
-        <DesignersHero />
-        <DesignersGrid locale={locale as Locale} />
+        <PageHero label={t("hero.label")} title={t("hero.title")} subtitle={t("hero.subtitle")} />
+        <DesignersGrid locale={locale} />
       </main>
-      <Footer />
+      <Footer locale={locale} />
     </>
   );
 }

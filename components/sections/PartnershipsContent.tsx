@@ -1,185 +1,127 @@
+import type { ReactNode } from "react";
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import type { Locale } from "@/i18n";
 import {
   partners,
   institutionalSupport,
   africanCountries,
   specialGuests,
-  partnershipsContent,
+  type Partner,
 } from "@/lib/content/partnerships";
-import { PartnerCard } from "@/components/ui/PartnerCard";
+import { SponsorCard } from "@/components/ui/SponsorCard";
+import { Link } from "@/lib/i18n/navigation";
 
-export async function PartnershipsContent({ locale }: { locale: string }) {
+function Flag({ code, className }: { code: string; className: string }) {
+  return (
+    <Image
+      src={`/bandeiras/${code}.svg`}
+      alt=""
+      width={640}
+      height={480}
+      unoptimized
+      className={`shrink-0 border border-dark/15 ${className}`}
+    />
+  );
+}
+
+function SectionTitle({ title, text }: { title: string; text: string }) {
+  return (
+    <div className="grid lg:grid-cols-2 gap-y-6 lg:gap-x-[72px] items-end mb-12 lg:mb-16">
+      <h2 className="display t-2">{title}</h2>
+      <p className="text-lg lg:text-xl leading-relaxed">{text}</p>
+    </div>
+  );
+}
+
+/** Los confirmados; mientras no haya ninguno, lo que se pase como `empty`. */
+function PartnerList({ list, empty }: { list: Partner[]; empty: ReactNode }) {
+  const confirmed = list.filter((partner) => partner.name);
+  if (confirmed.length === 0) return <>{empty}</>;
+  return (
+    <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {confirmed.map((partner) => (
+        <SponsorCard key={partner.id} sponsor={partner} />
+      ))}
+    </ul>
+  );
+}
+
+export async function PartnershipsContent({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "partnerships" });
 
   return (
-    <div className="bg-off-white">
-      {/* Section 1: Parcerias */}
-      <section className="py-16 md:py-20 px-6">
-        <div className="content-max">
-          {/* Section Header */}
-          <div className="text-center mb-10">
-            <h2 className="font-serif text-2xl md:text-3xl lg:text-4xl font-bold text-gold mb-4 tracking-wide">
-              {partnershipsContent.sections.partners.label}
-            </h2>
-            <div className="w-16 h-0.5 mx-auto mb-4 bg-gold" />
-            <p className="font-sans text-base md:text-lg text-soft leading-relaxed max-w-lg mx-auto">
-              {partnershipsContent.sections.partners.description}
-            </p>
-          </div>
-
-          {/* Partners Grid - 5 columns */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            {partners.map((partner) => (
-              <PartnerCard
-                key={partner.id}
-                partner={partner}
-                placeholderText={t("sections.partners.placeholder")}
-              />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Divider */}
-      <div className="content-max px-6">
-        <div className="w-full h-px bg-gold/20" />
-      </div>
-
-      {/* Section 2: Apoios Institucionais */}
-      <section className="py-16 md:py-20 px-6">
-        <div className="content-max">
-          {/* Section Header */}
-          <div className="text-center mb-10">
-            <h2 className="font-serif text-2xl md:text-3xl lg:text-4xl font-bold text-gold mb-4 tracking-wide">
-              {partnershipsContent.sections.institutional.label}
-            </h2>
-            <div className="w-16 h-0.5 mx-auto mb-4 bg-gold" />
-            <p className="font-sans text-base md:text-lg text-soft leading-relaxed max-w-lg mx-auto">
-              {partnershipsContent.sections.institutional.description}
-            </p>
-          </div>
-
-          {/* Institutional Grid - 5 columns */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 max-w-4xl mx-auto">
-            {institutionalSupport.map((partner) => (
-              <PartnerCard
-                key={partner.id}
-                partner={partner}
-                placeholderText={t("sections.institutional.placeholder")}
-              />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Divider */}
-      <div className="content-max px-6">
-        <div className="w-full h-px bg-gold/20" />
-      </div>
-
-      {/* Section 3: País Anfitrião + Países Africanos Convidados */}
-      <section className="py-16 md:py-20 px-6">
-        <div className="content-max">
-          {/* Angola - País Anfitrião */}
-          <div className="text-center mb-12">
-            <div className="inline-flex flex-col items-center p-6 bg-white-pure shadow-subtle">
-              <span className="text-5xl mb-3">🇦🇴</span>
-              <span className="font-serif text-xl text-dark font-medium mb-1">Angola</span>
-              <span className="font-sans text-xs uppercase tracking-[0.2em] text-gold font-bold">
-                {partnershipsContent.sections.hostCountry.label}
-              </span>
-            </div>
-          </div>
-
-          {/* Section Header - Países Convidados */}
-          <div className="text-center mb-10">
-            <h2 className="font-serif text-2xl md:text-3xl lg:text-4xl font-bold text-gold mb-4 tracking-wide">
-              {partnershipsContent.sections.countries.label}
-            </h2>
-            <div className="w-16 h-0.5 mx-auto mb-4 bg-gold" />
-            <p className="font-sans text-base md:text-lg text-soft leading-relaxed max-w-lg mx-auto">
-              {partnershipsContent.sections.countries.description}
-            </p>
-          </div>
-
-          {/* African Countries Grid */}
-          <div className="grid grid-cols-4 sm:grid-cols-4 md:grid-cols-8 gap-3 max-w-5xl mx-auto">
-            {africanCountries.map((country) => (
-              <div
-                key={country.id}
-                className="group flex flex-col items-center p-3 bg-white-pure shadow-subtle hover:shadow-md transition-all duration-300 hover:-translate-y-1"
+    <>
+      <section className="band bg-dark text-off-white">
+        <div className="wrap">
+          <SectionTitle title={t("sections.partners.label")} text={t("sections.partners.description")} />
+          <PartnerList
+            list={partners}
+            empty={
+              <Link
+                href="/contacto"
+                locale={locale}
+                className="display block border-y border-gold py-12 lg:py-20 text-center italic text-gold text-[clamp(2.3rem,6vw,5.75rem)] hover:bg-gold hover:text-ink transition-colors duration-300"
               >
-                <span className="text-3xl mb-2 group-hover:scale-110 transition-transform duration-300">
-                  {country.flag}
-                </span>
-                <span className="font-sans text-[10px] text-dark text-center leading-tight group-hover:text-gold transition-colors">
-                  {country.name}
-                </span>
-              </div>
-            ))}
-          </div>
+                {t("sections.partners.placeholder")}
+              </Link>
+            }
+          />
         </div>
       </section>
 
-      {/* Divider */}
-      <div className="content-max px-6">
-        <div className="w-full h-px bg-gold/20" />
-      </div>
-
-      {/* Section 4: Convidados de Excepção */}
-      <section className="py-16 md:py-20 px-6">
-        <div className="content-max">
-          {/* Section Header */}
-          <div className="text-center mb-10">
-            <h2 className="font-serif text-2xl md:text-3xl lg:text-4xl font-bold text-gold mb-4 tracking-wide">
-              {partnershipsContent.sections.specialGuests.label}
-            </h2>
-            <div className="w-16 h-0.5 mx-auto mb-4 bg-gold" />
-            <p className="font-sans text-base md:text-lg text-soft leading-relaxed max-w-lg mx-auto">
-              {partnershipsContent.sections.specialGuests.description}
-            </p>
-          </div>
-
-          {/* Special Guests - Larger, more prominent */}
-          <div className="flex flex-wrap justify-center gap-6 max-w-4xl mx-auto">
-            {specialGuests.map((guest) => (
-              <div
-                key={guest.id}
-                className="group flex flex-col items-center p-6 bg-white-pure shadow-subtle hover:shadow-md transition-all duration-300 hover:-translate-y-1 w-[130px]"
-              >
-                {/* Icon container - fixed height */}
-                <div className="h-10 flex items-center justify-center mb-2">
-                  {guest.flag ? (
-                    <span className="text-3xl group-hover:scale-110 transition-transform duration-300">
-                      {guest.flag}
-                    </span>
-                  ) : (
-                    <div className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center group-hover:bg-gold/20 transition-colors">
-                      <span className="font-serif text-sm text-gold font-bold">
-                        {guest.name.slice(0, 2)}
-                      </span>
-                    </div>
-                  )}
-                </div>
-                {/* Name - fixed height */}
-                <div className="h-10 flex items-center justify-center">
-                  <span className="font-sans text-sm text-dark text-center font-medium group-hover:text-gold transition-colors leading-tight">
-                    {guest.name}
-                  </span>
-                </div>
-                {/* Label - fixed height (always present for alignment) */}
-                <div className="h-4 flex items-center justify-center">
-                  {guest.type === "organization" && (
-                    <span className="font-sans text-[9px] text-soft/60 uppercase tracking-wider">
-                      Organização
-                    </span>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
+      <section className="band bg-white-pure">
+        <div className="wrap">
+          <SectionTitle title={t("sections.institutional.label")} text={t("sections.institutional.description")} />
+          <PartnerList
+            list={institutionalSupport}
+            empty={
+              <p className="display italic t-3 border-y border-gold py-10 text-center">
+                {t("sections.institutional.emptyText")}
+              </p>
+            }
+          />
         </div>
       </section>
-    </div>
+
+      <section className="band">
+        <div className="wrap">
+          <p className="rubric">{t("sections.hostCountry.label")}</p>
+          <p className="flex items-center gap-6 lg:gap-12 mb-20 lg:mb-28">
+            <span className="display text-red text-[clamp(4rem,14vw,13rem)] leading-none">
+              {t("sections.hostCountry.name")}
+            </span>
+            <Flag code="ao" className="w-[clamp(72px,14vw,200px)] h-auto" />
+          </p>
+
+          <SectionTitle title={t("sections.countries.label")} text={t("sections.countries.description")} />
+          <ul className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 lg:gap-x-10 border-t border-dark/20">
+            {africanCountries.map(({ id }) => (
+              <li key={id} className="flex items-center gap-3 lg:gap-5 py-4 lg:py-5 border-b border-dark/20">
+                <Flag code={id} className="w-9 lg:w-12 h-auto" />
+                <span className="display text-[clamp(1.1rem,1.8vw,1.6rem)] leading-tight">{t(`countries.${id}`)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="band bg-gold text-ink">
+        <div className="wrap">
+          <SectionTitle title={t("sections.specialGuests.label")} text={t("sections.specialGuests.description")} />
+          <ul className="grid lg:grid-cols-2 lg:gap-x-[72px]">
+            {specialGuests.map(({ id, flag, type }) => (
+              <li key={id} className="flex items-center gap-5 py-5 border-b border-ink/40">
+                {flag && <Flag code={id} className="w-14 lg:w-16 h-auto" />}
+                <span className="display text-[clamp(1.8rem,3.2vw,3rem)]">{t(`guests.${id}`)}</span>
+                {type === "organization" && (
+                  <span className="ml-auto text-base">{t("sections.hostCountry.organization")}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    </>
   );
 }

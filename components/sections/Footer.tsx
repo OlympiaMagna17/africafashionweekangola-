@@ -1,87 +1,57 @@
-"use client";
-
-import {
-  Instagram,
-  Facebook,
-  Mail,
-  Phone,
-  MessageCircle,
-  Linkedin,
-} from "lucide-react";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
+import type { Locale } from "@/i18n";
 import { siteConfig } from "@/lib/site";
+import { formatPhone } from "@/lib/phone";
 
-export function Footer() {
-  const t = useTranslations("footer");
+export async function Footer({ locale }: { locale: Locale }) {
+  const t = await getTranslations({ locale, namespace: "footer" });
+  const { email, whatsapp, phone } = siteConfig.contact;
+  const link = "inline-flex items-center min-h-11 hover:text-gold transition-colors";
 
   return (
-    <footer id="footer" className="py-10 px-6 bg-dark">
-      <div className="content-max text-center">
-        {/* Logo */}
-        <p className="font-serif text-2xl tracking-wider text-gold mb-4">
-          {t("logo")}
-        </p>
-
-        {/* Contacto en linea */}
-        <div className="flex items-center justify-center gap-8 mb-5 flex-wrap">
-          <a
-            href={`mailto:${siteConfig.contact.email}`}
-            className="flex items-center gap-2 text-off-white hover:text-gold transition-colors text-sm tracking-wide"
-          >
-            <Mail className="w-4 h-4 text-gold" strokeWidth={1.5} />
-            {siteConfig.contact.email}
-          </a>
-          <a
-            href={`https://wa.me/${siteConfig.contact.whatsapp.replace(/\+/g, "")}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 text-off-white hover:text-gold transition-colors text-sm tracking-wide"
-          >
-            <MessageCircle className="w-4 h-4 text-gold" strokeWidth={1.5} />
-            {siteConfig.contact.whatsapp}
-          </a>
-          <a
-            href={`tel:${siteConfig.contact.phone}`}
-            className="flex items-center gap-2 text-off-white hover:text-gold transition-colors text-sm tracking-wide"
-          >
-            <Phone className="w-4 h-4 text-gold" strokeWidth={1.5} />
-            {siteConfig.contact.phone}
-          </a>
+    <footer id="footer" className="bg-ink text-off-white pt-10 lg:pt-12 pb-6">
+      <div className="wrap">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-x-12 gap-y-4">
+          <p className="display t-3 text-gold">{t("logo")}</p>
+          <ul className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-x-10">
+            <li>
+              <a href={`mailto:${email}`} className={link}>
+                {email}
+              </a>
+            </li>
+            <li>
+              <a
+                href={`https://wa.me/${whatsapp.replace("+", "")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={link}
+              >
+                WhatsApp {formatPhone(whatsapp)}
+              </a>
+            </li>
+            <li>
+              <a href={`tel:${phone}`} className={link}>
+                {formatPhone(phone)}
+              </a>
+            </li>
+          </ul>
         </div>
-
-        {/* Redes sociales */}
-        <div className="flex items-center justify-center gap-5 mb-5">
-          <span className="text-off-white" aria-label="Facebook">
-            <Facebook className="w-5 h-5" strokeWidth={1.5} />
-          </span>
-          <span className="text-off-white" aria-label="Instagram">
-            <Instagram className="w-5 h-5" strokeWidth={1.5} />
-          </span>
-          <span className="text-off-white" aria-label="LinkedIn">
-            <Linkedin className="w-5 h-5" strokeWidth={1.5} />
-          </span>
-          <a
-            href={`mailto:${siteConfig.contact.email}`}
-            className="text-off-white hover:text-gold transition-colors"
-            aria-label="Email"
-          >
-            <Mail className="w-5 h-5" strokeWidth={1.5} />
-          </a>
+        <div className="mt-6 lg:mt-8 pt-4 border-t border-off-white/20 flex flex-col lg:flex-row items-center justify-between gap-x-10 gap-y-1 text-base max-lg:text-center">
+          <p>
+            © 2026 {t("copyright")}. {t("allRightsReserved")}.
+          </p>
+          <p>
+            {t("credit")}{" "}
+            <a
+              href="https://janicesouza.com/sobre-janice"
+              target="_blank"
+              rel="noopener"
+              className="credit inline-flex items-center min-h-11 whitespace-nowrap"
+            >
+              Janice Souza
+            </a>
+          </p>
         </div>
-
-        {/* Copyright y credito */}
-        <p className="font-sans text-xs text-off-white opacity-50 tracking-wide">
-          © 2026{" "}
-          <a
-            href="https://janicesouza.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-gold hover:text-gold/80 transition-colors"
-          >
-            Janice Souza
-          </a>
-          {" "}- {t("allRightsReserved")}.
-        </p>
       </div>
     </footer>
   );

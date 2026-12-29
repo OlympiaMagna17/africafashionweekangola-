@@ -1,71 +1,32 @@
-"use client";
+import { getTranslations } from "next-intl/server";
+import type { Locale } from "@/i18n";
 
-import { useTranslations } from "next-intl";
-import { Sparkles, Globe, Leaf, Users, Heart } from "lucide-react";
+const values = ["creativity", "culture", "sustainability", "empowerment", "philanthropy"] as const;
 
-const iconMap = {
-  sparkles: Sparkles,
-  globe: Globe,
-  leaf: Leaf,
-  users: Users,
-  heart: Heart,
-};
-
-const valuesConfig = [
-  { key: "creativity", icon: "sparkles" },
-  { key: "culture", icon: "globe" },
-  { key: "sustainability", icon: "leaf" },
-  { key: "empowerment", icon: "users" },
-  { key: "philanthropy", icon: "heart" },
-];
-
-export function Valores() {
-  const t = useTranslations("valores");
+/** Los pilares, como el sumario de una revista: título grande y su texto al lado. */
+export async function Valores({ locale }: { locale: Locale }) {
+  const t = await getTranslations({ locale, namespace: "valores" });
 
   return (
-    <section id="valores" className="section-padding px-6 bg-off-white">
-      <div className="content-max">
-        {/* Label */}
-        <span className="font-sans text-xs uppercase tracking-[0.4em] mb-6 block text-center text-gold">
-          {t("label")}
-        </span>
-
-        {/* Titulo - serif elegante en gris oscuro */}
-        <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl mb-16 text-center text-dark">
-          {t("title")}
-        </h2>
-
-        {/* Cards de valores - grid 2x2 en desktop */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          {valuesConfig.map((item, index) => {
-            const Icon = iconMap[item.icon as keyof typeof iconMap];
-            const isLast = index === valuesConfig.length - 1;
-            const isOddTotal = valuesConfig.length % 2 === 1;
-            return (
-              <div
-                key={item.key}
-                className={`bg-white-pure p-8 md:p-10 shadow-subtle transition-all duration-300 hover:-translate-y-1 hover:shadow-lg ${
-                  isLast && isOddTotal ? "md:col-span-2 md:max-w-[calc(50%-1rem)] md:mx-auto" : ""
-                }`}
-              >
-                {/* Icono en dorado */}
-                <div className="w-14 h-14 flex items-center justify-center mb-6 border border-gold">
-                  <Icon className="w-7 h-7 text-gold" strokeWidth={1.5} />
-                </div>
-
-                {/* Titulo del valor - gris oscuro */}
-                <h3 className="font-serif text-xl md:text-2xl mb-4 text-dark">
-                  {t(`${item.key}.title`)}
-                </h3>
-
-                {/* Descripcion - texto suave */}
-                <p className="font-sans text-base leading-relaxed text-soft">
-                  {t(`${item.key}.description`)}
-                </p>
-              </div>
-            );
-          })}
+    <section id="valores" className="band bg-white-pure">
+      <div className="wrap">
+        <div className="text-center mb-14 lg:mb-20">
+          <h2 className="display t-2">{t("title")}</h2>
+          <p className="display t-3 italic text-red mt-4 lg:mt-5">{t("label")}</p>
         </div>
+        <ul className="border-b border-dark/25">
+          {values.map((key) => (
+            <li
+              key={key}
+              className="grid lg:grid-cols-12 gap-y-3 lg:gap-x-16 items-baseline border-t border-dark/25 py-8 lg:py-11"
+            >
+              <h3 className="display italic font-normal text-[clamp(1.9rem,3.5vw,3.3rem)] lg:col-span-7">
+                {t(`${key}.title`)}
+              </h3>
+              <p className="lg:col-span-5">{t(`${key}.description`)}</p>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

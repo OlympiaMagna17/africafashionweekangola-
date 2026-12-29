@@ -1,34 +1,32 @@
+import { setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Hero } from "@/components/sections/Hero";
+import { VictoriaBand } from "@/components/sections/VictoriaBand";
 import { DesignersInvite } from "@/components/sections/DesignersInvite";
-import { DesignersTeaser } from "@/components/sections/DesignersTeaser";
 import { Apresentacao } from "@/components/sections/Apresentacao";
-import { Mission } from "@/components/sections/Mission";
-import { Vision } from "@/components/sections/Vision";
-import { Stats } from "@/components/sections/Stats";
+import { VisionMission } from "@/components/sections/VisionMission";
+import { World } from "@/components/sections/World";
 import { Valores } from "@/components/sections/Valores";
 import { Footer } from "@/components/sections/Footer";
-import { SectionNav } from "@/components/ui/SectionNav";
 
-export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
+export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
   return (
     <>
       <SiteHeader />
-      <SectionNav />
       <main>
-        <Hero />
-        <DesignersTeaser locale={locale as Locale} />
-        <DesignersInvite locale={locale as Locale} />
-        <Apresentacao />
-        <Mission />
-        <Vision />
-        <Stats />
-        <Valores />
+        <Hero locale={locale} />
+        <Apresentacao locale={locale} />
+        <World locale={locale} />
+        <VictoriaBand locale={locale} />
+        <VisionMission locale={locale} />
+        <Valores locale={locale} />
+        <DesignersInvite locale={locale} />
       </main>
-      <Footer />
+      <Footer locale={locale} />
     </>
   );
 }

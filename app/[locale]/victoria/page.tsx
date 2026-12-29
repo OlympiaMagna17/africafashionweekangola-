@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import type { Locale } from "@/i18n";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { imagenCompartir } from "@/lib/seo";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+import { Footer } from "@/components/sections/Footer";
 import { VictoriaContent } from "@/components/sections/VictoriaContent";
 
 export async function generateMetadata({
@@ -36,6 +39,19 @@ export async function generateMetadata({
   };
 }
 
-export default function VictoriaPage() {
-  return <VictoriaContent />;
+export default async function VictoriaPage({
+  params,
+}: {
+  params: Promise<{ locale: Locale }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  return (
+    <>
+      <SiteHeader />
+      <VictoriaContent locale={locale} />
+      <Footer locale={locale} />
+    </>
+  );
 }

@@ -17,9 +17,11 @@
   "hero": {
     "logo": "AFWA",
     "title": "Africa Fashion Week Angola",
-    "theme": "AFROFUTURISM",
-    "dates": "27–30 JANUARY 2027",
-    "location": "Luanda, Angola"
+    "theme": "Afrofuturism",
+    "dates": "27–30 January 2027",
+    "location": "Luanda, Angola",
+    "pause": "Pause the covers",
+    "play": "Play the covers"
   },
   "apresentacao": {
     "label": "About",
@@ -28,22 +30,16 @@
     "paragraph2": "We are committed to pioneering a transformative venture that showcases the vibrant spirit of Africa through fashion. Our goal is to demonstrate African cultural strength, enchanting audiences with runway shows, immersive exhibitions, and a comprehensive business development program."
   },
   "missao": {
-    "label": "Mission",
     "title": "Our Mission",
     "description": "At Africa Fashion Week Angola (AFWA), our mission is to showcase the rich cultural heritage of Angola and all of Africa through the transformative power of fashion. We are committed to establishing a platform that propels and exalts Angolan and African designers and stylists, promoting innovation, sustainability, and social responsibility.",
     "quote": "Through immersive experiences and strategic collaborations, we aim to empower emerging talents, foster positive change, and generate a global impact that celebrates the diversity, competence, versatility, and creativity inherent to our continent.",
     "quoteAuthor": "AFWA 2027"
   },
   "visao": {
-    "label": "Vision",
     "title": "Our Vision",
     "paragraph1": "Our vision is to establish Africa Fashion Week Angola (AFWA) as a benchmark fashion event that sets new standards in the industry, transcending borders and elevating the Angolan fashion industry to the international stage.",
     "paragraph2": "We aspire to be a catalyst for innovation, cultural exchange, and economic development. By promoting sustainability, diversity, and social responsibility, we envision a future where African fashion not only captivates the world but also becomes a means for positive change and community empowerment across the continent.",
-    "stats": {
-      "days": "Event Days",
-      "possibilities": "Creative Possibilities",
-      "continent": "United Continent"
-    }
+    "world": "Fashion unites continents"
   },
   "valores": {
     "label": "Core Values",
@@ -83,23 +79,18 @@
       "honours": "Honours",
       "readMore": "Read more"
     },
+    "team": {
+      "label": "AFWA 2027",
+      "title": "Beauty and music",
+      "text": "Those who give AFWA its face, its shape and its rhythm"
+    },
     "more": {
       "title": "More names coming soon",
-      "text": "Africa Fashion Week Angola is still receiving applications from designers who wish to present their collection.",
       "cta": "Apply now"
     },
-    "teaser": {
-      "label": "AFWA 2027 Designers",
-      "title": "The talent that makes AFWA",
-      "cta": "Meet the designers"
-    },
     "invite": {
-      "label": "Applications open",
-      "title": "The next name could be yours",
-      "text": "Do you create fashion and have a collection to show? Tell us who you are and what you do. We would love to discover your work.",
+      "title": "Applications open",
       "cta": "Show my collection",
-      "email": "I prefer to write by email",
-      "subject": "Designer application – AFWA 2027",
       "message": "Hello! I am a fashion designer and I would like to present my collection at AFWA 2027."
     }
   },
@@ -195,6 +186,13 @@
       "tz": "Tanzania",
       "zm": "Zambia",
       "zw": "Zimbabwe"
+    },
+    "guests": {
+      "br": "Brazil",
+      "pt": "Portugal",
+      "tl": "Timor-Leste",
+      "un": "United Nations",
+      "unesco": "UNESCO"
     }
   },
   "victoria": {
@@ -272,14 +270,16 @@
     "cta": {
       "invitation": "Victória Garcia invites you to be part of this extraordinary journey. Together, we celebrate the beauty, creativity, and indomitable spirit of Africa.",
       "button": "Discover AFWA 2027"
-    }
+    },
+    "meet": "Meet Victória Garcia"
   },
   "footer": {
     "logo": "AFWA 2027",
     "allRightsReserved": "All rights reserved",
     "copyright": "Africa Fashion Week Angola",
     "location": "Luanda, Angola",
-    "by": "by"
+    "by": "by",
+    "credit": "Creative direction and web design by"
   },
   "sectionNav": {
     "home": "Home",

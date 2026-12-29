@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Playfair_Display, Inter } from "next/font/google";
+import { Bodoni_Moda, Playfair_Display, Inter } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -8,8 +8,18 @@ import { locales, type Locale } from "@/i18n";
 import { imagenCompartir } from "@/lib/seo";
 import "../globals.css";
 
+const bodoni = Bodoni_Moda({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  axes: ["opsz"],
+  variable: "--font-bodoni",
+  display: "swap",
+});
+
+// Solo para el logo de Victoria Models
 const playfair = Playfair_Display({
   subsets: ["latin"],
+  style: ["italic"],
   variable: "--font-playfair",
   display: "swap",
 });
@@ -85,7 +95,7 @@ export default async function LocaleLayout({
   const messages = await getMessages({ locale });
 
   return (
-    <html lang={locale} className={`${playfair.variable} ${inter.variable}`}>
+    <html lang={locale} className={`${bodoni.variable} ${playfair.variable} ${inter.variable}`}>
       <head>
         <link rel="icon" type="image/png" href="/favicon.png" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import type { Locale } from "@/i18n";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { imagenCompartir } from "@/lib/seo";
-import { InnerHeader } from "@/components/layout/InnerHeader";
-import { SponsorsHero } from "@/components/sections/SponsorsHero";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+import { PageHero } from "@/components/ui/PageHero";
 import { SponsorsGrid } from "@/components/sections/SponsorsGrid";
 import { Footer } from "@/components/sections/Footer";
 
@@ -42,17 +43,20 @@ export async function generateMetadata({
 export default async function PatrocinadoresPage({
   params,
 }: {
-  params: Promise<{ locale: string }>;
+  params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "sponsors" });
+
   return (
     <>
-      <InnerHeader />
+      <SiteHeader />
       <main>
-        <SponsorsHero />
+        <PageHero label={t("hero.label")} title={t("hero.title")} subtitle={t("hero.subtitle")} />
         <SponsorsGrid locale={locale} />
       </main>
-      <Footer />
+      <Footer locale={locale} />
     </>
   );
 }

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import type { Locale } from "@/i18n";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { imagenCompartir } from "@/lib/seo";
-import { InnerHeader } from "@/components/layout/InnerHeader";
-import { ContactHero } from "@/components/sections/ContactHero";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+import { PageHero } from "@/components/ui/PageHero";
 import { ContactContent } from "@/components/sections/ContactContent";
 import { Footer } from "@/components/sections/Footer";
 
@@ -40,15 +41,23 @@ export async function generateMetadata({
   };
 }
 
-export default function ContactPage() {
+export default async function ContactPage({
+  params,
+}: {
+  params: Promise<{ locale: Locale }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "contact" });
+
   return (
     <>
-      <InnerHeader />
+      <SiteHeader />
       <main>
-        <ContactHero />
-        <ContactContent />
+        <PageHero label={t("hero.label")} title={t("hero.title")} />
+        <ContactContent locale={locale} />
       </main>
-      <Footer />
+      <Footer locale={locale} />
     </>
   );
 }

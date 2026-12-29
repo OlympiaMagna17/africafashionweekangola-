@@ -6,7 +6,9 @@ export interface Designer {
   /** Ancla de la ficha en la página: /designers#id */
   id: string;
   name: string;
-  country: Localized<string>;
+  country?: Localized<string>;
+  /** En belleza y música se rotula el oficio en lugar del país. */
+  discipline?: Localized<string>;
   role: Localized<string>;
   /** Foto vertical 4:5 */
   photo: string;
@@ -14,7 +16,11 @@ export interface Designer {
   logo?: { src: string; width: number; height: number; alt: string; background: string };
   quote?: Localized<string>;
   bio?: Localized<string[]>;
+  /** Párrafos de la biografía a la vista (sin indicar, todos). */
+  bioVisible?: number;
   collection?: {
+    /** Rótulo propio, si no es una colección («Conceito»). */
+    label?: Localized<string>;
     title: Localized<string>;
     text: Localized<string[]>;
     /** Párrafos a la vista; el resto queda detrás de «Ler mais». */
@@ -314,6 +320,129 @@ export const designers: Designer[] = [
         fr: [
           "Entre le sensuel, le classique, l'urbain et le glamour, cette collection apporte différentes textures dans une combinaison de tissus africains avec des mousselines, des soies et d'autres fibres naturelles, avec des détails de boutons, de fermetures, de plis et de volants qui soulignent la diversité de la culture africaine.",
           "Une collection qui attire aussi l'attention sur l'écosystème, avec quelques pièces recyclées.",
+        ],
+      },
+    },
+  },
+  {
+    id: "isa-silva",
+    name: "Isa Silva",
+    country: { pt: "Brasil", en: "Brazil", fr: "Brésil" },
+    role: {
+      pt: "Estilista, diretora criativa e empresária",
+      en: "Designer, creative director and entrepreneur",
+      fr: "Styliste, directrice de création et entrepreneuse",
+    },
+    photo: "/designers/isa-silva.webp",
+    quote: {
+      pt: "«Acredite no seu axé»",
+      en: "“Believe in your axé”",
+      fr: "« Croyez en votre axé »",
+    },
+    bioVisible: 3,
+    bio: {
+      pt: [
+        "Isa Silva é estilista, diretora criativa, empresária, consultora estratégica, palestrante e influenciadora de negócios. Nascida em Barreiras, no interior da Bahia, é um dos nomes de destaque da moda autoral brasileira contemporânea. Sua formação reúne Design e Gestão de Moda pela UNIFACS, na Bahia, e Tecnologia em Produção do Vestuário pelo SENAI São Paulo.",
+        "Fundadora da marca que leva seu nome, Isa Silva construiu uma trajetória pautada pela valorização das ancestralidades afro-brasileira e indígena, pela diversidade, inclusão e transformação social. Sob o lema «Acredite no seu axé», desenvolve uma linguagem criativa que conecta moda, identidade, memória, cultura e representatividade.",
+        "Suas criações já passaram por importantes plataformas da moda brasileira, como a Casa de Criadores e o São Paulo Fashion Week, apresentando uma proposta de moda sem distinção de gênero, que celebra a pluralidade dos corpos e rompe com padrões tradicionais de vestimenta.",
+        "Ao longo de sua trajetória, realizou colaborações de destaque com grandes marcas e empresas, entre elas Havaianas, Chandon, Disney, Vivo, Magalu, C&A e Tok&Stok, ampliando o diálogo entre moda, mercado, cultura e inovação.",
+        "Sua atuação também ultrapassa as fronteiras brasileiras. Com carreira internacional, apresentou seu trabalho em cidades e circuitos criativos como Nova York, Paris e Portugal, além de participar de iniciativas no continente africano. Em Burkina Faso, esteve a convite da Embaixada do Brasil e da Feira Preta, fortalecendo intercâmbios culturais e criativos entre Brasil e África.",
+        "Em 2025, ao completar dez anos de trajetória, a marca passou por um importante processo de reposicionamento e renovação de identidade, passando a se chamar oficialmente Isa Silva. A nova identidade visual e criativa foi desenvolvida em parceria com o estúdio Colletivo, simbolizando uma nova fase de maturidade, expansão e afirmação de sua trajetória pessoal e profissional.",
+        "Para além da moda, Isa Silva atua como palestrante e consultora estratégica, compartilhando experiências sobre empreendedorismo, posicionamento de marca, economia criativa, diversidade, cultura e inovação. Sua atuação conecta criatividade e visão de negócios, contribuindo para ampliar a presença de novos olhares e narrativas no mercado.",
+        "Como mulher trans e travesti, também é uma voz atuante na luta pelos direitos humanos e pela comunidade LGBTQIAPN+, utilizando sua trajetória e seu trabalho como instrumentos de transformação, visibilidade e representatividade.",
+        "Sua criação reafirma a potência de uma moda brasileira contemporânea, anticolonial, plural e socialmente comprometida. Uma trajetória que transforma identidade em linguagem, criatividade em negócio e ancestralidade em futuro.",
+      ],
+      en: [
+        "Isa Silva is a fashion designer, creative director, entrepreneur, strategic consultant, speaker and business influencer. Born in Barreiras, in the interior of Bahia, she is one of the leading names in contemporary Brazilian designer fashion. She trained in Fashion Design and Management at UNIFACS, in Bahia, and in Clothing Production Technology at SENAI São Paulo.",
+        "Founder of the brand that bears her name, Isa Silva has built a career guided by the appreciation of Afro-Brazilian and Indigenous ancestry, and by diversity, inclusion and social transformation. Under the motto “Believe in your axé”, she develops a creative language that connects fashion, identity, memory, culture and representation.",
+        "Her creations have been shown on major Brazilian fashion platforms such as Casa de Criadores and São Paulo Fashion Week, presenting fashion without gender distinction that celebrates the plurality of bodies and breaks with traditional dress codes.",
+        "Throughout her career she has carried out notable collaborations with major brands and companies, among them Havaianas, Chandon, Disney, Vivo, Magalu, C&A and Tok&Stok, broadening the dialogue between fashion, market, culture and innovation.",
+        "Her work also reaches beyond Brazil. With an international career, she has presented it in cities and creative circuits such as New York, Paris and Portugal, and has taken part in initiatives on the African continent. She visited Burkina Faso at the invitation of the Embassy of Brazil and Feira Preta, strengthening cultural and creative exchanges between Brazil and Africa.",
+        "In 2025, on completing ten years, the brand went through a major process of repositioning and renewal, officially taking the name Isa Silva. The new visual and creative identity was developed in partnership with the studio Colletivo, symbolising a new phase of maturity, expansion and affirmation of her personal and professional path.",
+        "Beyond fashion, Isa Silva works as a speaker and strategic consultant, sharing her experience of entrepreneurship, brand positioning, the creative economy, diversity, culture and innovation. Her work connects creativity and business vision, helping to bring new perspectives and narratives to the market.",
+        "As a trans woman and travesti, she is also an active voice in the struggle for human rights and for the LGBTQIAPN+ community, using her path and her work as instruments of transformation, visibility and representation.",
+        "Her work reaffirms the power of a contemporary Brazilian fashion that is anticolonial, plural and socially committed. A path that turns identity into language, creativity into business and ancestry into future.",
+      ],
+      fr: [
+        "Isa Silva est styliste, directrice de création, entrepreneuse, consultante en stratégie, conférencière et influenceuse dans le monde des affaires. Née à Barreiras, à l'intérieur de l'État de Bahia, elle est l'un des grands noms de la mode d'auteur brésilienne contemporaine. Elle s'est formée au design et à la gestion de la mode à l'UNIFACS, à Bahia, et aux technologies de production du vêtement au SENAI São Paulo.",
+        "Fondatrice de la marque qui porte son nom, Isa Silva a construit un parcours guidé par la valorisation des ancestralités afro-brésilienne et autochtone, par la diversité, l'inclusion et la transformation sociale. Sous la devise « Croyez en votre axé », elle développe un langage créatif qui relie mode, identité, mémoire, culture et représentativité.",
+        "Ses créations ont été présentées sur d'importantes plateformes de la mode brésilienne, comme la Casa de Criadores et la São Paulo Fashion Week, avec une proposition de mode sans distinction de genre, qui célèbre la pluralité des corps et rompt avec les codes vestimentaires traditionnels.",
+        "Au fil de son parcours, elle a réalisé des collaborations remarquées avec de grandes marques et entreprises, parmi lesquelles Havaianas, Chandon, Disney, Vivo, Magalu, C&A et Tok&Stok, élargissant le dialogue entre mode, marché, culture et innovation.",
+        "Son travail dépasse aussi les frontières du Brésil. Avec une carrière internationale, elle l'a présenté dans des villes et des circuits créatifs comme New York, Paris et le Portugal, et a participé à des initiatives sur le continent africain. Elle s'est rendue au Burkina Faso à l'invitation de l'ambassade du Brésil et de Feira Preta, renforçant les échanges culturels et créatifs entre le Brésil et l'Afrique.",
+        "En 2025, pour ses dix ans, la marque a connu un important processus de repositionnement et de renouvellement de son identité, prenant officiellement le nom d'Isa Silva. La nouvelle identité visuelle et créative a été développée en partenariat avec le studio Colletivo, symbole d'une nouvelle phase de maturité, d'expansion et d'affirmation de son parcours personnel et professionnel.",
+        "Au-delà de la mode, Isa Silva est conférencière et consultante en stratégie, et partage son expérience de l'entrepreneuriat, du positionnement de marque, de l'économie créative, de la diversité, de la culture et de l'innovation. Son travail relie créativité et vision des affaires, contribuant à élargir la présence de nouveaux regards et de nouveaux récits sur le marché.",
+        "Femme trans et travesti, elle est aussi une voix active dans la lutte pour les droits humains et pour la communauté LGBTQIAPN+, faisant de son parcours et de son travail des instruments de transformation, de visibilité et de représentativité.",
+        "Sa création réaffirme la puissance d'une mode brésilienne contemporaine, anticoloniale, plurielle et socialement engagée. Un parcours qui transforme l'identité en langage, la créativité en entreprise et l'ancestralité en avenir.",
+      ],
+    },
+  },
+  {
+    id: "xizoro",
+    name: "Martinho José Cossa",
+    country: { pt: "Moçambique", en: "Mozambique", fr: "Mozambique" },
+    role: {
+      pt: "Diretor executivo da Xizoro, alfaiataria contemporânea",
+      en: "Executive director of Xizoro, contemporary tailoring",
+      fr: "Directeur exécutif de Xizoro, maison de tailleur contemporaine",
+    },
+    photo: "/designers/xizoro.webp",
+    logo: {
+      src: "/designers/logo-xizoro.webp",
+      width: 560,
+      height: 179,
+      alt: "Xizoro",
+      background: "#000000",
+    },
+    quote: {
+      pt: "«Raízes de ontem, roupa de amanhã»",
+      en: "“Yesterday's roots, tomorrow's clothes”",
+      fr: "« Racines d'hier, vêtements de demain »",
+    },
+    bioVisible: 2,
+    bio: {
+      pt: [
+        "A Xizoro trabalha no mundo da moda desde 2014, tendo-se consolidado como marca a partir de 2016. Sediada em Maputo, é uma casa de alfaiataria contemporânea especializada na confeção de fatos sob medida, com produção própria e uma equipa maioritariamente moçambicana que acompanha cada peça do conceito ao acabamento final. Ao longo deste percurso, já atendeu mais de 2000 clientes individuais e mais de 10 grandes empresas de renome, trabalhando com tecidos de alta qualidade e gramagem, do algodão ao cashmere, e com técnicas de corte e costura apuradas que garantem precisão e ajuste perfeito em cada encomenda.",
+        "A maior inspiração da Xizoro é África: a riqueza de habilidades, recursos e criatividade que o continente tem para oferecer. A marca nasce da convicção de que África deve ser vista não apenas como fonte de matéria-prima, mas como referência de excelência em tudo o que produz, e é essa visão que orienta cada peça, cada corte e cada decisão criativa.",
+        "Atualmente, a Xizoro está em processo de construção e montagem de uma fábrica própria, com a visão de contribuir para o mercado moçambicano de moda através da produção em larga escala para marcas nacionais. O projeto visa garantir a estas marcas um controlo de qualidade rigoroso, do início ao fim do processo produtivo, até à entrega do trabalho que os seus próprios clientes desejam.",
+        "Sob a direção executiva de Martinho José Cossa, a Xizoro continua a consolidar-se como referência em alfaiataria de autor em Moçambique, combinando técnica, uma identidade visual distintiva, em preto e dourado, e uma visão de futuro para a indústria da moda no país.",
+      ],
+      en: [
+        "Xizoro has worked in fashion since 2014 and established itself as a brand from 2016. Based in Maputo, it is a contemporary tailoring house specialising in made-to-measure suits, with its own production and a mostly Mozambican team that follows each piece from concept to final finish. Along the way it has served more than 2,000 individual clients and more than 10 major companies, working with high-quality fabrics, from cotton to cashmere, and refined cutting and sewing techniques that guarantee precision and a perfect fit in every order.",
+        "Xizoro's greatest inspiration is Africa: the wealth of skills, resources and creativity that the continent has to offer. The brand was born of the conviction that Africa should be seen not only as a source of raw materials, but as a benchmark of excellence in everything it produces, and it is this vision that guides every piece, every cut and every creative decision.",
+        "Xizoro is currently building and fitting out its own factory, with the aim of contributing to the Mozambican fashion market through large-scale production for national brands. The project seeks to guarantee these brands rigorous quality control, from the beginning to the end of the production process, through to the delivery of the work their own clients want.",
+        "Under the executive direction of Martinho José Cossa, Xizoro continues to establish itself as a reference for designer tailoring in Mozambique, combining technique, a distinctive visual identity in black and gold, and a vision of the future for the country's fashion industry.",
+      ],
+      fr: [
+        "Xizoro travaille dans la mode depuis 2014 et s'est affirmée comme marque à partir de 2016. Installée à Maputo, c'est une maison de tailleur contemporaine spécialisée dans la confection de costumes sur mesure, avec sa propre production et une équipe en majorité mozambicaine qui accompagne chaque pièce du concept à la finition. Au fil de ce parcours, elle a servi plus de 2 000 clients particuliers et plus de 10 grandes entreprises de renom, travaillant des tissus de haute qualité, du coton au cachemire, avec des techniques de coupe et de couture soignées qui garantissent précision et ajustement parfait à chaque commande.",
+        "La plus grande inspiration de Xizoro est l'Afrique : la richesse de savoir-faire, de ressources et de créativité que le continent a à offrir. La marque naît de la conviction que l'Afrique doit être vue non seulement comme une source de matières premières, mais comme une référence d'excellence dans tout ce qu'elle produit, et c'est cette vision qui oriente chaque pièce, chaque coupe et chaque décision créative.",
+        "Xizoro construit et équipe actuellement sa propre usine, avec l'ambition de contribuer au marché mozambicain de la mode par une production à grande échelle pour des marques nationales. Le projet vise à garantir à ces marques un contrôle de qualité rigoureux, du début à la fin du processus de production, jusqu'à la livraison du travail que souhaitent leurs propres clients.",
+        "Sous la direction exécutive de Martinho José Cossa, Xizoro continue de s'affirmer comme une référence du tailleur d'auteur au Mozambique, alliant technique, identité visuelle distinctive, en noir et or, et vision d'avenir pour l'industrie de la mode dans le pays.",
+      ],
+    },
+    collection: {
+      title: { pt: "Kunta Kinte", en: "Kunta Kinte", fr: "Kunta Kinte" },
+      visible: 5,
+      text: {
+        pt: [
+          "Tentaram mudar-lhe o nome. Chamaram-lhe Toby. Ele nunca esqueceu que era Kunta Kinte.",
+          "Filho do povo mandinga, foi arrancado da sua terra. Mas levou África dentro de si: na voz, no andar, na memória.",
+          "Agora imagina uma África que nunca foi acorrentada. Livre, forte e dona do seu futuro, onde os tambores e as estrelas falam a mesma língua.",
+          "É aí que nasce esta coleção: entre a África que resistiu e a África que sonhamos. Criada em Moçambique, com os pés na terra e os olhos no amanhã.",
+          "Cada peça é para quem sabe de onde vem e não tem medo de ir longe. Para quem entra numa sala e traz consigo todos os que vieram antes.",
+        ],
+        en: [
+          "They tried to change his name. They called him Toby. He never forgot that he was Kunta Kinte.",
+          "A son of the Mandinka people, he was torn from his land. But he carried Africa within him: in his voice, in his walk, in his memory.",
+          "Now imagine an Africa that was never chained. Free, strong and master of its own future, where the drums and the stars speak the same language.",
+          "That is where this collection is born: between the Africa that resisted and the Africa we dream of. Created in Mozambique, with its feet on the ground and its eyes on tomorrow.",
+          "Each piece is for those who know where they come from and are not afraid to go far. For those who walk into a room and bring with them everyone who came before.",
+        ],
+        fr: [
+          "On a voulu changer son nom. On l'a appelé Toby. Il n'a jamais oublié qu'il était Kunta Kinte.",
+          "Fils du peuple mandingue, il a été arraché à sa terre. Mais il a emporté l'Afrique en lui : dans la voix, dans la démarche, dans la mémoire.",
+          "Imagine maintenant une Afrique qui n'a jamais été enchaînée. Libre, forte et maîtresse de son avenir, où les tambours et les étoiles parlent la même langue.",
+          "C'est là que naît cette collection : entre l'Afrique qui a résisté et l'Afrique dont nous rêvons. Créée au Mozambique, les pieds sur terre et les yeux tournés vers demain.",
+          "Chaque pièce est pour ceux qui savent d'où ils viennent et n'ont pas peur d'aller loin. Pour ceux qui entrent dans une pièce et amènent avec eux tous ceux qui les ont précédés.",
         ],
       },
     },

@@ -1,155 +1,108 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { Star } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { Link } from "@/lib/i18n/navigation";
+import { Link, usePathname } from "@/lib/i18n/navigation";
+import { VictoriaSign } from "@/components/ui/VictoriaSign";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+
+const items = [
+  { href: "/designers", key: "designers" },
+  { href: "/patrocinadores", key: "sponsors" },
+  { href: "/parcerias", key: "partnerships" },
+  { href: "/contacto", key: "contact" },
+] as const;
+
+/** En la portada, AFWA aparece en el menú cuando la cabecera grande ya no se ve. */
+const MAST_GONE = 320;
 
 export function SiteHeader() {
   const t = useTranslations("nav");
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
-  const navItems = [
-    { href: "/designers", labelKey: "designers", isPage: true },
-    { href: "/patrocinadores", labelKey: "sponsors", isPage: true },
-    { href: "/parcerias", labelKey: "partnerships", isPage: true },
-    { href: "/contacto", labelKey: "contact", isPage: true },
-  ];
+  const pathname = usePathname();
+  const isHome = pathname === "/";
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    const onScroll = () => setScrolled(window.scrollY > MAST_GONE);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const scrollToSection = (href: string) => {
-    const id = href.replace("#", "");
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-    setIsMobileMenuOpen(false);
-  };
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => event.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const showName = !isHome || scrolled;
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-dark py-4" : "bg-transparent py-6"
-      }`}
-    >
-      <div className="content-max px-6 flex items-center justify-between">
-        {/* Logo */}
+    <header className="sticky top-0 z-50 bg-off-white border-b border-dark/20">
+      <div className="wrap h-(--head) flex items-center gap-4 lg:gap-10">
+        <VictoriaSign onLight className="text-[21px] lg:text-[25px]" />
+
         <Link
-          href="/victoria"
-          className="flex items-center gap-2 hover:opacity-80 transition-opacity"
+          href="/"
+          aria-label={t("home")}
+          tabIndex={showName ? undefined : -1}
+          className={`max-lg:hidden display text-red text-[40px] font-extrabold leading-none transition-opacity duration-300 ${
+            showName ? "" : "opacity-0 pointer-events-none"
+          }`}
         >
-          <Star
-            className="w-4 h-4 text-red fill-red animate-star"
-            strokeWidth={1.5}
-          />
-          <div className="flex flex-col items-center leading-tight">
-            <span className="font-sans text-[8px] md:text-[9px] uppercase tracking-[0.3em] text-off-white/70 mb-0.5">
-              {t("organization")}
-            </span>
-            <span className="font-serif text-lg md:text-xl tracking-[0.2em] text-gold italic">
-              VICTORIA
-            </span>
-            <span className="font-sans text-[10px] md:text-xs tracking-[0.25em] text-gold italic">
-              Models
-            </span>
-          </div>
-          <Star
-            className="w-4 h-4 text-red fill-red animate-star-delayed"
-            strokeWidth={1.5}
-          />
+          AFWA
         </Link>
 
-        {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
-          {navItems.map((item) =>
-            item.isPage ? (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="font-sans text-sm uppercase tracking-widest text-off-white hover:text-gold transition-colors"
-              >
-                {t(item.labelKey)}
-              </Link>
-            ) : (
-              <button
-                key={item.href}
-                onClick={() => scrollToSection(item.href)}
-                className="font-sans text-sm uppercase tracking-widest text-off-white hover:text-gold transition-colors"
-              >
-                {t(item.labelKey)}
-              </button>
-            )
-          )}
-          <LanguageSwitcher />
+        <nav className="hidden lg:block ml-auto">
+          <ul className="flex items-center gap-8">
+            {items.map(({ href, key }) => (
+              <li key={href}>
+                <Link
+                  href={href}
+                  aria-current={pathname === href ? "page" : undefined}
+                  className="inline-flex items-center h-11 text-base font-medium hover:text-red transition-colors aria-[current=page]:text-red"
+                >
+                  {t(key)}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </nav>
 
-        {/* Mobile Menu Button + Language Switcher */}
-        <div className="flex items-center gap-4 md:hidden">
+        <div className="max-lg:ml-auto flex items-center gap-1">
           <LanguageSwitcher />
           <button
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="text-off-white hover:text-gold transition-colors"
+            type="button"
+            onClick={() => setOpen(!open)}
             aria-label={t("menu")}
+            aria-expanded={open}
+            className="lg:hidden grid place-items-center w-11 h-11 -mr-2.5 cursor-pointer"
           >
-            <svg
-              className="w-6 h-6"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              {isMobileMenuOpen ? (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={1.5}
-                  d="M6 18L18 6M6 6l12 12"
-                />
-              ) : (
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={1.5}
-                  d="M4 6h16M4 12h16M4 18h16"
-                />
-              )}
-            </svg>
+            {open ? <X className="w-7 h-7" strokeWidth={1.5} /> : <Menu className="w-7 h-7" strokeWidth={1.5} />}
           </button>
         </div>
       </div>
 
-      {/* Mobile Menu */}
-      {isMobileMenuOpen && (
-        <div className="md:hidden bg-dark">
-          <nav className="flex flex-col py-4">
-            {navItems.map((item) =>
-              item.isPage ? (
+      {open && (
+        <nav className="lg:hidden absolute inset-x-0 top-full h-[calc(100dvh-var(--head))] overflow-auto bg-off-white border-t border-dark/20">
+          <ul className="wrap py-6">
+            {[{ href: "/", key: "home" } as const, ...items].map(({ href, key }) => (
+              <li key={href} className="border-b border-dark/20">
                 <Link
-                  key={item.href}
-                  href={item.href}
-                  className="font-sans text-sm uppercase tracking-widest text-off-white hover:text-gold transition-colors py-3 px-6 text-left block"
-                  onClick={() => setIsMobileMenuOpen(false)}
+                  href={href}
+                  onClick={() => setOpen(false)}
+                  aria-current={pathname === href ? "page" : undefined}
+                  className="display block py-5 text-4xl aria-[current=page]:text-red"
                 >
-                  {t(item.labelKey)}
+                  {t(key)}
                 </Link>
-              ) : (
-                <button
-                  key={item.href}
-                  onClick={() => scrollToSection(item.href)}
-                  className="font-sans text-sm uppercase tracking-widest text-off-white hover:text-gold transition-colors py-3 px-6 text-left"
-                >
-                  {t(item.labelKey)}
-                </button>
-              )
-            )}
-          </nav>
-        </div>
+              </li>
+            ))}
+          </ul>
+        </nav>
       )}
     </header>
   );
