@@ -27,7 +27,7 @@ export async function generateMetadata({
     openGraph: {
       title: t("pageTitle"),
       description: t("pageDescription"),
-      locale: locale === "pt" ? "pt_AO" : "en_US",
+      locale: locale === "pt" ? "pt_AO" : locale === "fr" ? "fr_FR" : "en_US",
       type: "website",
       images: imagenCompartir(locale),
     },

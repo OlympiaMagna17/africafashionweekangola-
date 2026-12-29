@@ -26,15 +26,15 @@ export async function generateMetadata({
     openGraph: {
       title: t("pageTitle"),
       description: t("pageDescription"),
-      locale: locale === "pt" ? "pt_AO" : "en_US",
+      locale: locale === "pt" ? "pt_AO" : locale === "fr" ? "fr_FR" : "en_US",
       type: "website",
-      images: imagenCompartir(locale),
+      images: imagenCompartir(locale, "victoria"),
     },
     twitter: {
       card: "summary_large_image",
       title: t("pageTitle"),
       description: t("pageDescription"),
-      images: imagenCompartir(locale),
+      images: imagenCompartir(locale, "victoria"),
     },
   };
 }
