@@ -4,13 +4,34 @@ import { designers } from "@/lib/content/designers";
 import { team } from "@/lib/content/team";
 import { CoverRotator } from "@/components/ui/CoverRotator";
 
+// Orden de las portadas, fijado a mano; quien no esté en la lista sale al final.
+const COVER_ORDER = [
+  "nana-tamakloe",
+  "isa-silva",
+  "xizoro",
+  "djni",
+  "alda-duarte",
+  "rui-lopes",
+  "analoyd",
+  "jofre-cardoso",
+  "wilfi-lemos",
+  "evalina",
+];
+
+const coverPosition = (id: string) => {
+  const position = COVER_ORDER.indexOf(id);
+  return position === -1 ? COVER_ORDER.length : position;
+};
+
 export async function Hero({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "hero" });
   // «27 a 30» en una línea, el mes en la otra y el año, última palabra, en rojo.
   const dates = t("dates").split(" ");
   const year = dates.pop();
   const lastDay = dates.findLastIndex((word) => /^\d/.test(word)) + 1;
-  const covers = [...designers, ...team].map(({ id, name, role, photo }) => ({ id, name, role: role[locale], photo }));
+  const covers = [...designers, ...team]
+    .sort((a, b) => coverPosition(a.id) - coverPosition(b.id))
+    .map(({ id, name, role, photo }) => ({ id, name, role: role[locale], photo }));
 
   return (
     <section id="hero" className="cover">
