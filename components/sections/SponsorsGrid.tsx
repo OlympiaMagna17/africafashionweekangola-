@@ -16,7 +16,7 @@ export async function SponsorsGrid({ locale }: { locale: Locale }) {
   return (
     <>
       {sponsors.length > 0 ? (
-        <section className="band bg-white-pure">
+        <section className="band">
           <div className="wrap">
             <p className="display t-quote max-w-[26em] mb-14 lg:mb-20">
               {t("intro.textBefore")}

@@ -5,7 +5,7 @@ export function VictoriaPortrait({ alt, priority = false }: { alt: string; prior
   return (
     <div className="gold-frame">
       <Image
-        src="/victoria/victoria-garcia-3.webp"
+        src="/victoria/victoria-garcia-4.webp"
         alt={alt}
         width={1000}
         height={1250}

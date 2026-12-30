@@ -19,7 +19,7 @@ export async function ModelsGrid({ locale }: { locale: Locale }) {
           <ul className={`grid grid-cols-2 md:grid-cols-3 gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${columns}`}>
             {models.map(({ id: model, name, photo }) => (
               <li key={model}>
-                <figure>
+                <figure className="group">
                   <Image
                     src={photo}
                     alt={name}
@@ -28,7 +28,7 @@ export async function ModelsGrid({ locale }: { locale: Locale }) {
                     unoptimized
                     className="w-full aspect-[3/4] object-cover"
                   />
-                  <figcaption className="display text-[clamp(1.3rem,2vw,1.8rem)] mt-4 lg:mt-5">{name}</figcaption>
+                  <figcaption className="display text-[clamp(1.3rem,2vw,1.8rem)] mt-4 lg:mt-5 transition-colors duration-250 group-hover:text-red">{name}</figcaption>
                 </figure>
               </li>
             ))}

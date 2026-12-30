@@ -66,7 +66,7 @@ export function victoriaData(locale: Locale, jobTitle: string, description: stri
       name: "Victória Garcia",
       jobTitle,
       description,
-      image: `${url}/victoria/victoria-garcia-3.webp`,
+      image: `${url}/victoria/victoria-garcia-4.webp`,
       url: page,
       worksFor: { ...agency, founder: undefined },
     },

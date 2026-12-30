@@ -10,7 +10,7 @@ const tarjetas = {
     alt: "Africa Fashion Week Angola 2027",
   },
   victoria: {
-    archivo: (locale: string) => `/compartir/victoria/${locale}/afwa2027.jpg`,
+    archivo: (locale: string) => `/compartir/victoria-2/${locale}/afwa2027.jpg`,
     width: 1200,
     height: 630,
     alt: "Victória Garcia, Africa Fashion Week Angola 2027",
