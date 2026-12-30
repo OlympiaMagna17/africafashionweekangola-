@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/site";
 import { participants } from "@/lib/content/participants";
 import { sponsors } from "@/lib/content/sponsors";
 
-const { url, name, shortName, dates } = siteConfig;
+const { url, name, shortName, dates, socials } = siteConfig;
 const EVENT = `${url}/#evento`;
 const SITE = `${url}/#web`;
 const AGENCY = `${url}/#victoria-models`;
@@ -27,6 +27,7 @@ export function eventData(locale: Locale, description: string) {
         name: `${name} ${dates.year}`,
         alternateName: `${shortName} ${dates.year}`,
         url: page,
+        sameAs: [socials.instagram, socials.linkedin],
         description,
         image: imagenCompartir(locale).map((image) => `${url}${image.url}`),
         startDate: dates.start,

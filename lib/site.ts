@@ -13,7 +13,8 @@ export const siteConfig = {
   },
   location: "Luanda, Angola",
   socials: {
-    instagram: "https://instagram.com/africafashionweekangola",
+    instagram: "https://www.instagram.com/afwangola/",
+    linkedin: "https://www.linkedin.com/in/afwangola/",
     facebook: "https://facebook.com/africafashionweekangola",
     email: "afwangola@gmail.com",
   },

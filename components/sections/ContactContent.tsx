@@ -15,7 +15,7 @@ export async function ContactContent({ locale }: { locale: Locale }) {
   const socials = [
     { label: "Instagram", href: siteConfig.socials.instagram },
     { label: "Facebook", href: siteConfig.socials.facebook },
-    { label: "LinkedIn", href: "https://linkedin.com/company/africafashionweekangola" },
+    { label: "LinkedIn", href: siteConfig.socials.linkedin },
   ];
   const external = (href: string) =>
     href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {};
