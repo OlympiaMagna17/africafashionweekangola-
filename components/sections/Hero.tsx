@@ -24,7 +24,7 @@ export async function Hero({ locale }: { locale: Locale }) {
       <div className="wrap cover-body">
         <div className="cover-text">
           <h2 className="display cover-side">{t("title")}</h2>
-          <p className="display t-3 italic mt-3 lg:mt-4">{t("theme")}</p>
+          <p className="display t-sub italic mt-3 lg:mt-4">{t("theme")}</p>
         </div>
         <CoverRotator covers={covers} />
         <div className="cover-text text-right">

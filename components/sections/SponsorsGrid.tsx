@@ -34,12 +34,12 @@ export async function SponsorsGrid({ locale }: { locale: Locale }) {
         <section className="band on-slate">
           <div className="wrap">
             <div className="grid lg:grid-cols-12 gap-y-8 lg:gap-x-16 items-end">
-              <h2 className="display t-2 lg:col-span-7">{keepSeparators(t("placeholder.title"))}</h2>
+              <h2 className="display t-title lg:col-span-7">{keepSeparators(t("placeholder.title"))}</h2>
               <p className="text-lg lg:text-xl leading-relaxed lg:col-span-5">{t("placeholder.description")}</p>
             </div>
             <ul className="grid lg:grid-cols-3 border-y border-gold mt-14 lg:mt-20 py-6 lg:py-12 text-center">
               {tiers.map((tier) => (
-                <li key={tier} className="display italic text-gold text-[clamp(3rem,6.4vw,6rem)] py-4">
+                <li key={tier} className="display italic text-gold t-title py-4">
                   {t(`placeholder.tiers.${tier}`)}
                 </li>
               ))}
@@ -55,7 +55,7 @@ export async function SponsorsGrid({ locale }: { locale: Locale }) {
             {sectors.map((sector) => (
               <li
                 key={sector}
-                className="display text-[clamp(1.8rem,3.2vw,3rem)] py-5 lg:py-6 border-b border-dark/20"
+                className="display t-sub py-5 lg:py-6 border-b border-dark/20"
               >
                 {t(`placeholder.sectors.${sector}`)}
               </li>

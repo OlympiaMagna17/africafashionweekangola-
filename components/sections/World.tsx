@@ -16,7 +16,7 @@ export async function World({ locale }: { locale: Locale }) {
   return (
     <section id="mundo" className="on-slate py-16 lg:py-20">
       <div className="wrap grid lg:grid-cols-12 gap-y-10 lg:gap-x-16 items-center max-lg:text-center">
-        <h2 className="display text-[clamp(2.2rem,4vw,3.75rem)] lg:col-span-5">{t("world")}</h2>
+        <h2 className="display t-title lg:col-span-5">{t("world")}</h2>
         <div className="@container relative lg:col-span-7">
           <Image
             src="/mapa-mundo.svg"

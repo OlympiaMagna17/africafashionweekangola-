@@ -6,7 +6,7 @@ export async function VisionMission({ locale }: { locale: Locale }) {
   const vision = await getTranslations({ locale, namespace: "visao" });
   const mission = await getTranslations({ locale, namespace: "missao" });
   const box = "p-7 sm:p-10 lg:p-12 xl:p-14";
-  const title = "display text-[clamp(2.1rem,3.4vw,3.2rem)] mb-6 lg:mb-8";
+  const title = "display t-title mb-6 lg:mb-8";
 
   return (
     <section className="py-20 lg:py-28">
@@ -23,7 +23,7 @@ export async function VisionMission({ locale }: { locale: Locale }) {
           <h2 className={title}>{mission("title")}</h2>
           <p>{mission("description")}</p>
           <figure className="mt-7 lg:mt-8">
-            <blockquote className="display italic font-normal text-gold text-[clamp(1.5rem,1.65vw,1.55rem)] leading-snug text-pretty">
+            <blockquote className="display italic font-normal text-gold text-2xl leading-snug text-pretty">
               «{mission("quote")}»
             </blockquote>
             <figcaption className="mt-4 text-base">{mission("quoteAuthor")}</figcaption>

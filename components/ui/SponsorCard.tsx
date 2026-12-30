@@ -11,7 +11,7 @@ export function SponsorCard({ sponsor }: { sponsor: Partner }) {
         {image ? (
           <Image src={image} alt={name ?? ""} fill unoptimized className="object-contain p-8" />
         ) : (
-          <span className="display t-3">{name}</span>
+          <span className="display t-sub">{name}</span>
         )}
       </div>
       <div className="px-4 pb-5">

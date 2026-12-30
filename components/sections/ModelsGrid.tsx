@@ -28,7 +28,7 @@ export async function ModelsGrid({ locale }: { locale: Locale }) {
                     unoptimized
                     className="w-full aspect-[3/4] object-cover"
                   />
-                  <figcaption className="display text-[clamp(1.3rem,2vw,1.8rem)] mt-4 lg:mt-5 transition-colors duration-250 group-hover:text-red">{name}</figcaption>
+                  <figcaption className="display t-name mt-4 lg:mt-5 transition-colors duration-250 group-hover:text-red">{name}</figcaption>
                 </figure>
               </li>
             ))}

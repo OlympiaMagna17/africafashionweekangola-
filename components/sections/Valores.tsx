@@ -19,8 +19,8 @@ export async function Valores({ locale }: { locale: Locale }) {
     <section id="valores" className="band on-slate">
       <div className="wrap">
         <div className="text-center mb-10 lg:mb-16">
-          <h2 className="display t-2">{t("title")}</h2>
-          <p className="display t-3 italic text-gold mt-4 lg:mt-5">{t("label")}</p>
+          <h2 className="display t-title">{t("title")}</h2>
+          <p className="display t-sub italic text-gold mt-4 lg:mt-5">{t("label")}</p>
         </div>
         <ul className="pillars-list">
           {pillars.map(({ key, image, height }, i) => (
@@ -30,7 +30,7 @@ export async function Valores({ locale }: { locale: Locale }) {
                 <img src={`/pilares/${image}.webp`} width={640} height={height} alt={t(`${key}.alt`)} loading="lazy" decoding="async" />
               </div>
               <div className="pillar-text">
-                <h3 className="display">{t(`${key}.title`)}</h3>
+                <h3 className="display t-sub">{t(`${key}.title`)}</h3>
                 <p>{t(`${key}.description`)}</p>
               </div>
             </li>

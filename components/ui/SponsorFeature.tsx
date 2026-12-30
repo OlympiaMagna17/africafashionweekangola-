@@ -20,7 +20,7 @@ export function SponsorFeature({ sponsor, locale }: { sponsor: Sponsor; locale: 
         className="lg:col-span-7 w-full max-w-[640px] h-auto mix-blend-multiply brightness-[1.02]"
       />
       <div className="lg:col-span-5">
-        <h2 className="display text-[clamp(2.1rem,3.4vw,3.25rem)]">{name}</h2>
+        <h2 className="display t-title">{name}</h2>
         {contribution && <p className="text-lg lg:text-xl leading-relaxed mt-5">{contribution[locale]}</p>}
       </div>
     </li>

@@ -55,7 +55,7 @@ export function CoverRotator({ covers }: { covers: Cover[] }) {
       </Link>
       <figcaption className="cover-caption">
         <Link href={href} className="group block">
-          <span className="display t-3 block group-hover:underline decoration-1 underline-offset-4">{name}</span>
+          <span className="display t-sub block group-hover:underline decoration-1 underline-offset-4">{name}</span>
           <span className="block text-base mt-1">{role}</span>
         </Link>
         <button

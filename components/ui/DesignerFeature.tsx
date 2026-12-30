@@ -102,10 +102,10 @@ export function DesignerFeature({ designer, locale, photoRight, labels }: Design
 
         <div className="lg:col-span-7">
           {label && <p className="rubric">{label[locale]}</p>}
-          <h2 id={`${id}-name`} className="display t-2">
+          <h2 id={`${id}-name`} className="display t-title">
             {name}
           </h2>
-          <p className="display t-3 italic mt-4">{designer.role[locale]}</p>
+          <p className="display t-sub italic mt-4">{designer.role[locale]}</p>
 
           {quote && <p className="display t-quote text-red mt-10 lg:mt-12">{quote[locale]}</p>}
 
@@ -119,7 +119,7 @@ export function DesignerFeature({ designer, locale, photoRight, labels }: Design
           {collection && (
             <div className="mt-14 lg:mt-16">
               <p className="rubric mb-7">{collection.label?.[locale] ?? labels.collection}</p>
-              <h3 className="display text-[clamp(2rem,3.2vw,3rem)] mb-6">
+              <h3 className="display t-title mb-6">
                 {keepSeparators(collection.title[locale])}
               </h3>
               <Paragraphs texts={collection.text[locale].slice(0, collection.visible)} />
@@ -139,7 +139,7 @@ export function DesignerFeature({ designer, locale, photoRight, labels }: Design
                   const [year, text] = item.split(" · ");
                   return (
                     <li key={item} className="flex items-baseline gap-6 py-4 border-b border-dark/20">
-                      <span className="display t-3 text-red shrink-0 w-16">{year}</span>
+                      <span className="display t-sub text-red shrink-0 w-16">{year}</span>
                       <span>{text}</span>
                     </li>
                   );

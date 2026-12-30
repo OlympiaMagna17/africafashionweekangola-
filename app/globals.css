@@ -11,6 +11,13 @@
   --color-red: #E01E37;
   --color-red-deep: #C41A30;
   --color-white-pure: #FFFFFF;
+  /* Letra de los titulares: solo estos seis tamaños en toda la web (.t-page … .t-name) */
+  --fs-page: clamp(2.9rem, 8.6vw, 7.75rem);
+  --fs-figure: clamp(3rem, 5vw, 4.5rem);
+  --fs-title: clamp(2rem, 3.4vw, 3rem);
+  --fs-quote: clamp(1.5rem, 2.4vw, 2.125rem);
+  --fs-sub: 1.5rem;
+  --fs-name: clamp(1.15rem, 1.7vw, 1.5rem);
   /* El único gris de los fondos oscuros de toda la web */
   --color-slate: #747878;
 
@@ -53,6 +60,10 @@
   }
 
   @media (min-width: 1024px) {
+    :root {
+      --fs-sub: clamp(1.45rem, 1.95vw, 1.75rem);
+    }
+
     body {
       font-size: 18px;
     }
@@ -86,22 +97,41 @@
     text-wrap: balance;
   }
 
-  .t-1 {
-    font-size: clamp(2.9rem, 9vw, 8.5rem);
+  /* El nombre de la página */
+  .t-page {
+    font-size: var(--fs-page);
   }
 
-  .t-2 {
+  .t-page-long {
     font-size: clamp(2.45rem, 5.8vw, 5.5rem);
   }
 
-  .t-3 {
-    font-size: clamp(1.6rem, 2.2vw, 2rem);
+  /* Cifras */
+  .t-figure {
+    font-size: var(--fs-figure);
+  }
+
+  /* Todos los demás títulos, exactamente iguales */
+  .t-title {
+    font-size: var(--fs-title);
+    line-height: 1.12;
+  }
+
+  /* Nombres en cuadrícula: modelos y países */
+  .t-name {
+    font-size: var(--fs-name);
+    line-height: 1.2;
+  }
+
+  /* Subtítulos y listas */
+  .t-sub {
+    font-size: var(--fs-sub);
     font-variation-settings: "opsz" 8;
     line-height: 1.16;
   }
 
   .t-quote {
-    font-size: clamp(1.6rem, 3vw, 2.75rem);
+    font-size: var(--fs-quote);
     font-style: italic;
     font-weight: 400;
     font-variation-settings: "opsz" 11;
@@ -398,13 +428,11 @@
   .pillar-text h3 {
     min-height: 2.28em;
     margin-top: 24px;
-    font-size: clamp(1.45rem, 1.95vw, 1.75rem);
     line-height: 1.14;
   }
 
   .pillar-text p {
     margin-top: 12px;
-    font-size: 17px;
     line-height: 1.6;
   }
 
@@ -427,11 +455,6 @@
     .pillar-text h3 {
       min-height: 0;
       margin-top: 0;
-      font-size: 1.6rem;
-    }
-
-    .pillar-text p {
-      font-size: 18px;
     }
   }
 
@@ -599,7 +622,7 @@
   }
 
   .cover-side {
-    font-size: clamp(1.6rem, 3.1vw, 3.1rem);
+    font-size: var(--fs-sub);
   }
 
   @media (min-width: 1024px) {
@@ -632,6 +655,10 @@
 
     .cover-mast {
       font-variation-settings: "opsz" 22;
+    }
+
+    .cover-side {
+      font-size: var(--fs-title);
     }
 
     .cover-text {

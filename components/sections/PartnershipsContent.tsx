@@ -28,7 +28,7 @@ function Flag({ code, className }: { code: string; className: string }) {
 function SectionTitle({ title, text }: { title: string; text: string }) {
   return (
     <div className="grid lg:grid-cols-2 gap-y-6 lg:gap-x-[72px] items-end mb-12 lg:mb-16">
-      <h2 className="display t-2">{title}</h2>
+      <h2 className="display t-title">{title}</h2>
       <p className="text-lg lg:text-xl leading-relaxed">{text}</p>
     </div>
   );
@@ -61,7 +61,7 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
               <Link
                 href="/contacto"
                 locale={locale}
-                className="display block border-y border-gold py-12 lg:py-20 text-center italic text-gold text-[clamp(2.3rem,6vw,5.75rem)] hover:bg-gold hover:text-ink transition-colors duration-300"
+                className="display block border-y border-gold py-12 lg:py-20 text-center italic text-gold t-title hover:bg-gold hover:text-ink transition-colors duration-300"
               >
                 {t("sections.partners.placeholder")}
               </Link>
@@ -76,7 +76,7 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
           <PartnerList
             list={institutionalSupport}
             empty={
-              <p className="display italic t-3 border-y border-gold py-10 text-center">
+              <p className="display italic t-sub border-y border-gold py-10 text-center">
                 {t("sections.institutional.emptyText")}
               </p>
             }
@@ -88,10 +88,10 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
         <div className="wrap">
           <p className="rubric">{t("sections.hostCountry.label")}</p>
           <p className="flex items-center gap-6 lg:gap-12 mb-20 lg:mb-28">
-            <span className="display text-red text-[clamp(4rem,14vw,13rem)] leading-none">
+            <span className="display text-red t-page leading-none">
               {t("sections.hostCountry.name")}
             </span>
-            <Flag code="ao" className="w-[clamp(72px,14vw,200px)] h-auto" />
+            <Flag code="ao" className="w-[clamp(60px,9vw,128px)] h-auto" />
           </p>
 
           <SectionTitle title={t("sections.countries.label")} text={t("sections.countries.description")} />
@@ -99,7 +99,7 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
             {africanCountries.map(({ id }) => (
               <li key={id} className="flex items-center gap-3 lg:gap-5 py-4 lg:py-5 border-b border-dark/20">
                 <Flag code={id} className="w-9 lg:w-12 h-auto" />
-                <span className="display text-[clamp(1.1rem,1.8vw,1.6rem)] leading-tight">{t(`countries.${id}`)}</span>
+                <span className="display t-name">{t(`countries.${id}`)}</span>
               </li>
             ))}
           </ul>
@@ -113,7 +113,7 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
             {specialGuests.map(({ id, flag, type }) => (
               <li key={id} className="flex items-center gap-5 py-5 border-b border-ink/40">
                 {flag && <Flag code={id} className="w-14 lg:w-16 h-auto" />}
-                <span className="display text-[clamp(1.8rem,3.2vw,3rem)]">{t(`guests.${id}`)}</span>
+                <span className="display t-sub">{t(`guests.${id}`)}</span>
                 {type === "organization" && (
                   <span className="ml-auto text-base">{t("sections.hostCountry.organization")}</span>
                 )}

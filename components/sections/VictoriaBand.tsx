@@ -14,10 +14,10 @@ export async function VictoriaBand({ locale }: { locale: Locale }) {
           <VictoriaPortrait alt={t("hero.title")} />
         </div>
         <div className="lg:col-span-7">
-          <h2 className="display t-2">{t("visionary.title")}</h2>
+          <h2 className="display t-title">{t("visionary.title")}</h2>
           <p className="display t-quote text-red mt-8 lg:mt-10">«{t("quote1")}»</p>
           <p className="mt-8 lg:mt-10 max-w-[62ch]">{t("visionary.paragraph1")}</p>
-          <p className="display t-3 mt-8 lg:mt-10">{t("hero.title")}</p>
+          <p className="display t-sub mt-8 lg:mt-10">{t("hero.title")}</p>
           <p className="mt-1">{t("hero.label")}</p>
           <Link href="/victoria" locale={locale} className="btn mt-8 lg:mt-10">
             {t("meet")}

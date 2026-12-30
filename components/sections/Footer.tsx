@@ -17,7 +17,7 @@ export async function Footer({ locale }: { locale: Locale }) {
     <footer id="footer" className="on-slate border-t border-off-white/35 pt-10 lg:pt-12 pb-6">
       <div className="wrap">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-x-12 gap-y-4">
-          <p className="display t-3 text-gold whitespace-nowrap">{t("logo")}</p>
+          <p className="display t-sub text-gold whitespace-nowrap">{t("logo")}</p>
           <div className="flex flex-col xl:flex-row items-center lg:max-xl:items-end gap-x-10">
             <ul className="flex flex-col sm:flex-row items-center gap-x-10">
               <li>
