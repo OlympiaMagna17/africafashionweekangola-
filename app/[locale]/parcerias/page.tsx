@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { imagenCompartir } from "@/lib/seo";
+import { alternativas, imagenCompartir } from "@/lib/seo";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PageHero } from "@/components/ui/PageHero";
 import { PartnershipsContent } from "@/components/sections/PartnershipsContent";
@@ -18,12 +18,7 @@ export async function generateMetadata({
   return {
     title: t("pageTitle"),
     description: t("pageDescription"),
-    alternates: {
-      languages: {
-        pt: "/pt/parcerias",
-        en: "/en/parcerias",
-      },
-    },
+    alternates: alternativas(locale, "/parcerias"),
     openGraph: {
       title: t("pageTitle"),
       description: t("pageDescription"),

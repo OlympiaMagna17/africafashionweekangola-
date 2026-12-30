@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "cd out && for f in pt.html en.html fr.html pt/*.html en/*.html fr/*.html; do mkdir -p \"${f%.html}\" && cp \"$f\" \"${f%.html}/index.html\"; done",
     "start": "next start",
     "lint": "next lint"
   },

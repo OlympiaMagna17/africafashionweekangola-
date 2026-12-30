@@ -19,7 +19,9 @@ const SECONDS = 4.5;
 /** Un estilista o profesional distinto en portada cada pocos segundos, con botón para pararlo. */
 export function CoverRotator({ covers }: { covers: Cover[] }) {
   const t = useTranslations("hero");
-  const [current, setCurrent] = useState(0);
+  // Cuántas veces ha cambiado la portada: cada foto se pide un turno antes de salir, no todas de golpe.
+  const [turn, setTurn] = useState(0);
+  const current = turn % covers.length;
   const [playing, setPlaying] = useState(true);
 
   useEffect(() => {
@@ -28,9 +30,9 @@ export function CoverRotator({ covers }: { covers: Cover[] }) {
 
   useEffect(() => {
     if (!playing) return;
-    const timer = setInterval(() => setCurrent((n) => (n + 1) % covers.length), SECONDS * 1000);
+    const timer = setInterval(() => setTurn((n) => n + 1), SECONDS * 1000);
     return () => clearInterval(timer);
-  }, [playing, covers.length]);
+  }, [playing]);
 
   const { href, name, role } = covers[current];
   const Icon = playing ? Pause : Play;
@@ -38,7 +40,7 @@ export function CoverRotator({ covers }: { covers: Cover[] }) {
   return (
     <figure className="cover-figure">
       <Link href={href} className="cover-photo" tabIndex={-1} aria-hidden="true">
-        {covers.map((cover, index) => (
+        {covers.slice(0, turn + 2).map((cover, index) => (
           <Image
             key={cover.id}
             src={cover.photo}

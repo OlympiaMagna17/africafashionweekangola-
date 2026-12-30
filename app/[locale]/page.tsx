@@ -1,5 +1,7 @@
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n";
+import { eventData } from "@/lib/structured-data";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Hero } from "@/components/sections/Hero";
 import { VictoriaBand } from "@/components/sections/VictoriaBand";
@@ -13,9 +15,11 @@ import { Footer } from "@/components/sections/Footer";
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "metadata" });
 
   return (
     <>
+      <JsonLd data={eventData(locale, t("description"))} />
       <SiteHeader />
       <main>
         <Hero locale={locale} />

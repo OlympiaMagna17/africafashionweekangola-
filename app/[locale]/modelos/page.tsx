@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { imagenCompartir } from "@/lib/seo";
+import { alternativas, imagenCompartir } from "@/lib/seo";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PageHero } from "@/components/ui/PageHero";
 import { ModelsGrid } from "@/components/sections/ModelsGrid";
@@ -21,14 +21,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: {
-      canonical: `/${locale}/modelos`,
-      languages: {
-        pt: "/pt/modelos",
-        en: "/en/modelos",
-        fr: "/fr/modelos",
-      },
-    },
+    alternates: alternativas(locale, "/modelos"),
     openGraph: {
       title,
       description,

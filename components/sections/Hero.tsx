@@ -16,7 +16,10 @@ export async function Hero({ locale }: { locale: Locale }) {
 
   return (
     <section id="hero" className="cover">
-      <h1 className="cover-mast">{t("logo")}</h1>
+      <h1 className="cover-mast">
+        {t("logo")}
+        <span className="sr-only"> – {t("title")} {year}</span>
+      </h1>
 
       <div className="wrap cover-body">
         <div className="cover-text">

@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "África Fashion Week Angola",
+  name: "Africa Fashion Week Angola",
   shortName: "AFWA",
   description:
     "Celebrando a excelência da moda africana. Afrofuturismo. 27 a 30 de Janeiro de 2027, Luanda, Angola.",
@@ -8,6 +8,8 @@ export const siteConfig = {
   dates: {
     display: "27 A 30 DE JANEIRO 2027",
     year: 2027,
+    start: "2027-01-27",
+    end: "2027-01-30",
   },
   location: "Luanda, Angola",
   socials: {

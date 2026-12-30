@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { team } from "@/lib/content/participants";
-import { imagenCompartir } from "@/lib/seo";
+import { alternativas, imagenCompartir } from "@/lib/seo";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PageHero } from "@/components/ui/PageHero";
 import { NameIndex } from "@/components/ui/NameIndex";
@@ -24,14 +24,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: {
-      canonical: `/${locale}/beleza-e-musica`,
-      languages: {
-        pt: "/pt/beleza-e-musica",
-        en: "/en/beleza-e-musica",
-        fr: "/fr/beleza-e-musica",
-      },
-    },
+    alternates: alternativas(locale, "/beleza-e-musica"),
     openGraph: {
       title,
       description,

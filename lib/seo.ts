@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import type { Locale } from "@/i18n";
+import { locales, type Locale } from "@/i18n";
 
 const tarjetas = {
   portada: {
@@ -26,6 +26,17 @@ export function imagenCompartir(locale: Locale | string, tarjeta: keyof typeof t
   return [{ url: archivo(locale), width, height, alt }];
 }
 
+/** Dirección oficial de una página y sus versiones en los demás idiomas. */
+export function alternativas(locale: Locale | string, path = "") {
+  return {
+    canonical: `/${locale}${path}`,
+    languages: {
+      ...Object.fromEntries(locales.map((l) => [l, `/${l}${path}`])),
+      "x-default": `/pt${path}`,
+    },
+  };
+}
+
 /** Datos de la portada en un idioma; también los usa la dirección sin idioma. */
 export async function metadatosPortada(locale: Locale | string): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "metadata" });
@@ -38,14 +49,7 @@ export async function metadatosPortada(locale: Locale | string): Promise<Metadat
       icon: "/favicon.ico",
       apple: "/apple-touch-icon.png",
     },
-    alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        pt: "/pt",
-        en: "/en",
-        fr: "/fr",
-      },
-    },
+    alternates: alternativas(locale),
     openGraph: {
       title: t("title"),
       description: t("description"),

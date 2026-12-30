@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { imagenCompartir } from "@/lib/seo";
+import { alternativas, imagenCompartir } from "@/lib/seo";
+import { victoriaData } from "@/lib/structured-data";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Footer } from "@/components/sections/Footer";
 import { VictoriaContent } from "@/components/sections/VictoriaContent";
@@ -17,12 +19,7 @@ export async function generateMetadata({
   return {
     title: t("pageTitle"),
     description: t("pageDescription"),
-    alternates: {
-      languages: {
-        pt: "/pt/victoria",
-        en: "/en/victoria",
-      },
-    },
+    alternates: alternativas(locale, "/victoria"),
     openGraph: {
       title: t("pageTitle"),
       description: t("pageDescription"),
@@ -46,9 +43,11 @@ export default async function VictoriaPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "victoria" });
 
   return (
     <>
+      <JsonLd data={victoriaData(locale, t("hero.label"), t("pageDescription"))} />
       <SiteHeader />
       <VictoriaContent locale={locale} />
       <Footer locale={locale} />

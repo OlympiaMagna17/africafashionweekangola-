@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { imagenCompartir } from "@/lib/seo";
+import { alternativas, imagenCompartir } from "@/lib/seo";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { PageHero } from "@/components/ui/PageHero";
 import { SponsorsGrid } from "@/components/sections/SponsorsGrid";
@@ -18,12 +18,7 @@ export async function generateMetadata({
   return {
     title: t("pageTitle"),
     description: t("pageDescription"),
-    alternates: {
-      languages: {
-        pt: "/pt/patrocinadores",
-        en: "/en/patrocinadores",
-      },
-    },
+    alternates: alternativas(locale, "/patrocinadores"),
     openGraph: {
       title: t("pageTitle"),
       description: t("pageDescription"),
