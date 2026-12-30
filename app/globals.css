@@ -378,11 +378,11 @@
     }
   }
 
-  /* La firma del pie: la misma letra manuscrita que en FOMOMad, en dorado fuerte y grande */
+  /* La firma del pie: la misma letra manuscrita que en FOMOMad, en dorado fuerte */
   .credit {
     margin-left: 0.4em;
     font-family: var(--font-pinyon), cursive;
-    font-size: 40px;
+    font-size: 27px;
     font-weight: 400;
     line-height: 1;
     color: #ffcf26;
