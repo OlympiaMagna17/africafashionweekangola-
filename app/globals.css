@@ -222,7 +222,7 @@
   .gold-frame::before {
     z-index: 0;
     inset: var(--gap);
-    box-shadow: 0 0 calc(var(--gap) * 1.1) calc(var(--gap) * 0.45) #f7c53a;
+    box-shadow: 0 0 calc(var(--gap) * 1.2) calc(var(--gap) * 0.6) #fdc92f;
     animation: gold-breathe 5s ease-in-out infinite;
   }
 
@@ -231,10 +231,10 @@
     z-index: 1;
     inset: -30%;
     background: conic-gradient(
-      transparent 0 74%,
-      rgb(240 194 58 / 0.8) 84%,
-      #fff8dc 87%,
-      rgb(240 194 58 / 0.8) 90%,
+      transparent 0 71%,
+      rgb(250 200 48 / 0.95) 83%,
+      #fffdf2 87%,
+      rgb(250 200 48 / 0.95) 91%,
       transparent
     );
     animation: gold-glint 12s linear infinite;
@@ -260,7 +260,7 @@
   @keyframes gold-breathe {
     0%,
     100% {
-      opacity: 0.05;
+      opacity: 0.12;
     }
     50% {
       opacity: 1;
