@@ -15,7 +15,7 @@ export async function DesignersGrid({ locale }: { locale: Locale }) {
         <div className="wrap text-center">
           <p className="display t-title max-w-[28ch] mx-auto">{t("intro")}</p>
           <p className="mt-6">
-            {tHero("location")}, {tHero("dates")}
+            {tHero("location")}, {tHero("datesInText")}
           </p>
           <nav aria-label={t("hero.title")} className="mt-14 lg:mt-20">
             <NameIndex people={designers} />

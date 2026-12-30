@@ -1,8 +1,12 @@
+type Localized = Record<"pt" | "en" | "fr", string>;
+
 export interface Partner {
   id: string;
   name?: string;
   country?: string;
   image?: string;
+  /** Con ficha propia: qué hace, qué aporta al evento y su web. */
+  profile?: { role: Localized; contribution: Localized; url: string };
 }
 
 export interface Country {
@@ -47,10 +51,27 @@ export const partnershipsContent = {
   },
 };
 
-// 10 slots para Parcerias
-export const partners: Partner[] = Array.from({ length: 10 }, (_, i) => ({
-  id: `partner-${String(i + 1).padStart(2, "0")}`,
-}));
+// Parcerias confirmadas
+export const partners: Partner[] = [
+  {
+    id: "janice-souza",
+    name: "Janice Souza",
+    image: "/parcerias/janice-souza.svg",
+    profile: {
+      role: {
+        pt: "Direção criativa e design web",
+        en: "Creative direction and web design",
+        fr: "Direction artistique et design web",
+      },
+      contribution: {
+        pt: "A casa digital do AFWA, em três línguas, para que a moda angolana chegue a todo o mundo.",
+        en: "AFWA's digital home, in three languages, so that Angolan fashion can reach the whole world.",
+        fr: "La maison numérique de l'AFWA, en trois langues, pour que la mode angolaise rayonne dans le monde entier.",
+      },
+      url: "https://janicesouza.com",
+    },
+  },
+];
 
 // 5 slots para Apoios Institucionais
 export const institutionalSupport: Partner[] = Array.from({ length: 5 }, (_, i) => ({
@@ -63,6 +84,7 @@ export const africanCountries: Country[] = [
   { id: "bw", name: "Botswana", flag: "🇧🇼" },
   { id: "cv", name: "Cabo Verde", flag: "🇨🇻" },
   { id: "ci", name: "Costa do Marfim", flag: "🇨🇮" },
+  { id: "sz", name: "Essuatíni", flag: "🇸🇿" },
   { id: "gh", name: "Gana", flag: "🇬🇭" },
   { id: "gw", name: "Guiné-Bissau", flag: "🇬🇼" },
   { id: "gq", name: "Guiné Equatorial", flag: "🇬🇶" },
@@ -75,7 +97,6 @@ export const africanCountries: Country[] = [
   { id: "cd", name: "R.D. Congo", flag: "🇨🇩" },
   { id: "st", name: "São Tomé e Príncipe", flag: "🇸🇹" },
   { id: "sn", name: "Senegal", flag: "🇸🇳" },
-  { id: "sz", name: "Suazilândia", flag: "🇸🇿" },
   { id: "tz", name: "Tanzânia", flag: "🇹🇿" },
   { id: "zm", name: "Zâmbia", flag: "🇿🇲" },
   { id: "zw", name: "Zimbabwe", flag: "🇿🇼" },

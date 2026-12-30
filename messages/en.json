@@ -13,7 +13,7 @@
     "partnerships": "Partnerships",
     "contact": "Contact",
     "back": "Back",
-    "organization": "Organization",
+    "organization": "Organisation",
     "menu": "Menu"
   },
   "hero": {
@@ -21,6 +21,7 @@
     "title": "Africa Fashion Week Angola",
     "theme": "Afrofuturism",
     "dates": "27–30 January 2027",
+    "datesInText": "27–30 January 2027",
     "location": "Luanda, Angola",
     "pause": "Pause the covers",
     "play": "Play the covers"
@@ -28,8 +29,8 @@
   "apresentacao": {
     "label": "About",
     "title": "A Celebration of Africa's Future",
-    "paragraph1": "Africa Fashion Week Angola (AFWA) is an event taking place in Luanda Province, Angola, from 27 to 30 January 2027. Under the theme 'Afrofuturism', our mission is to establish AFWA as a global platform celebrating African fashion and the exceptionally creative talents of designers from Africa and around the world.",
-    "paragraph2": "We are committed to pioneering a transformative venture that showcases the vibrant spirit of Africa through fashion. Our goal is to demonstrate African cultural strength, enchanting audiences with runway shows, immersive exhibitions, and a comprehensive business development program."
+    "paragraph1": "Africa Fashion Week Angola (AFWA) is an event taking place in Luanda Province, Angola, from 27 to 30 January 2027. Under the theme “Afrofuturism”, our mission is to establish AFWA as a global platform celebrating African fashion and the exceptionally creative talents of designers from Africa and around the world.",
+    "paragraph2": "We are committed to pioneering a transformative venture that showcases the vibrant spirit of Africa through fashion. Our goal is to demonstrate African cultural strength, enchanting audiences with runway shows, immersive exhibitions, and a comprehensive business development programme."
   },
   "missao": {
     "title": "Our Mission",
@@ -221,7 +222,7 @@
   },
   "victoria": {
     "pageTitle": "Victória Garcia | Africa Fashion Week Angola",
-    "pageDescription": "Meet Victória Garcia, the visionary entrepreneur who for over 20 years has been internationalising African fashion with special commitment to Angolan fashion.",
+    "pageDescription": "Meet Victória Garcia, the visionary entrepreneur who for over 20 years has been internationalising African fashion with a special commitment to Angolan fashion.",
     "header": {
       "back": "Back",
       "brand": "VICTORIA Models"
@@ -229,7 +230,7 @@
     "hero": {
       "label": "Founder of Victoria Models",
       "title": "Victória Garcia",
-      "description": "A woman whose vision transcends borders and whose passion for African fashion illuminates runways around the world. For over 20 years transforming the Angolan fashion industry."
+      "description": "A woman whose vision transcends borders and whose passion for African fashion illuminates runways around the world. For over 20 years, she has been transforming the Angolan fashion industry."
     },
     "quote1": "African fashion is not just fabric and colour. It is history, it is soul, it is the heartbeat of an entire continent.",
     "visionary": {
@@ -252,13 +253,13 @@
     "impact": {
       "label": "Impact and Recognition",
       "title": "Building Global Careers",
-      "paragraph1": "Victoria Models was born small but with great ambitions. Through its events, it built a solid reputation that transcends borders. Today, when international agencies seek Angolan models, Victoria Models is the first reference.",
+      "paragraph1": "Victoria Models started small but with great ambitions. Through its events, it built a solid reputation that transcends borders. Today, when international agencies seek Angolan models, Victoria Models is the first point of reference.",
       "paragraph2": "The numbers speak for themselves: after each Benguela Fashion Week, there is a 40% increase in agency requests. Maria Borges, who now walks for Victoria's Secret, started at Victoria Models. Sharam Diniz, another international name, walked these runways."
     },
     "philosophy": {
       "label": "Philosophy and Identity",
       "title": "Dream Architects",
-      "description": "Victoria Models' strategy is to create memorable experiences, not just events. Each event has its unique visual narrative. It's emotional marketing combined with impeccable professionalism.",
+      "description": "Victoria Models' strategy is to create memorable experiences, not just events. Each event has its own unique visual narrative. It's emotional marketing combined with impeccable professionalism.",
       "excellence": {
         "title": "Excellence",
         "description": "Absolute commitment to quality, elevating every detail to the highest international standard."
@@ -277,18 +278,18 @@
       "title": "Challenges and Opportunities",
       "challenges": {
         "title": "The Challenges",
-        "description": "The biggest challenge is transforming perceptions. Many still see fashion events as superficiality, when in reality they are economic and cultural engines. There are infrastructure limitations, funding challenges, and the need to train a new generation of professionals."
+        "description": "The biggest challenge is transforming perceptions. Many still see fashion events as superficial, when in reality they are economic and cultural engines. There are infrastructure limitations, funding challenges, and the need to train a new generation of professionals."
       },
       "opportunities": {
         "title": "The Opportunities",
-        "description": "There is genuine global appetite for authentic African fashion. International brands seek Victoria Models for casting, universities want partnerships, investors see potential in the sector. Fashion tourism is emerging."
+        "description": "There is a genuine global appetite for authentic African fashion. International brands seek Victoria Models for casting, universities want partnerships, investors see potential in the sector. Fashion tourism is emerging."
       }
     },
     "future": {
       "label": "Future Perspectives",
       "title": "The Future of Angolan Fashion",
-      "quote": "I see a future where 'Made in Angola' is synonymous with quality, creativity, and global authenticity. We are on the threshold of a creative revolution — a generation that grew up in peace, with access to technology and education, ready to conquer the world.",
-      "paragraph1": "Africa Fashion Week Angola, with its 'Afrofuturism' theme, represents this vision — it's not just another event, it's a statement of intent. The goal is for Angola to be recognised as an essential creative hub.",
+      "quote": "I see a future where ‘Made in Angola’ is synonymous with quality, creativity, and global authenticity. We are on the threshold of a creative revolution — a generation that grew up in peace, with access to technology and education, ready to conquer the world.",
+      "paragraph1": "Africa Fashion Week Angola, with its “Afrofuturism” theme, represents this vision — it's not just another event, it's a statement of intent. The goal is for Angola to be recognised as an essential creative hub.",
       "paragraph2": "I imagine our brands in Paris, Milan, New York — not as exotic curiosities, but as respected players. In 10 years, I foresee a mature, sustainable industry that employs thousands and exports millions."
     },
     "cta": {

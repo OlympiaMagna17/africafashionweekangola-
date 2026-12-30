@@ -21,6 +21,7 @@
     "title": "Africa Fashion Week Angola",
     "theme": "Afrofuturisme",
     "dates": "27 au 30 janvier 2027",
+    "datesInText": "du 27 au 30 janvier 2027",
     "location": "Luanda, Angola",
     "pause": "Arrêter les couvertures",
     "play": "Reprendre les couvertures"
@@ -28,7 +29,7 @@
   "apresentacao": {
     "label": "Présentation",
     "title": "Une Célébration de l'Avenir Africain",
-    "paragraph1": "L'Africa Fashion Week Angola (AFWA) est un événement qui se tiendra dans la province de Luanda, Angola, du 27 au 30 janvier 2027. Sous le thème « Afrofuturisme », notre mission est d'établir l'AFWA comme une plateforme mondiale célébrant la mode africaine et les talents exceptionnellement créatifs des designers d'Afrique et du monde entier.",
+    "paragraph1": "L'Africa Fashion Week Angola (AFWA) est un événement qui se tiendra dans la province de Luanda, en Angola, du 27 au 30 janvier 2027. Autour du thème « Afrofuturisme », notre mission est d'établir l'AFWA comme une plateforme mondiale célébrant la mode africaine et les talents exceptionnellement créatifs des designers d'Afrique et du monde entier.",
     "paragraph2": "Nous nous engageons à être pionniers d'une entreprise transformatrice qui met en valeur l'esprit vibrant de l'Afrique à travers la mode. Notre objectif est de démontrer la force culturelle africaine, en enchantant le public avec des défilés, des expositions immersives et un programme complet de développement commercial."
   },
   "missao": {
@@ -127,9 +128,9 @@
       "subtitle": "Les marques visionnaires qui rendent possible la célébration de la mode africaine"
     },
     "intro": {
-      "textBefore": "Notre profonde gratitude aux marques visionnaires qui croient et investissent dans ",
+      "textBefore": "Notre profonde gratitude aux marques visionnaires qui croient en ",
       "linkText": "l'Africa Fashion Week Angola 2027",
-      "textAfter": ". Votre confiance transforme les rêves en réalité et propulse l'avenir de la mode africaine."
+      "textAfter": " et y investissent. Votre confiance transforme les rêves en réalité et propulse l'avenir de la mode africaine."
     },
     "emptyCard": {
       "toConfirm": "À confirmer"
@@ -229,14 +230,14 @@
     "hero": {
       "label": "Fondatrice de Victoria Models",
       "title": "Victória Garcia",
-      "description": "Une femme dont la vision transcende les frontières et dont la passion pour la mode africaine illumine les podiums du monde entier. Depuis plus de 20 ans à transformer l'industrie de la mode angolaise."
+      "description": "Une femme dont la vision transcende les frontières et dont la passion pour la mode africaine illumine les podiums du monde entier. Depuis plus de 20 ans, elle transforme l'industrie de la mode angolaise."
     },
-    "quote1": "La mode africaine n'est pas seulement du tissu et de la couleur. C'est l'histoire, c'est l'âme, c'est le battement de coeur d'un continent entier.",
+    "quote1": "La mode africaine n'est pas seulement du tissu et de la couleur. C'est l'histoire, c'est l'âme, c'est le battement de cœur d'un continent entier.",
     "visionary": {
       "label": "La Visionnaire",
       "title": "La Première Rédactrice de Mode en Angola",
-      "paragraph1": "Entrepreneure, pionnière et force motrice derrière Victoria Models, Victória a commencé son parcours comme mannequin, a fait l'histoire en devenant la première rédactrice de mode en Angola, et dirige aujourd'hui l'une des agences les plus prestigieuses du pays.",
-      "paragraph2": "Avec un oeil aiguisé pour la beauté et une détermination inébranlable, elle construit des ponts entre les cultures, transformant chaque défilé en une célébration de l'héritage africain. À travers Victoria Models, elle organise des événements devenus des références nationales."
+      "paragraph1": "Entrepreneure, pionnière et force motrice de Victoria Models, Victória a commencé son parcours comme mannequin, a marqué l'histoire en devenant la première rédactrice de mode en Angola, et dirige aujourd'hui l'une des agences les plus prestigieuses du pays.",
+      "paragraph2": "Avec un œil aiguisé pour la beauté et une détermination inébranlable, elle construit des ponts entre les cultures, transformant chaque défilé en une célébration de l'héritage africain. À travers Victoria Models, elle organise des événements devenus des références nationales."
     },
     "legacy": {
       "label": "Un Héritage d'Excellence",
@@ -248,17 +249,17 @@
       },
       "description": "Le Huila Fashion, qui célèbre l'élégance du sud angolais ; le Benguela Fashion Week, qui apporte la vibration côtière ; et Miss Angola Namibia, qui projette la beauté angolaise au-delà des frontières."
     },
-    "quote2": "Ces événements sont le coeur battant de notre industrie. Ils transforment les rêves en carrières, les idées en entreprises, et le talent local en reconnaissance mondiale. Chaque podium est une déclaration que l'Angola ne consomme pas seulement la mode — nous la créons, la vivons et l'exportons.",
+    "quote2": "Ces événements sont le cœur battant de notre industrie. Ils transforment les rêves en carrières, les idées en entreprises, et le talent local en reconnaissance mondiale. Chaque podium affirme que l'Angola ne se contente pas de consommer la mode — nous la créons, la vivons et l'exportons.",
     "impact": {
       "label": "Impact et Reconnaissance",
       "title": "Construire des Carrières Mondiales",
       "paragraph1": "Victoria Models est née petite mais avec de grandes ambitions. À travers ses événements, elle a construit une réputation solide qui transcende les frontières. Aujourd'hui, quand les agences internationales recherchent des mannequins angolais, Victoria Models est la première référence.",
-      "paragraph2": "Les chiffres parlent d'eux-mêmes : après chaque Benguela Fashion Week, on enregistre une augmentation de 40% des demandes d'agence. Maria Borges, qui défile maintenant pour Victoria's Secret, a commencé chez Victoria Models. Sharam Diniz, un autre nom international, a foulé ces podiums."
+      "paragraph2": "Les chiffres parlent d'eux-mêmes : après chaque Benguela Fashion Week, on enregistre une augmentation de 40 % des demandes d'agence. Maria Borges, qui défile maintenant pour Victoria's Secret, a commencé chez Victoria Models. Sharam Diniz, un autre nom international, a foulé ces podiums."
     },
     "philosophy": {
       "label": "Philosophie et Identité",
       "title": "Architectes de Rêves",
-      "description": "La stratégie de Victoria Models est de créer des expériences mémorables, pas seulement des événements. Chaque événement a sa propre narrative visuelle unique. C'est du marketing émotionnel allié à un professionnalisme impeccable.",
+      "description": "La stratégie de Victoria Models est de créer des expériences mémorables, pas seulement des événements. Chaque événement a son propre récit visuel, unique. C'est du marketing émotionnel allié à un professionnalisme impeccable.",
       "excellence": {
         "title": "Excellence",
         "description": "Engagement absolu envers la qualité, élevant chaque détail au plus haut standard international."
@@ -281,14 +282,14 @@
       },
       "opportunities": {
         "title": "Les Opportunités",
-        "description": "Il y a un appétit mondial authentique pour la mode africaine authentique. Les marques internationales recherchent Victoria Models pour le casting, les universités veulent des partenariats, les investisseurs voient du potentiel dans le secteur. Le tourisme de mode émerge."
+        "description": "Il y a un véritable appétit mondial pour la mode africaine authentique. Les marques internationales font appel à Victoria Models pour leurs castings, les universités veulent des partenariats, les investisseurs voient du potentiel dans le secteur. Le tourisme de mode émerge."
       }
     },
     "future": {
       "label": "Perspectives Futures",
       "title": "L'Avenir de la Mode Angolaise",
-      "quote": "Je vois un avenir où « Made in Angola » sera synonyme de qualité, de créativité et d'authenticité mondiale. Nous sommes au seuil d'une révolution créative — une génération qui a grandi en paix, avec accès à la technologie et à l'éducation, prête à conquérir le monde.",
-      "paragraph1": "L'Africa Fashion Week Angola, avec son thème « Afrofuturisme », représente cette vision — ce n'est pas juste un autre événement, c'est une déclaration d'intentions. L'objectif est que l'Angola soit reconnue comme un hub créatif essentiel.",
+      "quote": "Je vois un avenir où “Made in Angola” sera synonyme de qualité, de créativité et d'authenticité mondiale. Nous sommes au seuil d'une révolution créative — une génération qui a grandi en paix, avec accès à la technologie et à l'éducation, prête à conquérir le monde.",
+      "paragraph1": "L'Africa Fashion Week Angola, avec son thème « Afrofuturisme », représente cette vision — ce n'est pas juste un autre événement, c'est une déclaration d'intentions. L'objectif est que l'Angola soit reconnu comme un hub créatif essentiel.",
       "paragraph2": "J'imagine nos marques à Paris, Milan, New York — non pas comme des curiosités exotiques, mais comme des acteurs respectés. Dans 10 ans, je prévois une industrie mature, durable, qui emploie des milliers et exporte des millions."
     },
     "cta": {
@@ -327,7 +328,7 @@
       "paragraph1Before": "L'",
       "paragraph1Highlight": "Africa Fashion Week Angola",
       "paragraph1After": " est ouverte aux connexions qui inspirent, transforment et élèvent la mode africaine à sa place légitime dans le monde.",
-      "paragraph2": "Que ce soit pour des partenariats, des collaborations, la presse ou simplement pour partager votre vision avec nous — nous serons ravis de vous entendre.",
+      "paragraph2": "Que ce soit pour des partenariats, des collaborations, la presse ou simplement pour partager votre vision avec nous — nous serons ravis d'échanger avec vous.",
       "paragraph3": "Contactez-nous. Créons ensemble quelque chose d'extraordinaire."
     },
     "info": {

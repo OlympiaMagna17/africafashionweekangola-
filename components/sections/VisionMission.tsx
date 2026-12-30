@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
+import { quoted } from "@/lib/text";
 
 /** Visión y misión, en dos cuadros iguales lado a lado. */
 export async function VisionMission({ locale }: { locale: Locale }) {
@@ -24,7 +25,7 @@ export async function VisionMission({ locale }: { locale: Locale }) {
           <p>{mission("description")}</p>
           <figure className="mt-7 lg:mt-8">
             <blockquote className="display italic text-gold text-2xl leading-snug text-pretty">
-              «{mission("quote")}»
+              {quoted(mission("quote"), locale)}
             </blockquote>
             <figcaption className="mt-4 text-[17px]">{mission("quoteAuthor")}</figcaption>
           </figure>

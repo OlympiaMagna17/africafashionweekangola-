@@ -44,9 +44,32 @@ function PanelRow({ children }: { children: ReactNode }) {
   );
 }
 
+/** Marca con ficha: el logo a la izquierda; nombre, papel y aportación a la derecha. */
+function PartnerProfile({ partner, locale }: { partner: Partner; locale: Locale }) {
+  const { name, image, profile } = partner;
+  if (!name || !profile) return null;
+  return (
+    <div className="lg:col-span-12 grid lg:grid-cols-12 gap-y-8 lg:gap-x-16 items-center border-t border-dark/20 mt-6 lg:mt-8 pt-12 lg:pt-16">
+      <div className="lg:col-span-6">
+        {image && <Image src={image} alt="" width={240} height={240} unoptimized className="w-36 lg:w-52 h-auto" />}
+      </div>
+      <div className="lg:col-span-6">
+        <h3 className="display t-title">{name}</h3>
+        <p className="text-lg lg:text-xl mt-3">{profile.role[locale]}</p>
+        <p className="display italic t-sub mt-6">{profile.contribution[locale]}</p>
+        <p className="mt-6">
+          <a href={profile.url} target="_blank" rel="noopener noreferrer" className="link inline-flex items-center min-h-11">
+            {profile.url.replace("https://", "")}
+          </a>
+        </p>
+      </div>
+    </div>
+  );
+}
+
 /** Los confirmados, debajo del texto de su fila. Sin ninguno, no ocupa nada. */
 function PartnerList({ list }: { list: Partner[] }) {
-  const confirmed = list.filter((partner) => partner.name);
+  const confirmed = list.filter((partner) => partner.name && !partner.profile);
   if (confirmed.length === 0) return null;
   return (
     <ul className="lg:col-span-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-6 lg:mt-10">
@@ -79,6 +102,9 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
             <PanelRow>
               <h2 className="display t-title lg:col-span-6">{t("sections.partners.label")}</h2>
               <p className="text-lg lg:text-xl leading-relaxed lg:col-span-6">{t("sections.partners.description")}</p>
+              {partners.map((partner) => (
+                <PartnerProfile key={partner.id} partner={partner} locale={locale} />
+              ))}
               <PartnerList list={partners} />
             </PanelRow>
             <PanelRow>

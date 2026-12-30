@@ -300,7 +300,7 @@ export const designers: Designer[] = [
         "Rui Lopes assina a marca Afrikanus. Em 2023 celebrou 21 anos de carreira com um desfile no Palácio de Ferro, em Luanda, e em novembro de 2026 reuniu colegas e amigos no desfile «Angola 51», no Nacional Cine Teatro.",
       ],
       en: [
-        "Rui Lopes is the name behind the Afrikanus label. In 2023 he celebrated 21 years of career with a show at the Palácio de Ferro in Luanda, and in November 2026 he brought colleagues and friends together for the “Angola 51” show at the Nacional Cine Teatro.",
+        "Rui Lopes is the name behind the Afrikanus label. In 2023 he celebrated his 21-year career with a show at the Palácio de Ferro in Luanda, and in November 2026 he brought colleagues and friends together for the “Angola 51” show at the Nacional Cine Teatro.",
       ],
       fr: [
         "Rui Lopes signe la marque Afrikanus. En 2023, il a célébré 21 ans de carrière avec un défilé au Palácio de Ferro, à Luanda, et en novembre 2026 il a réuni collègues et amis pour le défilé « Angola 51 », au Nacional Cine Teatro.",
@@ -315,7 +315,7 @@ export const designers: Designer[] = [
           "Uma coleção que também chama a atenção para o ecossistema, com algumas peças recicladas.",
         ],
         en: [
-          "Between the sensual, the classic, the urban and the glamorous, this collection brings different textures in a combination of African fabrics with chiffons, silks and other natural fibres, with details of buttons, zips, pleats and ruffles that highlight the diversity of African culture.",
+          "Between the sensual, the classic, the urban and the glamorous, this collection brings together different textures in a combination of African fabrics with chiffons, silks and other natural fibres, with details of buttons, zips, pleats and ruffles that highlight the diversity of African culture.",
           "A collection that also draws attention to the ecosystem, with some recycled pieces.",
         ],
         fr: [

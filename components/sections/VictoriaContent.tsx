@@ -1,5 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
+import { quoted } from "@/lib/text";
 import { Link } from "@/lib/i18n/navigation";
 import { BigNumbers } from "@/components/ui/BigNumbers";
 import { VictoriaPortrait } from "@/components/ui/VictoriaPortrait";
@@ -31,7 +32,7 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <Quote text={t("quote1")} author={t("hero.title")} className="on-slate" />
+      <Quote text={quoted(t("quote1"), locale)} author={t("hero.title")} className="on-slate" />
 
       <section className="band">
         <div className="wrap">
@@ -61,7 +62,7 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <Quote text={t("quote2")} author={t("hero.title")} className="bg-red text-white" />
+      <Quote text={quoted(t("quote2"), locale)} author={t("hero.title")} className="bg-red text-white" />
 
       <section className="band bg-white-pure">
         <div className="wrap">
@@ -111,7 +112,7 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
         <div className="wrap">
           <p className="rubric">{t("future.label")}</p>
           <h2 className="display t-title">{t("future.title")}</h2>
-          <blockquote className="display t-quote text-red max-w-[34em] mx-auto my-10 lg:my-14 text-center">«{t("future.quote")}»</blockquote>
+          <blockquote className="display t-quote text-red max-w-[34em] mx-auto my-10 lg:my-14 text-center">{quoted(t("future.quote"), locale)}</blockquote>
           <div className="columns-text">
             <p>{t("future.paragraph1")}</p>
             <p>{t("future.paragraph2")}</p>
@@ -137,7 +138,7 @@ function Quote({ text, author, className }: { text: string; author: string; clas
   return (
     <section className={`band ${className}`}>
       <figure className="wrap text-center">
-        <blockquote className="display t-quote max-w-[30em] mx-auto">«{text}»</blockquote>
+        <blockquote className="display t-quote max-w-[30em] mx-auto">{text}</blockquote>
         <figcaption className="mt-8 text-lg">{author}</figcaption>
       </figure>
     </section>
