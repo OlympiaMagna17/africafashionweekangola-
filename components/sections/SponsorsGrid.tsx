@@ -26,7 +26,7 @@ export async function SponsorsGrid({ locale }: { locale: Locale }) {
               <span className="text-red lg:whitespace-nowrap">{eventName}</span>
               {t("intro.textAfter")}
             </p>
-            <ul className="bg-off-white border border-dark/15">
+            <ul className="space-y-20 lg:space-y-32">
               {sponsors.map((sponsor) => (
                 <SponsorFeature key={sponsor.id} sponsor={sponsor} locale={locale} />
               ))}
