@@ -44,8 +44,8 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 bg-off-white border-b border-dark/20">
-      <div className="wrap h-(--head) flex items-center gap-4 lg:gap-10">
-        <VictoriaSign onLight className="text-[21px] lg:text-[25px]" />
+      <div className="wrap h-(--head) flex items-center gap-2 lg:gap-10">
+        <VictoriaSign className="sign-plate text-[21px] max-[389px]:text-[18px] max-[345px]:text-[15px] lg:text-[25px]" />
 
         <Link
           href="/"

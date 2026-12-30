@@ -352,6 +352,14 @@
     color: var(--color-gold-deep);
   }
 
+  /* En la cabecera: placa grafito, el mismo color del pie, de arriba abajo del menú */
+  .sign-plate {
+    align-self: stretch;
+    justify-content: center;
+    padding-inline: clamp(8px, 2.6vw, 20px);
+    background: var(--color-ink);
+  }
+
   .sign-label {
     margin-bottom: 0.7em;
     font: 500 max(0.24em, 13px) / 1 var(--font-sans);
@@ -378,7 +386,34 @@
   .sign-row svg {
     width: 0.42em;
     height: 0.42em;
+    overflow: visible;
     fill: var(--color-red);
+    filter: drop-shadow(0 0 0.14em var(--color-red));
+    animation: star-twinkle 2.6s ease-in-out infinite;
+  }
+
+  /* La segunda se enciende cuando la primera se apaga */
+  .sign-row svg:last-child {
+    animation-delay: -1.3s;
+  }
+
+  @keyframes star-twinkle {
+    0%,
+    45%,
+    100% {
+      opacity: 1;
+      transform: scale(1.18);
+    }
+    72% {
+      opacity: 0.35;
+      transform: scale(0.85);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sign-row svg {
+      animation: none;
+    }
   }
 
   .sign-models {
