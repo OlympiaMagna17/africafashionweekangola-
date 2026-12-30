@@ -39,7 +39,7 @@ function NameCover({ name }: { name: string }) {
   return (
     <div
       aria-hidden="true"
-      className="@container w-full aspect-[4/5] bg-dark text-off-white flex flex-col justify-between p-[7%]"
+      className="@container w-full aspect-[4/5] on-slate flex flex-col justify-between p-[7%]"
     >
       <span className="display text-gold font-extrabold text-[11cqw] leading-none">AFWA</span>
       <span className="display text-[27cqw] leading-[0.92]">

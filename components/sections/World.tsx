@@ -14,7 +14,7 @@ export async function World({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "visao" });
 
   return (
-    <section id="mundo" className="bg-dark text-off-white py-16 lg:py-20">
+    <section id="mundo" className="on-slate py-16 lg:py-20">
       <div className="wrap grid lg:grid-cols-12 gap-y-10 lg:gap-x-16 items-center max-lg:text-center">
         <h2 className="display text-[clamp(2.2rem,4vw,3.75rem)] lg:col-span-5">{t("world")}</h2>
         <div className="@container relative lg:col-span-7">
@@ -24,7 +24,7 @@ export async function World({ locale }: { locale: Locale }) {
             width={1400}
             height={643}
             unoptimized
-            className="w-full h-auto opacity-[0.62]"
+            className="w-full h-auto opacity-75 [filter:saturate(.72)_brightness(1.32)]"
           />
           <picture>
             <source srcSet="/mapa-continentes-luz-quieto.svg" media="(prefers-reduced-motion: reduce)" />

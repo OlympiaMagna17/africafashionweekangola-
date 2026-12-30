@@ -48,23 +48,28 @@
     "title": "Os Pilares do AFWA",
     "creativity": {
       "title": "Criatividade e Inovação",
-      "description": "Estimulamos a expressão criativa sem limites e a inovação constante, impulsionando os designers a explorar novas fronteiras na moda africana contemporânea."
+      "description": "Estimulamos a expressão criativa sem limites e a inovação constante, impulsionando os designers a explorar novas fronteiras na moda africana contemporânea.",
+      "alt": "Mãos de uma costureira a coser tecido vermelho numa máquina antiga, com fios de luz dourada"
     },
     "culture": {
       "title": "Celebração Cultural",
-      "description": "Honramos e celebramos a riqueza da herança cultural africana, preservando tradições enquanto as projectamos para o futuro através da linguagem universal da moda."
+      "description": "Honramos e celebramos a riqueza da herança cultural africana, preservando tradições enquanto as projectamos para o futuro através da linguagem universal da moda.",
+      "alt": "Mãos a tocar um tambor africano, com pó dourado no ar"
     },
     "sustainability": {
       "title": "Sustentabilidade",
-      "description": "Promovemos práticas sustentáveis e responsáveis na indústria da moda, conscientes do nosso impacto no ambiente e nas comunidades que servimos."
+      "description": "Promovemos práticas sustentáveis e responsáveis na indústria da moda, conscientes do nosso impacto no ambiente e nas comunidades que servimos.",
+      "alt": "Tecelã de turbante dourado a trabalhar num tear de algodão onde nascem folhas verdes"
     },
     "empowerment": {
       "title": "Empoderamento",
-      "description": "Capacitamos talentos emergentes e fomentamos colaborações estratégicas que fortalecem a indústria da moda africana no cenário global."
+      "description": "Capacitamos talentos emergentes e fomentamos colaborações estratégicas que fortalecem a indústria da moda africana no cenário global.",
+      "alt": "Mulher de casaco vermelho comprido e adorno dourado na cabeça, com uma mala na mão"
     },
     "philanthropy": {
       "title": "Filantropia",
-      "description": "A AFWA utiliza a moda como ferramenta de transformação social, colaborando com empresas que partilham os mesmos valores para apoiar causas solidárias e criar oportunidades para quem mais precisa."
+      "description": "A AFWA utiliza a moda como ferramenta de transformação social, colaborando com empresas que partilham os mesmos valores para apoiar causas solidárias e criar oportunidades para quem mais precisa.",
+      "alt": "Duas mãos a oferecer um presente embrulhado em tecido africano, iluminado por uma luz dourada"
     }
   },
   "designers": {

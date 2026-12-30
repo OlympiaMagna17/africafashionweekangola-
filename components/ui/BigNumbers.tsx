@@ -5,7 +5,7 @@ export function BigNumbers({ items }: { items: { value: string; label: string }[
       {items.map(({ value, label }) => (
         <li key={label}>
           <span className="display block text-[clamp(5rem,10.5vw,10rem)] leading-none">{value}</span>
-          <span className="block mt-4 text-lg lg:text-xl">{label}</span>
+          <span className="block mt-4 text-lg lg:text-xl text-white-pure">{label}</span>
         </li>
       ))}
     </ul>

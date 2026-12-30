@@ -19,11 +19,11 @@ export async function VisionMission({ locale }: { locale: Locale }) {
           </div>
         </article>
 
-        <article id="missao" className={`${box} bg-dark text-off-white`}>
+        <article id="missao" className={`${box} on-slate`}>
           <h2 className={title}>{mission("title")}</h2>
           <p>{mission("description")}</p>
           <figure className="mt-7 lg:mt-8">
-            <blockquote className="display italic font-normal text-gold text-[clamp(1.3rem,1.65vw,1.55rem)] leading-snug text-pretty">
+            <blockquote className="display italic font-normal text-gold text-[clamp(1.5rem,1.65vw,1.55rem)] leading-snug text-pretty">
               «{mission("quote")}»
             </blockquote>
             <figcaption className="mt-4 text-base">{mission("quoteAuthor")}</figcaption>

@@ -31,7 +31,7 @@ export async function SponsorsGrid({ locale }: { locale: Locale }) {
           </div>
         </section>
       ) : (
-        <section className="band bg-dark text-off-white">
+        <section className="band on-slate">
           <div className="wrap">
             <div className="grid lg:grid-cols-12 gap-y-8 lg:gap-x-16 items-end">
               <h2 className="display t-2 lg:col-span-7">{keepSeparators(t("placeholder.title"))}</h2>

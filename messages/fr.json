@@ -48,23 +48,28 @@
     "title": "Les Piliers de l'AFWA",
     "creativity": {
       "title": "Créativité et Innovation",
-      "description": "Nous stimulons l'expression créative sans limites et l'innovation constante, poussant les designers à explorer de nouvelles frontières dans la mode africaine contemporaine."
+      "description": "Nous stimulons l'expression créative sans limites et l'innovation constante, poussant les designers à explorer de nouvelles frontières dans la mode africaine contemporaine.",
+      "alt": "Mains cousant un tissu rouge sur une machine ancienne, avec des fils de lumière dorée"
     },
     "culture": {
       "title": "Célébration Culturelle",
-      "description": "Nous honorons et célébrons la richesse du patrimoine culturel africain, préservant les traditions tout en les projetant vers l'avenir à travers le langage universel de la mode."
+      "description": "Nous honorons et célébrons la richesse du patrimoine culturel africain, préservant les traditions tout en les projetant vers l'avenir à travers le langage universel de la mode.",
+      "alt": "Mains jouant d’un tambour africain, avec de la poussière dorée dans l’air"
     },
     "sustainability": {
       "title": "Durabilité",
-      "description": "Nous promouvons des pratiques durables et responsables dans l'industrie de la mode, conscients de notre impact sur l'environnement et les communautés que nous servons."
+      "description": "Nous promouvons des pratiques durables et responsables dans l'industrie de la mode, conscients de notre impact sur l'environnement et les communautés que nous servons.",
+      "alt": "Tisserande au turban doré travaillant sur un métier à tisser le coton où poussent des feuilles vertes"
     },
     "empowerment": {
       "title": "Autonomisation",
-      "description": "Nous autonomisons les talents émergents et favorisons des collaborations stratégiques qui renforcent l'industrie de la mode africaine sur la scène mondiale."
+      "description": "Nous autonomisons les talents émergents et favorisons des collaborations stratégiques qui renforcent l'industrie de la mode africaine sur la scène mondiale.",
+      "alt": "Femme en long manteau rouge et coiffe dorée, une mallette à la main"
     },
     "philanthropy": {
       "title": "Philanthropie",
-      "description": "L'AFWA utilise la mode comme outil de transformation sociale, collaborant avec des entreprises partageant les mêmes valeurs pour soutenir des causes solidaires et créer des opportunités pour ceux qui en ont le plus besoin."
+      "description": "L'AFWA utilise la mode comme outil de transformation sociale, collaborant avec des entreprises partageant les mêmes valeurs pour soutenir des causes solidaires et créer des opportunités pour ceux qui en ont le plus besoin.",
+      "alt": "Deux mains offrant un cadeau enveloppé de tissu africain, éclairé d’une lumière dorée"
     }
   },
   "designers": {

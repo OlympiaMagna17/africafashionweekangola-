@@ -14,7 +14,7 @@ export async function Footer({ locale }: { locale: Locale }) {
   const link = "inline-flex items-center min-h-11 hover:text-gold transition-colors";
 
   return (
-    <footer id="footer" className="bg-ink text-off-white pt-10 lg:pt-12 pb-6">
+    <footer id="footer" className="on-slate border-t border-off-white/35 pt-10 lg:pt-12 pb-6">
       <div className="wrap">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-x-12 gap-y-4">
           <p className="display t-3 text-gold whitespace-nowrap">{t("logo")}</p>
@@ -52,7 +52,7 @@ export async function Footer({ locale }: { locale: Locale }) {
             </ul>
           </div>
         </div>
-        <div className="mt-6 lg:mt-8 pt-4 border-t border-off-white/20 flex flex-col lg:flex-row items-center justify-between gap-x-10 gap-y-1 text-base max-lg:text-center">
+        <div className="mt-6 lg:mt-8 pt-4 border-t border-off-white/35 flex flex-col lg:flex-row items-center justify-between gap-x-10 gap-y-1 text-base max-lg:text-center">
           <p>
             © 2026 {t("copyright")}. {t("allRightsReserved")}.
           </p>

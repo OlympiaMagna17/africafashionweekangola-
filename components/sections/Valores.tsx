@@ -1,29 +1,38 @@
+import type { CSSProperties } from "react";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 
-const values = ["creativity", "culture", "sustainability", "empowerment", "philanthropy"] as const;
+/** Cada pilar con su imagen (creadas para AFWA). La del centro es la más alta. */
+const pillars = [
+  { key: "creativity", image: "criatividade", height: 1132 },
+  { key: "culture", image: "cultura", height: 1262 },
+  { key: "sustainability", image: "sustentabilidade", height: 1387 },
+  { key: "empowerment", image: "empoderamento", height: 1262 },
+  { key: "philanthropy", image: "filantropia", height: 1132 },
+] as const;
 
-/** Los pilares, como el sumario de una revista: título grande y su texto al lado. */
+/** Los pilares, como cinco columnas alineadas abajo; una luz de pasarela las recorre. */
 export async function Valores({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "valores" });
 
   return (
-    <section id="valores" className="band bg-white-pure">
+    <section id="valores" className="band on-slate">
       <div className="wrap">
-        <div className="text-center mb-14 lg:mb-20">
+        <div className="text-center mb-10 lg:mb-16">
           <h2 className="display t-2">{t("title")}</h2>
-          <p className="display t-3 italic text-red mt-4 lg:mt-5">{t("label")}</p>
+          <p className="display t-3 italic text-gold mt-4 lg:mt-5">{t("label")}</p>
         </div>
-        <ul className="border-b border-dark/25">
-          {values.map((key) => (
-            <li
-              key={key}
-              className="grid lg:grid-cols-12 gap-y-3 lg:gap-x-16 items-baseline border-t border-dark/25 py-8 lg:py-11"
-            >
-              <h3 className="display italic font-normal text-[clamp(1.9rem,3.5vw,3.3rem)] lg:col-span-7">
-                {t(`${key}.title`)}
-              </h3>
-              <p className="lg:col-span-5">{t(`${key}.description`)}</p>
+        <ul className="pillars-list">
+          {pillars.map(({ key, image, height }, i) => (
+            <li key={key} style={{ "--i": i } as CSSProperties}>
+              <div className="pillar">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`/pilares/${image}.webp`} width={640} height={height} alt={t(`${key}.alt`)} loading="lazy" decoding="async" />
+              </div>
+              <div className="pillar-text">
+                <h3 className="display">{t(`${key}.title`)}</h3>
+                <p>{t(`${key}.description`)}</p>
+              </div>
             </li>
           ))}
         </ul>

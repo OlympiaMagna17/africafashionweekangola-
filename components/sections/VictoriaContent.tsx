@@ -31,7 +31,7 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <Quote text={t("quote1")} author={t("hero.title")} className="bg-dark text-off-white" />
+      <Quote text={t("quote1")} author={t("hero.title")} className="on-slate" />
 
       <section className="band">
         <div className="wrap">
@@ -44,7 +44,7 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <section className="band bg-dark text-off-white">
+      <section className="band on-slate">
         <div className="wrap">
           <p className="rubric">{t("legacy.label")}</p>
           <h2 className="display t-2 mb-12 lg:mb-16">{t("legacy.title")}</h2>
@@ -92,7 +92,7 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <section className="band bg-dark text-off-white">
+      <section className="band on-slate">
         <div className="wrap">
           <p className="rubric">{t("perspectives.label")}</p>
           <h2 className="display t-2 mb-12 lg:mb-16">{t("perspectives.title")}</h2>

@@ -36,12 +36,12 @@ export async function ContactContent({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <section className="band bg-dark text-off-white">
+      <section className="band on-slate">
         <div className="wrap">
           <h2 className="rubric mb-4 lg:mb-6">{t("info.label")}</h2>
           <ul>
             {channels.map(({ label, value, href }) => (
-              <li key={label} className="border-b border-off-white/25">
+              <li key={label} className="border-b border-off-white/40">
                 <a
                   href={href}
                   {...external(href)}

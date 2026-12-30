@@ -50,7 +50,7 @@ export default async function BeautyPage({
       <SiteHeader />
       <main>
         <PageHero label={t("hero.label")} title={t("hero.title")} subtitle={t("hero.subtitle")} long />
-        <nav aria-label={t("hero.title")} className="py-12 lg:py-16 bg-dark text-off-white">
+        <nav aria-label={t("hero.title")} className="py-12 lg:py-16 on-slate">
           <div className="wrap">
             <NameIndex people={team} />
           </div>

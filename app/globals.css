@@ -11,6 +11,8 @@
   --color-red: #E01E37;
   --color-red-deep: #C41A30;
   --color-white-pure: #FFFFFF;
+  /* El único gris de los fondos oscuros de toda la web */
+  --color-slate: #747878;
 
   --font-display: var(--font-bodoni), "Bodoni 72", Didot, serif;
   --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
@@ -353,6 +355,107 @@
   }
 
   /* En la cabecera: placa gris perla, discreta, de arriba abajo del menú */
+  /* Fondo gris de la web: letra blanca y un punto más gruesa, y el dorado más claro, para que se lean bien */
+  .on-slate {
+    --color-gold: #fdebb0;
+    background: var(--color-slate);
+    color: var(--color-white-pure);
+    font-weight: 500;
+  }
+
+  /* Los pilares: cinco columnas alineadas abajo */
+  .pillars-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    column-gap: clamp(12px, 1.7vw, 24px);
+    align-items: end;
+  }
+
+  .pillars-list li {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+  }
+
+  .pillar {
+    align-self: end;
+    overflow: hidden;
+    border-top: 2px solid var(--color-red);
+  }
+
+  .pillar img {
+    display: block;
+    width: 100%;
+    height: auto;
+    animation: runway 14s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 2.8s - 14s);
+  }
+
+  .pillar:hover img {
+    animation: none;
+  }
+
+  .pillar-text h3 {
+    min-height: 2.28em;
+    margin-top: 24px;
+    font-size: clamp(1.45rem, 1.95vw, 1.75rem);
+    line-height: 1.14;
+  }
+
+  .pillar-text p {
+    margin-top: 12px;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 1023px) {
+    .pillars-list {
+      display: block;
+    }
+
+    .pillars-list li {
+      grid-template: auto / minmax(118px, 30%) 1fr;
+      column-gap: 22px;
+      align-items: center;
+      padding-block: 18px;
+    }
+
+    .pillar {
+      align-self: center;
+    }
+
+    .pillar-text h3 {
+      min-height: 0;
+      margin-top: 0;
+      font-size: 1.6rem;
+    }
+
+    .pillar-text p {
+      font-size: 18px;
+    }
+  }
+
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .pillars-list li {
+      grid-template-columns: 200px 1fr;
+      column-gap: 44px;
+    }
+
+    .pillars-list li:nth-child(even) {
+      grid-template-columns: 1fr 200px;
+    }
+
+    .pillars-list li:nth-child(even) .pillar {
+      order: 2;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pillar img {
+      animation: none;
+    }
+  }
+
   .sign-plate {
     align-self: stretch;
     justify-content: center;
@@ -472,7 +575,7 @@
     display: block;
     aspect-ratio: 4 / 5;
     overflow: hidden;
-    background: var(--color-dark);
+    background: var(--color-slate);
     box-shadow: 0 26px 60px rgb(0 0 0 / 0.22);
   }
 
@@ -546,8 +649,10 @@
       min-height: 0;
       margin: 0;
       padding-inline: max(20px, calc((100% - 1320px) / 2));
-      background: var(--color-dark);
-      color: var(--color-off-white);
+      --color-gold: #fdebb0;
+      background: var(--color-slate);
+      color: var(--color-white-pure);
+      font-weight: 500;
     }
 
     .cover-caption a {
@@ -573,4 +678,9 @@
       transition: none;
     }
   }
+}
+
+@keyframes runway {
+  0%, 46%, 100% { filter: brightness(0.8); }
+  9%, 36% { filter: brightness(1.12); }
 }

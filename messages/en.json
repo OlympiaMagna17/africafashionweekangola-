@@ -48,23 +48,28 @@
     "title": "The Pillars of AFWA",
     "creativity": {
       "title": "Creativity and Innovation",
-      "description": "We stimulate boundless creative expression and constant innovation, driving designers to explore new frontiers in contemporary African fashion."
+      "description": "We stimulate boundless creative expression and constant innovation, driving designers to explore new frontiers in contemporary African fashion.",
+      "alt": "Hands sewing red fabric on a vintage machine, with threads of golden light"
     },
     "culture": {
       "title": "Cultural Celebration",
-      "description": "We honour and celebrate the richness of African cultural heritage, preserving traditions while projecting them into the future through the universal language of fashion."
+      "description": "We honour and celebrate the richness of African cultural heritage, preserving traditions while projecting them into the future through the universal language of fashion.",
+      "alt": "Hands playing an African drum, with golden dust in the air"
     },
     "sustainability": {
       "title": "Sustainability",
-      "description": "We promote sustainable and responsible practices in the fashion industry, mindful of our impact on the environment and the communities we serve."
+      "description": "We promote sustainable and responsible practices in the fashion industry, mindful of our impact on the environment and the communities we serve.",
+      "alt": "Weaver in a golden headwrap working at a cotton loom where green leaves grow"
     },
     "empowerment": {
       "title": "Empowerment",
-      "description": "We empower emerging talents and foster strategic collaborations that strengthen the African fashion industry on the global stage."
+      "description": "We empower emerging talents and foster strategic collaborations that strengthen the African fashion industry on the global stage.",
+      "alt": "Woman in a long red coat and a golden headpiece, holding a small case"
     },
     "philanthropy": {
       "title": "Philanthropy",
-      "description": "AFWA uses fashion as a tool for social transformation, collaborating with companies that share the same values to support charitable causes and create opportunities for those most in need."
+      "description": "AFWA uses fashion as a tool for social transformation, collaborating with companies that share the same values to support charitable causes and create opportunities for those most in need.",
+      "alt": "Two hands offering a gift wrapped in African fabric, lit by a golden glow"
     }
   },
   "designers": {

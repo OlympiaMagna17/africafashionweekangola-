@@ -11,7 +11,7 @@ export async function DesignersGrid({ locale }: { locale: Locale }) {
   return (
     <>
       {/* Presentación e índice de nombres */}
-      <section className="py-20 lg:py-28 bg-dark text-off-white">
+      <section className="py-20 lg:py-28 on-slate">
         <div className="wrap">
           <p className="display text-[clamp(2rem,4.2vw,4rem)] max-w-[24ch]">{t("intro")}</p>
           <p className="mt-6">

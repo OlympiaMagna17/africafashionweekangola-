@@ -52,7 +52,7 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
 
   return (
     <>
-      <section className="band bg-dark text-off-white">
+      <section className="band on-slate">
         <div className="wrap">
           <SectionTitle title={t("sections.partners.label")} text={t("sections.partners.description")} />
           <PartnerList
