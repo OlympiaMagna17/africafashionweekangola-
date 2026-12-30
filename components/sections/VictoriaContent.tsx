@@ -111,7 +111,7 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
         <div className="wrap">
           <p className="rubric">{t("future.label")}</p>
           <h2 className="display t-title">{t("future.title")}</h2>
-          <blockquote className="display t-quote text-red my-10 lg:my-14">«{t("future.quote")}»</blockquote>
+          <blockquote className="display t-quote text-red max-w-[34em] mx-auto my-10 lg:my-14 text-center">«{t("future.quote")}»</blockquote>
           <div className="columns-text">
             <p>{t("future.paragraph1")}</p>
             <p>{t("future.paragraph2")}</p>
@@ -136,8 +136,8 @@ export async function VictoriaContent({ locale }: { locale: Locale }) {
 function Quote({ text, author, className }: { text: string; author: string; className: string }) {
   return (
     <section className={`band ${className}`}>
-      <figure className="wrap">
-        <blockquote className="display t-quote">«{text}»</blockquote>
+      <figure className="wrap text-center">
+        <blockquote className="display t-quote max-w-[30em] mx-auto">«{text}»</blockquote>
         <figcaption className="mt-8 text-lg">{author}</figcaption>
       </figure>
     </section>

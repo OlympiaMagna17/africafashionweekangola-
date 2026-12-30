@@ -12,8 +12,8 @@ export async function DesignersGrid({ locale }: { locale: Locale }) {
     <>
       {/* Presentación e índice de nombres */}
       <section className="py-20 lg:py-28 on-slate">
-        <div className="wrap">
-          <p className="display t-title max-w-[28ch]">{t("intro")}</p>
+        <div className="wrap text-center">
+          <p className="display t-title max-w-[28ch] mx-auto">{t("intro")}</p>
           <p className="mt-6">
             {tHero("location")}, {tHero("dates")}
           </p>

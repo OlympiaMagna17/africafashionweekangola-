@@ -389,6 +389,7 @@
     font-variation-settings: "opsz" 11;
     line-height: 1;
     letter-spacing: 0.015em;
+    color: #000;
     text-decoration: underline;
     text-decoration-color: var(--color-gold);
     text-decoration-thickness: 1px;

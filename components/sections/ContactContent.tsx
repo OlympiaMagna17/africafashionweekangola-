@@ -23,8 +23,8 @@ export async function ContactContent({ locale }: { locale: Locale }) {
   return (
     <>
       <section className="pb-20 lg:pb-28">
-        <div className="wrap grid lg:grid-cols-12 gap-y-8 lg:gap-x-16">
-          <div className="lg:col-span-6 space-y-5 text-lg lg:text-xl leading-relaxed">
+        <div className="wrap">
+          <div className="grid lg:grid-cols-2 gap-y-5 lg:gap-x-[72px] text-lg lg:text-xl leading-relaxed">
             <p>
               {t("intro.paragraph1Before")}
               {t("intro.paragraph1Highlight")}
@@ -32,7 +32,7 @@ export async function ContactContent({ locale }: { locale: Locale }) {
             </p>
             <p>{t("intro.paragraph2")}</p>
           </div>
-          <p className="display t-quote lg:col-span-6">{t("intro.paragraph3")}</p>
+          <p className="display t-quote max-w-[26em] mx-auto mt-12 lg:mt-20 text-center">{t("intro.paragraph3")}</p>
         </div>
       </section>
 

@@ -5,6 +5,8 @@ import { SponsorFeature } from "@/components/ui/SponsorFeature";
 import { Link } from "@/lib/i18n/navigation";
 import { keepSeparators } from "@/lib/text";
 
+/** En rojo dentro del agradecimiento; en francés lleva delante «l'». */
+const eventName = "Africa Fashion Week Angola 2027";
 const tiers = ["platinum", "gold", "silver"] as const;
 const sectors = ["airlines", "hotels", "textile", "cosmetics", "technology", "luxury"] as const;
 
@@ -18,9 +20,10 @@ export async function SponsorsGrid({ locale }: { locale: Locale }) {
       {sponsors.length > 0 ? (
         <section className="band bg-white-pure">
           <div className="wrap">
-            <p className="display t-quote max-w-[26em] mb-14 lg:mb-20">
+            <p className="display t-quote max-w-[26em] mx-auto mb-14 lg:mb-20 text-center">
               {t("intro.textBefore")}
-              {t("intro.linkText")}
+              {t("intro.linkText").replace(eventName, "")}
+              <span className="text-red lg:whitespace-nowrap">{eventName}</span>
               {t("intro.textAfter")}
             </p>
             <ul className="bg-off-white border border-dark/15">
