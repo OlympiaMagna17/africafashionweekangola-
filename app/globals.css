@@ -352,12 +352,14 @@
     color: var(--color-gold-deep);
   }
 
-  /* En la cabecera: placa grafito, el mismo color del pie, de arriba abajo del menú */
+  /* En la cabecera: placa gris perla, discreta, de arriba abajo del menú */
   .sign-plate {
     align-self: stretch;
     justify-content: center;
     padding-inline: clamp(8px, 2.6vw, 20px);
-    background: var(--color-ink);
+    background: #e4e2dc;
+    /* Un punto más oscuro que el dorado de los fondos claros: aquí «Models» lo necesita para leerse */
+    color: #7d610a;
   }
 
   .sign-label {
@@ -388,7 +390,6 @@
     height: 0.42em;
     overflow: visible;
     fill: var(--color-red);
-    filter: drop-shadow(0 0 0.14em var(--color-red));
     animation: star-twinkle 2.6s ease-in-out infinite;
   }
 
