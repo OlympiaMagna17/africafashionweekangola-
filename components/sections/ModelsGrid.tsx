@@ -3,9 +3,9 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 import { modelGroups } from "@/lib/content/models";
 
-/** De cuatro en cuatro o de tres en tres: lo que deje las filas completas. Si no hay forma, según cuántos sean. */
+/** De cuatro en cuatro o de tres en tres: lo que deje las filas completas o, al menos, ninguna foto sola. */
 function columns(count: number) {
-  if (count % 4 === 0) return "md:grid-cols-4";
+  if (count % 4 === 0 || count % 3 === 1) return "md:grid-cols-4";
   if (count % 3 === 0 || count <= 6) return "md:grid-cols-3";
   return "md:grid-cols-3 lg:grid-cols-4";
 }
