@@ -190,6 +190,89 @@
     }
   }
 
+  /* Retrato de Victória: línea roja y, por dentro, una sombra de oro que respira
+     despacio, con un destello que recorre el hueco por detrás de la foto. */
+  .gold-frame {
+    --gap: 12px;
+    position: relative;
+    isolation: isolate;
+    max-width: 530px;
+    margin-inline: auto;
+    padding: var(--gap);
+    border: 3px solid var(--color-red);
+    overflow: clip;
+  }
+
+  .gold-frame img {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 calc(var(--gap) * 0.85) 1px rgb(235 192 68 / 0.6);
+  }
+
+  .gold-frame::before,
+  .gold-frame::after {
+    content: "";
+    position: absolute;
+  }
+
+  /* La luz que late */
+  .gold-frame::before {
+    z-index: 0;
+    inset: var(--gap);
+    box-shadow: 0 0 calc(var(--gap) * 1.1) calc(var(--gap) * 0.45) #f7c53a;
+    animation: gold-breathe 5s ease-in-out infinite;
+  }
+
+  /* El destello */
+  .gold-frame::after {
+    z-index: 1;
+    inset: -30%;
+    background: conic-gradient(
+      transparent 0 74%,
+      rgb(240 194 58 / 0.8) 84%,
+      #fff8dc 87%,
+      rgb(240 194 58 / 0.8) 90%,
+      transparent
+    );
+    animation: gold-glint 12s linear infinite;
+  }
+
+  @media (min-width: 1024px) {
+    .gold-frame {
+      --gap: 16px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gold-frame::before {
+      opacity: 0.6;
+      animation: none;
+    }
+
+    .gold-frame::after {
+      display: none;
+    }
+  }
+
+  @keyframes gold-breathe {
+    0%,
+    100% {
+      opacity: 0.05;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes gold-glint {
+    to {
+      transform: rotate(1turn);
+    }
+  }
+
   .btn {
     display: inline-flex;
     align-items: center;
