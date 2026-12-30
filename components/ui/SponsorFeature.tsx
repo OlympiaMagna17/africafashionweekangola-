@@ -18,7 +18,7 @@ export function SponsorFeature({ sponsor, locale }: { sponsor: Sponsor; locale: 
       />
       <div className="lg:col-span-5">
         <h2 className="display text-[clamp(2.1rem,3.4vw,3.25rem)]">{name}</h2>
-        <p className="text-lg lg:text-xl leading-relaxed mt-5">{contribution[locale]}</p>
+        {contribution && <p className="text-lg lg:text-xl leading-relaxed mt-5">{contribution[locale]}</p>}
       </div>
     </li>
   );

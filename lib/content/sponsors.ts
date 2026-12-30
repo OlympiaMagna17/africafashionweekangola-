@@ -5,8 +5,8 @@ export interface Sponsor {
   name: string;
   /** Logo entero, sobre fondo blanco. */
   logo: { src: string; width: number; height: number };
-  /** Lo que aporta al evento, en una línea. */
-  contribution: Record<Locale, string>;
+  /** Lo que aporta al evento, en una línea; si aún no se sabe, se deja sin poner. */
+  contribution?: Record<Locale, string>;
 }
 
 export const sponsorsContent = {
@@ -34,5 +34,10 @@ export const sponsors: Sponsor[] = [
       en: "Posters and graphic materials for AFWA 2027",
       fr: "Affiches et supports graphiques de l'AFWA 2027",
     },
+  },
+  {
+    id: "hl-rent-a-car",
+    name: "H&L Rent-a-Car",
+    logo: { src: "/patrocinadores/hl-rent-a-car.webp", width: 962, height: 474 },
   },
 ];
