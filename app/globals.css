@@ -140,6 +140,56 @@
     color: var(--color-red);
   }
 
+  /* AFWA en Luanda, sobre el mapa: 693,7 × 401 en un encuadre de 1400 × 643 */
+  .map-host {
+    position: absolute;
+    left: 49.55%;
+    top: 62.36%;
+    transform: translate(-50%, -50%);
+    padding: 0.95em 1em;
+    font: 800 max(16px, 3.7cqw) / 1 var(--font-display);
+    font-variation-settings: "opsz" 11;
+    letter-spacing: -0.015em;
+    color: var(--color-white-pure);
+  }
+
+  .map-host::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: radial-gradient(
+      closest-side,
+      rgb(224 30 55 / 0.95),
+      rgb(224 30 55 / 0.62) 45%,
+      rgb(224 30 55 / 0.2) 75%,
+      transparent
+    );
+    animation: map-host 3.6s ease-in-out infinite;
+  }
+
+  .map-host b {
+    position: relative;
+    font-weight: 800;
+    text-shadow: 0 0 0.3em rgb(110 8 24 / 0.9);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .map-host::before {
+      animation: none;
+    }
+  }
+
+  @keyframes map-host {
+    0%,
+    100% {
+      opacity: 0.6;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
   .btn {
     display: inline-flex;
     align-items: center;
