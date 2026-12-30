@@ -39,6 +39,8 @@ export function eventData(locale: Locale, description: string) {
           name: "Luanda",
           address: { "@type": "PostalAddress", addressLocality: "Luanda", addressCountry: "AO" },
         },
+        // Como en la cabecera de la web: «Organização: Victoria Models».
+        organizer: { ...agency, url: `${page}/victoria` },
         // AnaLoyd es una marca; los demás, personas.
         performer: participants.map((person) => ({
           "@type": person.id === "analoyd" ? "Organization" : "Person",

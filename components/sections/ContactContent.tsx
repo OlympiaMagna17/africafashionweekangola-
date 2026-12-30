@@ -45,10 +45,10 @@ export async function ContactContent({ locale }: { locale: Locale }) {
                 <a
                   href={href}
                   {...external(href)}
-                  className="grid lg:grid-cols-[180px_1fr] items-baseline gap-y-1 py-6 lg:py-8 hover:text-gold transition-colors"
+                  className="grid sm:grid-cols-[180px_1fr] items-baseline gap-y-1 py-4 lg:py-5 hover:text-gold transition-colors"
                 >
                   <span>{label}</span>
-                  <span className="display text-[clamp(1.65rem,4.6vw,4.2rem)] whitespace-nowrap">{value}</span>
+                  <span className="text-lg lg:text-xl whitespace-nowrap">{value}</span>
                 </a>
               </li>
             ))}
@@ -59,11 +59,11 @@ export async function ContactContent({ locale }: { locale: Locale }) {
       <section className="band">
         <div className="wrap">
           <h2 className="rubric">{t("social.label")}</h2>
-          <p className="text-lg lg:text-xl mb-8">{t("social.followUs")}</p>
-          <ul className="flex flex-wrap gap-x-12 lg:gap-x-20 gap-y-4">
+          <p className="text-lg lg:text-xl mb-4">{t("social.followUs")}</p>
+          <ul className="flex flex-wrap gap-x-10 gap-y-1">
             {socials.map(({ label, href }) => (
               <li key={label}>
-                <a href={href} {...external(href)} className="link display inline-block text-[clamp(2.2rem,4.6vw,4.2rem)]">
+                <a href={href} {...external(href)} className="link inline-flex items-center min-h-11 text-lg lg:text-xl">
                   {label}
                 </a>
               </li>
