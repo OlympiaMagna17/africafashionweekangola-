@@ -62,7 +62,7 @@ export async function Footer({ locale }: { locale: Locale }) {
               href="https://janicesouza.com/sobre-janice"
               target="_blank"
               rel="noopener"
-              className="credit inline-flex items-center min-h-11 whitespace-nowrap"
+              className="credit inline-flex max-sm:flex max-sm:w-fit max-sm:mx-auto max-sm:mt-2 items-center min-h-11 whitespace-nowrap"
             >
               Janice Souza
             </a>

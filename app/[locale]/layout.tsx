@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Bodoni_Moda, Playfair_Display, Inter } from "next/font/google";
+import { Bodoni_Moda, Playfair_Display, Inter, Pinyon_Script } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -22,6 +22,15 @@ const playfair = Playfair_Display({
   style: ["italic"],
   variable: "--font-playfair",
   display: "swap",
+});
+
+/** Solo para la firma de Janice Souza en el pie. */
+const pinyon = Pinyon_Script({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-pinyon",
+  display: "swap",
+  preload: false,
 });
 
 const inter = Inter({
@@ -62,7 +71,7 @@ export default async function LocaleLayout({
   const messages = await getMessages({ locale });
 
   return (
-    <html lang={locale} className={`${bodoni.variable} ${playfair.variable} ${inter.variable}`}>
+    <html lang={locale} className={`${bodoni.variable} ${playfair.variable} ${inter.variable} ${pinyon.variable}`}>
       <head>
         <link rel="icon" type="image/png" href="/favicon.png" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />
