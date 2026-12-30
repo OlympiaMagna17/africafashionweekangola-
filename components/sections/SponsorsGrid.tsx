@@ -16,14 +16,14 @@ export async function SponsorsGrid({ locale }: { locale: Locale }) {
   return (
     <>
       {sponsors.length > 0 ? (
-        <section className="band">
+        <section className="band bg-white-pure">
           <div className="wrap">
             <p className="display t-quote max-w-[26em] mb-14 lg:mb-20">
               {t("intro.textBefore")}
               {t("intro.linkText")}
               {t("intro.textAfter")}
             </p>
-            <ul className="border-b border-dark/20">
+            <ul className="bg-off-white border border-dark/15">
               {sponsors.map((sponsor) => (
                 <SponsorFeature key={sponsor.id} sponsor={sponsor} locale={locale} />
               ))}

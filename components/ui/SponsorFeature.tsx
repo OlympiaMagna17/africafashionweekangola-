@@ -4,13 +4,13 @@ import type { Sponsor } from "@/lib/content/sponsors";
 
 /**
  * Una fila por patrocinador: el logo entero, en grande, y lo que aporta al evento.
- * Entre uno y otro, una línea roja gruesa. El blanco del logo se funde con el fondo.
+ * Detrás, el color de la cabecera; entre uno y otro, una línea roja gruesa. El blanco del logo se funde con el fondo.
  */
 export function SponsorFeature({ sponsor, locale }: { sponsor: Sponsor; locale: Locale }) {
   const { name, logo, contribution } = sponsor;
 
   return (
-    <li className="grid lg:grid-cols-12 gap-y-10 lg:gap-x-16 items-center border-t border-dark/20 not-first:border-t-4 not-first:border-red py-14 lg:py-20">
+    <li className="grid lg:grid-cols-12 gap-y-10 lg:gap-x-16 items-center not-first:border-t-4 not-first:border-red px-6 sm:px-10 lg:px-16 py-14 lg:py-20">
       <Image
         src={logo.src}
         alt=""
