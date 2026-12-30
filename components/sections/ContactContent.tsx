@@ -41,11 +41,11 @@ export async function ContactContent({ locale }: { locale: Locale }) {
           <h2 className="rubric mb-4 lg:mb-6">{t("info.label")}</h2>
           <ul>
             {channels.map(({ label, value, href }) => (
-              <li key={label} className="border-b border-off-white/40">
+              <li key={label} className="border-b border-white-pure/50">
                 <a
                   href={href}
                   {...external(href)}
-                  className="grid sm:grid-cols-[180px_1fr] items-baseline gap-y-1 py-4 lg:py-5 hover:text-gold transition-colors"
+                  className="grid sm:grid-cols-[180px_1fr] items-baseline gap-y-1 py-4 lg:py-5 slate-link"
                 >
                   <span>{label}</span>
                   <span className="text-lg lg:text-xl whitespace-nowrap">{value}</span>

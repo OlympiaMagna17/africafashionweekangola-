@@ -345,6 +345,39 @@
     color: var(--color-red);
   }
 
+  /* Sobre el gris, el rojo va detrás: la línea dorada crece y el nombre queda en blanco sobre rojo */
+  .on-slate .link {
+    margin-inline: -0.22em;
+    padding-inline: 0.22em;
+    background: linear-gradient(var(--color-red), var(--color-red)) no-repeat 0 100% / 100% 0;
+    transition: background-size 0.3s, text-decoration-color 0.3s;
+  }
+
+  .on-slate .link:is(:hover, :focus-visible) {
+    background-size: 100% 100%;
+    color: var(--color-white-pure);
+    text-decoration-color: transparent;
+  }
+
+  /* Correo, teléfono y redes sobre el gris: blancos, con una línea dorada al pasar */
+  .slate-link {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.35em;
+    transition: text-decoration-color 0.25s;
+  }
+
+  .slate-link:is(:hover, :focus-visible) {
+    text-decoration-color: var(--color-gold);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .on-slate .link {
+      transition: none;
+    }
+  }
+
   /* Firma del pie: cursiva Bodoni. El 1.24em iguala a la vista su altura con la
      del texto que la acompaña, porque la Bodoni es más menuda. */
   .credit {
@@ -356,17 +389,15 @@
     font-variation-settings: "opsz" 11;
     line-height: 1;
     letter-spacing: 0.015em;
-    color: var(--color-gold);
     text-decoration: underline;
-    text-decoration-color: transparent;
+    text-decoration-color: var(--color-gold);
     text-decoration-thickness: 1px;
     text-underline-offset: 0.3em;
     transition: text-decoration-color 0.25s;
   }
 
-  .credit:hover,
-  .credit:focus-visible {
-    text-decoration-color: currentColor;
+  .credit:is(:hover, :focus-visible) {
+    text-decoration-thickness: 2px;
   }
 
   /* VICTORIA Models: todo en em, así el tamaño lo pone quien lo usa */
@@ -385,11 +416,16 @@
   }
 
   /* En la cabecera: placa gris perla, discreta, de arriba abajo del menú */
-  /* Fondo gris de la web: letra blanca y un punto más gruesa, y el dorado más claro, para que se lean bien */
+  /* Fondo gris de la web: letra blanca, un punto más gruesa y nunca menor de 17 px.
+     El dorado, más claro y solo en letra grande (24 px o más). */
   .on-slate {
-    --color-gold: #fdebb0;
+    --color-gold: #ffefb8;
     background: var(--color-slate);
     color: var(--color-white-pure);
+    font-weight: 500;
+  }
+
+  .on-slate .t-quote {
     font-weight: 500;
   }
 
@@ -676,7 +712,7 @@
       min-height: 0;
       margin: 0;
       padding-inline: max(20px, calc((100% - 1320px) / 2));
-      --color-gold: #fdebb0;
+      --color-gold: #ffefb8;
       background: var(--color-slate);
       color: var(--color-white-pure);
       font-weight: 500;
