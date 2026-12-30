@@ -3,12 +3,16 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 import { modelGroups } from "@/lib/content/models";
 
+/** De cuatro en cuatro o de tres en tres: lo que deje las filas completas. Si no hay forma, según cuántos sean. */
+function columns(count: number) {
+  if (count % 4 === 0) return "md:grid-cols-4";
+  if (count % 3 === 0 || count <= 6) return "md:grid-cols-3";
+  return "md:grid-cols-3 lg:grid-cols-4";
+}
+
 /** Mujeres y hombres, cada grupo en su cuadrícula: el retrato, el nombre debajo y nada más. */
 export async function ModelsGrid({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "models.groups" });
-  // De tres en tres mientras las filas salgan completas o sean pocos; si no, de cuatro en cuatro.
-  const threes = modelGroups.every(({ models }) => models.length <= 6 || models.length % 3 === 0);
-  const columns = threes ? "" : "lg:grid-cols-4";
 
   return (
     <div className="wrap pb-24 lg:pb-36 space-y-24 lg:space-y-36">
@@ -17,7 +21,7 @@ export async function ModelsGrid({ locale }: { locale: Locale }) {
           <h2 id={id} className="rubric">
             {t(id)}
           </h2>
-          <ul className={`grid grid-cols-2 md:grid-cols-3 gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${columns}`}>
+          <ul className={`grid grid-cols-2 gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${columns(models.length)}`}>
             {models.map(({ id: model, name, photo }) => (
               <li key={model}>
                 <figure className="group">
