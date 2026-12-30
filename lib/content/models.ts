@@ -19,7 +19,7 @@ const list: Model[] = [
   { id: "daniela-soares", name: "Daniela Soares", group: "women", photo: "/modelos/daniela-soares.webp" },
   { id: "helena-yasady", name: "Helena Yasady", group: "women", photo: "/modelos/helena-yasady.webp" },
   { id: "imanni-da-silva", name: "Imanni da Silva", group: "women", photo: "/modelos/imanni-da-silva.webp" },
-  { id: "jorginan-mambo", name: "Jorginan Mambo", group: "women", photo: "/modelos/jorginan-mambo.webp" },
+  { id: "jorgina-mambo", name: "Jorgina Mambo", group: "women", photo: "/modelos/jorgina-mambo.webp" },
   { id: "tatiana-francisco", name: "Tatiana Francisco", group: "women", photo: "/modelos/tatiana-francisco.webp" },
   { id: "jair-traca", name: "Jair Traça", group: "men", photo: "/modelos/jair-traca.webp" },
   { id: "manuel-delgado", name: "Manuel Delgado", group: "men", photo: "/modelos/manuel-delgado.webp" },
