@@ -6,8 +6,9 @@ import { modelGroups } from "@/lib/content/models";
 /** Mujeres y hombres, cada grupo en su cuadrícula: el retrato, el nombre debajo y nada más. */
 export async function ModelsGrid({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "models.groups" });
-  // De tres en tres; en cuanto un grupo pasa de seis, de cuatro en cuatro.
-  const columns = modelGroups.some(({ models }) => models.length > 6) ? "lg:grid-cols-4" : "";
+  // De tres en tres mientras las filas salgan completas o sean pocos; si no, de cuatro en cuatro.
+  const threes = modelGroups.every(({ models }) => models.length <= 6 || models.length % 3 === 0);
+  const columns = threes ? "" : "lg:grid-cols-4";
 
   return (
     <div className="wrap pb-24 lg:pb-36 space-y-24 lg:space-y-36">
