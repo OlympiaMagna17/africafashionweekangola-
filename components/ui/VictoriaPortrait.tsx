@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-/** Retrato de Victória con marco rojo: una línea fina y aire alrededor de la foto. */
+/** Retrato de Victória con marco: el dorado de Victoria Models y, por fuera, una línea roja. */
 export function VictoriaPortrait({ alt, priority = false }: { alt: string; priority?: boolean }) {
   return (
     <Image
@@ -10,7 +10,7 @@ export function VictoriaPortrait({ alt, priority = false }: { alt: string; prior
       height={1250}
       unoptimized
       priority={priority}
-      className="w-full max-w-[530px] mx-auto border-[3px] border-red p-2.5 lg:p-3.5"
+      className="w-full max-w-[530px] mx-auto border-[13px] lg:border-[17px] border-gold outline-[3px] -outline-offset-[3px] outline-red"
     />
   );
 }
