@@ -222,7 +222,7 @@
   .gold-frame::before {
     z-index: 0;
     inset: var(--gap);
-    box-shadow: 0 0 calc(var(--gap) * 1.2) calc(var(--gap) * 0.6) #fdc92f;
+    box-shadow: 0 0 calc(var(--gap) * 1.1) calc(var(--gap) * 0.45) #f7c53a;
     animation: gold-breathe 5s ease-in-out infinite;
   }
 
@@ -260,7 +260,7 @@
   @keyframes gold-breathe {
     0%,
     100% {
-      opacity: 0.12;
+      opacity: 0.05;
     }
     50% {
       opacity: 1;
