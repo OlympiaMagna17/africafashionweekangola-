@@ -25,21 +25,31 @@ function Flag({ code, className }: { code: string; className: string }) {
   );
 }
 
+/** Título y explicación, centrados, encima de cada lista. */
 function SectionTitle({ title, text }: { title: string; text: string }) {
   return (
-    <div className="grid lg:grid-cols-2 gap-y-6 lg:gap-x-[72px] items-end mb-12 lg:mb-16">
+    <div className="text-center mb-12 lg:mb-16">
       <h2 className="display t-title">{title}</h2>
-      <p className="text-lg lg:text-xl leading-relaxed">{text}</p>
+      <p className="text-lg lg:text-xl leading-relaxed mt-4 lg:mt-5">{text}</p>
     </div>
   );
 }
 
-/** Los confirmados; mientras no haya ninguno, lo que se pase como `empty`. */
-function PartnerList({ list, empty }: { list: Partner[]; empty: ReactNode }) {
-  const confirmed = list.filter((partner) => partner.name);
-  if (confirmed.length === 0) return <>{empty}</>;
+/** Una fila del panel, como las de Patrocinadores: lo grande a la izquierda y su texto a la derecha. */
+function PanelRow({ children }: { children: ReactNode }) {
   return (
-    <ul className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <li className="grid lg:grid-cols-12 gap-y-6 lg:gap-x-16 items-center not-first:border-t-4 not-first:border-red px-6 sm:px-10 lg:px-16 py-14 lg:py-20">
+      {children}
+    </li>
+  );
+}
+
+/** Los confirmados, debajo del texto de su fila. Sin ninguno, no ocupa nada. */
+function PartnerList({ list }: { list: Partner[] }) {
+  const confirmed = list.filter((partner) => partner.name);
+  if (confirmed.length === 0) return null;
+  return (
+    <ul className="lg:col-span-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-6 lg:mt-10">
       {confirmed.map((partner) => (
         <SponsorCard key={partner.id} sponsor={partner} />
       ))}
@@ -47,53 +57,53 @@ function PartnerList({ list, empty }: { list: Partner[]; empty: ReactNode }) {
   );
 }
 
+/** Misma composición que la página de Patrocinadores. */
 export async function PartnershipsContent({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "partnerships" });
+  const noSupport = !institutionalSupport.some((partner) => partner.name);
 
   return (
     <>
-      <section className="band on-slate">
-        <div className="wrap">
-          <SectionTitle title={t("sections.partners.label")} text={t("sections.partners.description")} />
-          <PartnerList
-            list={partners}
-            empty={
-              <Link
-                href="/contacto"
-                locale={locale}
-                className="display block border-y border-gold py-12 lg:py-20 text-center italic text-gold t-title hover:bg-gold hover:text-ink transition-colors duration-300"
-              >
-                {t("sections.partners.placeholder")}
-              </Link>
-            }
-          />
-        </div>
-      </section>
-
       <section className="band bg-white-pure">
         <div className="wrap">
-          <SectionTitle title={t("sections.institutional.label")} text={t("sections.institutional.description")} />
-          <PartnerList
-            list={institutionalSupport}
-            empty={
-              <p className="display italic t-sub border-y border-gold py-10 text-center">
-                {t("sections.institutional.emptyText")}
-              </p>
-            }
-          />
+          <p className="text-center mb-14 lg:mb-20">
+            <Link
+              href="/contacto"
+              locale={locale}
+              className="display t-title italic inline-block text-red underline decoration-transparent decoration-1 underline-offset-[0.3em] hover:decoration-gold transition-colors duration-300"
+            >
+              {t("sections.partners.placeholder")}
+            </Link>
+          </p>
+          <ul className="bg-off-white border border-dark/15">
+            <PanelRow>
+              <h2 className="display t-title lg:col-span-6">{t("sections.partners.label")}</h2>
+              <p className="text-lg lg:text-xl leading-relaxed lg:col-span-6">{t("sections.partners.description")}</p>
+              <PartnerList list={partners} />
+            </PanelRow>
+            <PanelRow>
+              <h2 className="display t-title lg:col-span-6">{t("sections.institutional.label")}</h2>
+              <div className="lg:col-span-6">
+                <p className="text-lg lg:text-xl leading-relaxed">{t("sections.institutional.description")}</p>
+                {noSupport && <p className="display italic t-sub mt-4">{t("sections.institutional.emptyText")}</p>}
+              </div>
+              <PartnerList list={institutionalSupport} />
+            </PanelRow>
+            <PanelRow>
+              <div className="lg:col-span-6">
+                <Flag code="ao" className="w-full max-w-[400px] h-auto" />
+              </div>
+              <div className="lg:col-span-6">
+                <p className="text-lg lg:text-xl">{t("sections.hostCountry.label")}</p>
+                <p className="display t-page text-red leading-none mt-2">{t("sections.hostCountry.name")}</p>
+              </div>
+            </PanelRow>
+          </ul>
         </div>
       </section>
 
       <section className="band">
         <div className="wrap">
-          <p className="rubric">{t("sections.hostCountry.label")}</p>
-          <p className="flex items-center gap-6 lg:gap-12 mb-20 lg:mb-28">
-            <span className="display text-red t-page leading-none">
-              {t("sections.hostCountry.name")}
-            </span>
-            <Flag code="ao" className="w-[clamp(60px,9vw,128px)] h-auto" />
-          </p>
-
           <SectionTitle title={t("sections.countries.label")} text={t("sections.countries.description")} />
           <ul className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 lg:gap-x-10 border-t border-dark/20">
             {africanCountries.map(({ id }) => (
@@ -106,13 +116,14 @@ export async function PartnershipsContent({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <section className="band bg-gold text-ink">
+      <section className="band bg-white-pure">
         <div className="wrap">
           <SectionTitle title={t("sections.specialGuests.label")} text={t("sections.specialGuests.description")} />
-          <ul className="grid lg:grid-cols-2 lg:gap-x-[72px]">
+          {/* Los países en una columna y las organizaciones en la otra */}
+          <ul className="grid lg:grid-flow-col lg:grid-rows-3 lg:auto-cols-fr lg:gap-x-[72px]">
             {specialGuests.map(({ id, flag, type }) => (
-              <li key={id} className="flex items-center gap-5 py-5 border-b border-ink/40">
-                {flag && <Flag code={id} className="w-14 lg:w-16 h-auto" />}
+              <li key={id} className="flex items-center gap-5 min-h-[88px] py-5 border-b border-dark/20">
+                {flag ? <Flag code={id} className="w-14 lg:w-16 h-auto" /> : <span className="w-14 lg:w-16 shrink-0" />}
                 <span className="display t-sub">{t(`guests.${id}`)}</span>
                 {type === "organization" && (
                   <span className="ml-auto text-base">{t("sections.hostCountry.organization")}</span>
