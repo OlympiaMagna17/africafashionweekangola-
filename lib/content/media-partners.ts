@@ -21,7 +21,7 @@ export interface MediaPartner {
   instagram?: string;
 }
 
-// Solo medios que hayan aceptado, en el orden en que salen. Primero los digitales, con Platina Line la primera; la televisión, detrás.
+// Solo medios que hayan aceptado, en el orden en que salen. Primero los digitales, con Platina Line la primera; detrás, las televisiones, con TPA la primera.
 export const mediaPartners: MediaPartner[] = [
   {
     id: "platina-line",
@@ -75,6 +75,15 @@ export const mediaPartners: MediaPartner[] = [
     logo: { src: "/media-partners/figuras-negocios.webp", width: 600, height: 600, compact: true },
   },
   {
+    id: "tpa",
+    name: "TPA",
+    space: "tv",
+    kind: { pt: "Televisão Pública de Angola", en: "Angola's public television", fr: "Télévision publique d'Angola" },
+    logo: { src: "/media-partners/tpa.webp", width: 900, height: 374, compact: true },
+    url: "https://tpaonline.ao/",
+    instagram: "tpaonline",
+  },
+  {
     // Logo y redes, los de su web oficial (31-dic-2026). El Instagram zapaminhatvmz es el de Moçambique.
     id: "zap",
     name: "ZAP",
@@ -83,5 +92,15 @@ export const mediaPartners: MediaPartner[] = [
     logo: { src: "/media-partners/zap.svg", width: 138, height: 73, compact: true },
     url: "https://www.zap.co.ao/",
     instagram: "zapaminhatv",
+  },
+  {
+    // redegirassol.com no responde (31-dic-2026): mientras, el portal de noticias del grupo, que enlaza este Instagram.
+    id: "tv-girassol",
+    name: "TV Girassol",
+    space: "tv",
+    kind: { pt: "Canal de televisão", en: "Television channel", fr: "Chaîne de télévision" },
+    logo: { src: "/media-partners/tv-girassol.webp", width: 647, height: 654, compact: true },
+    url: "https://www.giranoticias.com/",
+    instagram: "redegirassolangola",
   },
 ];
