@@ -5,7 +5,7 @@ import { CoverRotator } from "@/components/ui/CoverRotator";
 
 export async function Hero({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "hero" });
-  // «27 a 30» en una línea, el mes en la otra y el año, última palabra, en rojo.
+  // «29 e 30» en una línea, el mes en la otra y el año, última palabra, en rojo.
   const dates = t("dates").split(" ");
   const year = dates.pop();
   const lastDay = dates.findLastIndex((word) => /^\d/.test(word)) + 1;

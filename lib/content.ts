@@ -3,7 +3,7 @@ export const homeContent = {
     logo: "AFWA",
     title: "África Fashion Week Angola",
     theme: "AFROFUTURISMO",
-    dates: "27 A 30 DE JANEIRO 2027",
+    dates: "29 E 30 DE JANEIRO 2027",
     location: "Luanda, Angola",
   },
 
@@ -11,7 +11,7 @@ export const homeContent = {
     label: "Apresentação",
     title: "Uma Celebração do Futuro Africano",
     paragraphs: [
-      "O África Fashion Week Angola (AFWA) é um evento que decorrerá na Província de Luanda, Angola, de 27 a 30 de Janeiro de 2027. Sob o tema «Afrofuturismo», a nossa missão é estabelecer o AFWA como uma plataforma global que celebra a moda africana e os talentos excepcionalmente criativos dos designers do continente.",
+      "O África Fashion Week Angola (AFWA) é um evento que decorrerá na Província de Luanda, Angola, a 29 e 30 de Janeiro de 2027. Sob o tema «Afrofuturismo», a nossa missão é estabelecer o AFWA como uma plataforma global que celebra a moda africana e os talentos excepcionalmente criativos dos designers do continente.",
       "Comprometemo-nos a ser pioneiros num empreendimento transformador que evidencia o espírito vibrante de África através da moda. O nosso objectivo é demonstrar a força cultural africana, encantando o público com desfiles, exposições imersivas e um programa abrangente de desenvolvimento empresarial.",
     ],
   },

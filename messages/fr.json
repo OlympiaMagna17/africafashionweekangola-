@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Africa Fashion Week Angola 2027 (AFWA) | Luanda",
-    "description": "AFWA 2027, la semaine de la mode africaine à Luanda, en Angola, du 27 au 30 janvier : défilés de créateurs d'Afrique et du monde sur le thème « Afrofuturisme »."
+    "description": "AFWA 2027, la semaine de la mode africaine à Luanda, en Angola, les 29 et 30 janvier : défilés de créateurs d'Afrique et du monde sur le thème « Afrofuturisme »."
   },
   "nav": {
     "home": "Accueil",
@@ -21,8 +21,8 @@
     "logo": "AFWA",
     "title": "Africa Fashion Week Angola",
     "theme": "Afrofuturisme",
-    "dates": "27 au 30 janvier 2027",
-    "datesInText": "du 27 au 30 janvier 2027",
+    "dates": "29 et 30 janvier 2027",
+    "datesInText": "les 29 et 30 janvier 2027",
     "location": "Luanda, Angola",
     "pause": "Arrêter les couvertures",
     "play": "Reprendre les couvertures"
@@ -30,7 +30,7 @@
   "apresentacao": {
     "label": "Présentation",
     "title": "Une Célébration de l'Avenir Africain",
-    "paragraph1": "L'Africa Fashion Week Angola (AFWA) est un événement qui se tiendra dans la province de Luanda, en Angola, du 27 au 30 janvier 2027. Autour du thème « Afrofuturisme », notre mission est d'établir l'AFWA comme une plateforme mondiale célébrant la mode africaine et les talents exceptionnellement créatifs des designers d'Afrique et du monde entier.",
+    "paragraph1": "L'Africa Fashion Week Angola (AFWA) est un événement qui se tiendra dans la province de Luanda, en Angola, les 29 et 30 janvier 2027. Autour du thème « Afrofuturisme », notre mission est d'établir l'AFWA comme une plateforme mondiale célébrant la mode africaine et les talents exceptionnellement créatifs des designers d'Afrique et du monde entier.",
     "paragraph2": "Nous nous engageons à être pionniers d'une entreprise transformatrice qui met en valeur l'esprit vibrant de l'Afrique à travers la mode. Notre objectif est de démontrer la force culturelle africaine, en enchantant le public avec des défilés, des expositions immersives et un programme complet de développement commercial."
   },
   "missao": {
@@ -100,7 +100,7 @@
   },
   "models": {
     "pageTitle": "Mannequins | Africa Fashion Week Angola",
-    "pageDescription": "Découvrez les femmes et les hommes qui défilent à l'Africa Fashion Week Angola 2027 (AFWA), à Luanda, du 27 au 30 janvier.",
+    "pageDescription": "Découvrez les femmes et les hommes qui défilent à l'Africa Fashion Week Angola 2027 (AFWA), à Luanda, les 29 et 30 janvier.",
     "hero": {
       "label": "AFWA 2027",
       "title": "Mannequins",
@@ -122,7 +122,7 @@
   },
   "sponsors": {
     "pageTitle": "Sponsors | Africa Fashion Week Angola",
-    "pageDescription": "Devenez sponsor de l'AFWA 2027 à Luanda, du 27 au 30 janvier : une scène pour les marques qui croient au pouvoir de la mode africaine.",
+    "pageDescription": "Devenez sponsor de l'AFWA 2027 à Luanda, les 29 et 30 janvier : une scène pour les marques qui croient au pouvoir de la mode africaine.",
     "hero": {
       "label": "AFWA 2027",
       "title": "Sponsors",
@@ -158,7 +158,7 @@
   },
   "media": {
     "pageTitle": "Partenaires médias | Africa Fashion Week Angola",
-    "pageDescription": "Les médias qui suivent l'AFWA 2027 à Luanda, du 27 au 30 janvier : télévision, radio, presse et numérique.",
+    "pageDescription": "Les médias qui suivent l'AFWA 2027 à Luanda, les 29 et 30 janvier : télévision, radio, presse et numérique.",
     "hero": {
       "label": "AFWA 2027",
       "title": "Partenaires médias",
