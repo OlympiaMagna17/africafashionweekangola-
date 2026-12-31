@@ -71,6 +71,11 @@ export const partners: Partner[] = [
       url: "https://janicesouza.com",
     },
   },
+  {
+    id: "simba-sons-eventos",
+    name: "Simba Sons & Eventos",
+    image: "/parcerias/simba-sons-eventos.webp",
+  },
 ];
 
 // 5 slots para Apoios Institucionais

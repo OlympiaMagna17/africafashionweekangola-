@@ -3,15 +3,24 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 import { modelGroups } from "@/lib/content/models";
 
-/** De cinco, cuatro o tres en fondo: lo que deje las filas completas o, al menos, ninguna foto sola. */
+// Siempre cinco en ordenador, tres en tableta y dos en móvil, para que las fotos no cambien de
+// tamaño según van llegando: con el cartel completo, 30 mujeres son seis filas y 20 hombres, cuatro.
+// Si en la última fila queda una sola, va al centro.
+const alone = {
+  mobile: "max-md:[&>li:last-child]:col-span-2 max-md:[&>li:last-child]:mx-auto max-md:[&>li:last-child]:w-[calc(50%-0.5rem)]",
+  tablet: "md:max-lg:[&>li:last-child]:col-start-2",
+  desktop: "lg:[&>li:last-child]:col-start-3",
+};
+
 function columns(count: number) {
-  if (count % 5 === 0 || count % 12 === 1) {
-    // En tableta van de tres en tres; si sobra una, al centro.
-    return `md:grid-cols-3 lg:grid-cols-5 ${count % 3 === 1 ? "md:max-lg:[&>li:last-child]:col-start-2" : ""}`;
-  }
-  if (count % 4 === 0 || count % 3 === 1) return "md:grid-cols-4";
-  if (count % 3 === 0 || count <= 6) return "md:grid-cols-3";
-  return "md:grid-cols-3 lg:grid-cols-4";
+  return [
+    "grid-cols-2 md:grid-cols-3 lg:grid-cols-5",
+    count % 2 === 1 && alone.mobile,
+    count % 3 === 1 && alone.tablet,
+    count % 5 === 1 && alone.desktop,
+  ]
+    .filter(Boolean)
+    .join(" ");
 }
 
 /** Mujeres y hombres, cada grupo en su cuadrícula: el retrato, el nombre debajo y nada más. */
@@ -25,12 +34,9 @@ export async function ModelsGrid({ locale }: { locale: Locale }) {
           <h2 id={id} className="rubric">
             {t(id)}
           </h2>
-          <ul className={`grid grid-cols-2 gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${columns(models.length)}`}>
+          <ul className={`grid gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${columns(models.length)}`}>
             {models.map(({ id: model, name, photo }) => (
-              <li
-                key={model}
-                className="max-md:last:odd:col-span-2 max-md:last:odd:mx-auto max-md:last:odd:w-[calc(50%-0.5rem)]"
-              >
+              <li key={model}>
                 <figure className="group">
                   <Image
                     src={photo}
