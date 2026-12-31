@@ -12,8 +12,8 @@ export interface MediaPartner {
   space: (typeof spaces)[number];
   /** Cómo se presenta: canal de televisión, emisora, revista digital… */
   kind: Localized;
-  /** Logo entero, sin márgenes; mientras no llegue, el recuadro lleva el nombre. Si va sobre un color, transparente y con su color en background: llena el recuadro. */
-  logo?: { src: string; width: number; height: number; background?: string };
+  /** Logo entero, sin márgenes; mientras no llegue, el recuadro lleva el nombre. Si va sobre un color, transparente y con su color en background: llena el recuadro. Con compact, más pequeño: para los logos altos, que si no pesan más que los demás. */
+  logo?: { src: string; width: number; height: number; background?: string; compact?: boolean };
   /** Lo que hace por el evento, en una línea; si aún no se sabe, se deja sin poner. */
   contribution?: Localized;
   url?: string;
@@ -21,7 +21,7 @@ export interface MediaPartner {
   instagram?: string;
 }
 
-// Solo medios que hayan aceptado, en el orden en que salen.
+// Solo medios que hayan aceptado, en el orden en que salen. Primero los digitales, con Platina Line la primera; la televisión, detrás.
 export const mediaPartners: MediaPartner[] = [
   {
     id: "platina-line",
@@ -65,5 +65,15 @@ export const mediaPartners: MediaPartner[] = [
     space: "digital",
     kind: { pt: "Mídia digital", en: "Digital media", fr: "Média numérique" },
     instagram: "elegance.angola",
+  },
+  {
+    // Logo y redes, los de su web oficial (31-dic-2026). El Instagram zapaminhatvmz es el de Moçambique.
+    id: "zap",
+    name: "ZAP",
+    space: "tv",
+    kind: { pt: "Televisão por satélite", en: "Satellite television", fr: "Télévision par satellite" },
+    logo: { src: "/media-partners/zap.svg", width: 138, height: 73, compact: true },
+    url: "https://www.zap.co.ao/",
+    instagram: "zapaminhatv",
   },
 ];
