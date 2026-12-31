@@ -6,31 +6,44 @@ import { InviteStrip } from "@/components/ui/InviteStrip";
 import { Scene } from "@/components/ui/Scene";
 import { Link } from "@/lib/i18n/navigation";
 
-/** Un medio: su logo, qué es, el nombre, lo que hace por el evento y su web. */
+/** Un medio: su logo, qué es, el nombre, lo que hace por el evento y dónde seguirlo. */
 function MediaScene({ partner, locale }: { partner: MediaPartner; locale: Locale }) {
-  const { name, kind, logo, contribution, url } = partner;
+  const { name, kind, logo, contribution, url, instagram } = partner;
+  const links = [
+    url && { href: url, text: url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "") },
+    instagram && { href: `https://www.instagram.com/${instagram}/`, text: `@${instagram}` },
+  ].filter((link) => !!link);
+
   return (
     <Scene
-      background={logo.background}
+      background={logo?.background}
       figure={
-        <Image
-          src={logo.src}
-          alt=""
-          width={logo.width}
-          height={logo.height}
-          unoptimized
-          className={`w-full max-w-[460px] max-h-60 h-auto object-contain ${logo.background ? "" : "mix-blend-multiply"}`}
-        />
+        logo ? (
+          <Image
+            src={logo.src}
+            alt=""
+            width={logo.width}
+            height={logo.height}
+            unoptimized
+            className={`w-full max-w-[460px] max-h-60 h-auto object-contain ${logo.background ? "" : "mix-blend-multiply"}`}
+          />
+        ) : (
+          <p aria-hidden="true" className="display italic t-title text-center lg:py-8">
+            {name}
+          </p>
+        )
       }
     >
       <p className="text-lg lg:text-xl">{kind[locale]}</p>
       <h2 className="display t-title mt-2">{name}</h2>
       {contribution && <p className="text-lg lg:text-xl leading-relaxed mt-4">{contribution[locale]}</p>}
-      {url && (
-        <p className="mt-6">
-          <a href={url} target="_blank" rel="noopener noreferrer" className="link inline-flex items-center min-h-11">
-            {url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
-          </a>
+      {links.length > 0 && (
+        <p className="mt-6 flex flex-wrap gap-x-8">
+          {links.map(({ href, text }) => (
+            <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="link inline-flex items-center min-h-11">
+              {text}
+            </a>
+          ))}
         </p>
       )}
     </Scene>

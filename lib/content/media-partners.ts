@@ -12,15 +12,39 @@ export interface MediaPartner {
   space: (typeof spaces)[number];
   /** Cómo se presenta: canal de televisión, emisora, revista digital… */
   kind: Localized;
-  /** Logo entero, sin márgenes. Si va sobre un color, transparente y con su color en background: llena el recuadro. */
-  logo: { src: string; width: number; height: number; background?: string };
+  /** Logo entero, sin márgenes; mientras no llegue, el recuadro lleva el nombre. Si va sobre un color, transparente y con su color en background: llena el recuadro. */
+  logo?: { src: string; width: number; height: number; background?: string };
   /** Lo que hace por el evento, en una línea; si aún no se sabe, se deja sin poner. */
   contribution?: Localized;
   url?: string;
+  /** Usuario de Instagram, sin la arroba. */
+  instagram?: string;
 }
 
 // Solo medios que hayan aceptado, en el orden en que salen.
 export const mediaPartners: MediaPartner[] = [
+  {
+    id: "platina-line",
+    name: "Platina Line",
+    space: "digital",
+    kind: { pt: "Portal digital", en: "Online portal", fr: "Portail en ligne" },
+    logo: { src: "/media-partners/platina-line.webp", width: 1098, height: 141 },
+    url: "https://platinaline.com/",
+    instagram: "platinaline",
+  },
+  {
+    id: "radar-kianda",
+    name: "Radar Kianda",
+    space: "digital",
+    kind: {
+      pt: "Portal de informação e entretenimento",
+      en: "News and entertainment portal",
+      fr: "Portail d'information et de divertissement",
+    },
+    logo: { src: "/media-partners/radar-kianda.svg", width: 91, height: 26 },
+    url: "https://radarkianda.com/",
+    instagram: "radarkianda",
+  },
   {
     id: "chocolate-lifestyle",
     name: "Chocolate Lifestyle",
@@ -32,5 +56,14 @@ export const mediaPartners: MediaPartner[] = [
     },
     logo: { src: "/media-partners/chocolate-lifestyle-branco.webp", width: 824, height: 216, background: "#0B0E0E" },
     url: "https://chocolate.co.ao/",
+    instagram: "chocolate.lifestyle.oficial",
+  },
+  {
+    // Sin web: el dominio que daban en Facebook, eleganceangola.com, no está registrado (31-dic-2026).
+    id: "elegance-angola",
+    name: "Elegance Angola",
+    space: "digital",
+    kind: { pt: "Mídia digital", en: "Digital media", fr: "Média numérique" },
+    instagram: "elegance.angola",
   },
 ];
