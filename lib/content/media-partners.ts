@@ -67,6 +67,14 @@ export const mediaPartners: MediaPartner[] = [
     instagram: "elegance.angola",
   },
   {
+    // Sin web: el dominio que nos dieron, figurasenegocios.co.ao, no existe en internet (31-dic-2026).
+    id: "figuras-negocios",
+    name: "Figuras & Negócios",
+    space: "digital",
+    kind: { pt: "Mídia digital", en: "Digital media", fr: "Média numérique" },
+    logo: { src: "/media-partners/figuras-negocios.webp", width: 600, height: 600, compact: true },
+  },
+  {
     // Logo y redes, los de su web oficial (31-dic-2026). El Instagram zapaminhatvmz es el de Moçambique.
     id: "zap",
     name: "ZAP",

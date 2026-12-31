@@ -25,7 +25,7 @@ function MediaScene({ partner, locale }: { partner: MediaPartner; locale: Locale
             width={logo.width}
             height={logo.height}
             unoptimized
-            className={`w-full ${logo.compact ? "max-w-[min(66%,300px)]" : "max-w-[460px]"} max-h-60 h-auto object-contain ${logo.background ? "" : "mix-blend-multiply"}`}
+            className={`w-full ${logo.compact ? "max-w-[min(66%,300px)] max-h-48" : "max-w-[460px] max-h-60"} h-auto object-contain ${logo.background ? "" : "mix-blend-multiply"}`}
           />
         ) : (
           <p aria-hidden="true" className="display italic t-title text-center lg:py-8">
