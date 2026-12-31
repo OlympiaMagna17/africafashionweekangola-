@@ -35,9 +35,4 @@ export const sponsors: Sponsor[] = [
       fr: "Affiches et supports graphiques de l'AFWA 2027",
     },
   },
-  {
-    id: "hl-rent-a-car",
-    name: "H&L Rent-a-Car",
-    logo: { src: "/patrocinadores/hl-rent-a-car.webp", width: 962, height: 474 },
-  },
 ];

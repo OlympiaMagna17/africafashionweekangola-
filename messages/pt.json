@@ -10,6 +10,7 @@
     "models": "Modelos",
     "beauty": "Beleza e música",
     "sponsors": "Patrocinadores",
+    "media": "Mídia",
     "partnerships": "Parcerias",
     "contact": "Contacto",
     "back": "Voltar",
@@ -150,9 +151,46 @@
         "hotels": "Hotelaria & Hospitalidade",
         "textile": "Indústria Têxtil",
         "cosmetics": "Cosméticos & Beleza",
-        "technology": "Tecnologia & Media",
+        "technology": "Tecnologia & Mídia",
         "luxury": "Luxo & Lifestyle"
       }
+    }
+  },
+  "media": {
+    "pageTitle": "Mídia Partners | Africa Fashion Week Angola",
+    "pageDescription": "Os meios de comunicação que acompanham o AFWA 2027, em Luanda, de 27 a 30 de janeiro: televisão, rádio, imprensa e digital.",
+    "hero": {
+      "label": "AFWA 2027",
+      "title": "Mídia Partners",
+      "subtitle": "As vozes, os ecrãs e as páginas que contam o AFWA"
+    },
+    "invitation": "Há histórias que só se contam da primeira fila. Guardámos um lugar para o seu meio.",
+    "spaces": {
+      "tv": {
+        "figure": "O seu logótipo aqui",
+        "name": "Televisão",
+        "text": "Os desfiles em imagem e movimento."
+      },
+      "radio": {
+        "figure": "A sua marca neste espaço",
+        "name": "Rádio",
+        "text": "As vozes de quem cria, do estúdio para todo o país."
+      },
+      "press": {
+        "figure": "O seu título nesta página",
+        "name": "Imprensa e revistas",
+        "text": "As coleções contadas com tempo, em palavras e fotografia."
+      },
+      "digital": {
+        "figure": "O seu portal em destaque",
+        "name": "Digital",
+        "text": "Cada momento, partilhado com o mundo."
+      }
+    },
+    "intro": "O nosso obrigado a quem leva cada desfile para lá da passarela e dá a conhecer ao mundo o <event>Africa Fashion Week Angola 2027</event>.",
+    "invite": {
+      "title": "Junte-se ao AFWA 2027",
+      "cta": "Seja Mídia Partner"
     }
   },
   "partnerships": {

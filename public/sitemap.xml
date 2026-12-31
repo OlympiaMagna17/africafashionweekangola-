@@ -126,7 +126,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://africafashionweekangola.com/en/patrocinadores"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://africafashionweekangola.com/fr/patrocinadores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://africafashionweekangola.com/pt/patrocinadores"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -136,7 +136,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://africafashionweekangola.com/en/patrocinadores"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://africafashionweekangola.com/fr/patrocinadores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://africafashionweekangola.com/pt/patrocinadores"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -146,7 +146,37 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://africafashionweekangola.com/en/patrocinadores"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://africafashionweekangola.com/fr/patrocinadores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://africafashionweekangola.com/pt/patrocinadores"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://africafashionweekangola.com/pt/media-partners</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://africafashionweekangola.com/pt/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africafashionweekangola.com/en/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africafashionweekangola.com/fr/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africafashionweekangola.com/pt/media-partners"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://africafashionweekangola.com/en/media-partners</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://africafashionweekangola.com/pt/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africafashionweekangola.com/en/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africafashionweekangola.com/fr/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africafashionweekangola.com/pt/media-partners"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://africafashionweekangola.com/fr/media-partners</loc>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://africafashionweekangola.com/pt/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://africafashionweekangola.com/en/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://africafashionweekangola.com/fr/media-partners"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://africafashionweekangola.com/pt/media-partners"/>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

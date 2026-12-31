@@ -36,10 +36,11 @@ function SectionTitle({ title, text }: { title: string; text: string }) {
 
 /** Una marca confirmada: su logo, a qué grupo pertenece, el nombre y, si tiene ficha, lo que aporta. */
 function PartnerScene({ partner, label, locale }: { partner: Partner; label: string; locale: Locale }) {
-  const { name, image, profile } = partner;
+  const { name, image, wide, profile } = partner;
+  const size = wide ? "w-full max-w-[440px] mix-blend-multiply brightness-[1.02]" : "w-40 lg:w-60";
   return (
     <Scene
-      figure={image && <Image src={image} alt="" width={240} height={240} unoptimized className="w-40 lg:w-60 h-auto" />}
+      figure={image && <Image src={image} alt="" width={240} height={240} unoptimized className={`h-auto ${size}`} />}
     >
       <p className="text-lg lg:text-xl">{label}</p>
       <h2 className="display t-title mt-2">{name}</h2>

@@ -5,6 +5,8 @@ export interface Partner {
   name?: string;
   country?: string;
   image?: string;
+  /** Logo apaisado, sobre blanco: ocupa más ancho y el blanco se funde con el recuadro. */
+  wide?: boolean;
   /** Con ficha propia: qué hace, qué aporta al evento y su web. */
   profile?: { role: Localized; contribution: Localized; url: string };
 }
@@ -70,6 +72,12 @@ export const partners: Partner[] = [
       },
       url: "https://janicesouza.com",
     },
+  },
+  {
+    id: "hl-rent-a-car",
+    name: "H&L Rent-a-Car",
+    image: "/parcerias/hl-rent-a-car.webp",
+    wide: true,
   },
   {
     id: "simba-sons-eventos",

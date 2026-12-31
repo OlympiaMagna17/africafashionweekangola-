@@ -12,6 +12,7 @@ const items = [
   { href: "/modelos", key: "models" },
   { href: "/beleza-e-musica", key: "beauty" },
   { href: "/patrocinadores", key: "sponsors" },
+  { href: "/media-partners", key: "media" },
   { href: "/parcerias", key: "partnerships" },
   { href: "/contacto", key: "contact" },
 ] as const;
@@ -44,14 +45,14 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 bg-off-white border-b border-dark/20">
-      <div className="wrap h-(--head) flex items-center gap-2 lg:gap-10">
+      <div className="wrap h-(--head) flex items-center gap-2 lg:gap-10 xl:max-[1359px]:gap-6">
         <VictoriaSign onLight className="sign-plate text-[21px] max-[389px]:text-[18px] max-[345px]:text-[15px] lg:text-[25px]" />
 
         <Link
           href="/"
           aria-label={t("home")}
           tabIndex={showName ? undefined : -1}
-          className={`max-lg:hidden display text-red text-[40px] font-extrabold leading-none transition-opacity duration-300 ${
+          className={`max-lg:hidden display text-red text-[40px] xl:max-[1359px]:text-[34px] font-extrabold leading-none transition-opacity duration-300 ${
             showName ? "" : "opacity-0 pointer-events-none"
           }`}
         >
@@ -59,7 +60,8 @@ export function SiteHeader() {
         </Link>
 
         <nav className="hidden xl:block ml-auto">
-          <ul className="flex items-center gap-7">
+          {/* Siete entradas: más juntas hasta que la cabecera llega a su ancho completo */}
+          <ul className="flex items-center gap-6 max-[1359px]:gap-5">
             {items.map(({ href, key }) => (
               <li key={href}>
                 <Link
