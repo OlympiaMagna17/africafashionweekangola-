@@ -11,6 +11,7 @@ const ORDER = [
   "djni",
   "alda-duarte",
   "paulo-alves",
+  "tadeu-ariclenes",
   "rui-lopes",
   "analoyd",
   "jofre-cardoso",

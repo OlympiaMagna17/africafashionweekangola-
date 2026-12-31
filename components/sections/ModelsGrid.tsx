@@ -3,8 +3,12 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n";
 import { modelGroups } from "@/lib/content/models";
 
-/** De cuatro en cuatro o de tres en tres: lo que deje las filas completas o, al menos, ninguna foto sola. */
+/** De cinco, cuatro o tres en fondo: lo que deje las filas completas o, al menos, ninguna foto sola. */
 function columns(count: number) {
+  if (count % 5 === 0 || count % 12 === 1) {
+    // En tableta van de tres en tres; si sobra una, al centro.
+    return `md:grid-cols-3 lg:grid-cols-5 ${count % 3 === 1 ? "md:max-lg:[&>li:last-child]:col-start-2" : ""}`;
+  }
   if (count % 4 === 0 || count % 3 === 1) return "md:grid-cols-4";
   if (count % 3 === 0 || count <= 6) return "md:grid-cols-3";
   return "md:grid-cols-3 lg:grid-cols-4";
@@ -23,7 +27,10 @@ export async function ModelsGrid({ locale }: { locale: Locale }) {
           </h2>
           <ul className={`grid grid-cols-2 gap-x-4 sm:gap-x-6 lg:gap-x-8 gap-y-10 lg:gap-y-20 ${columns(models.length)}`}>
             {models.map(({ id: model, name, photo }) => (
-              <li key={model}>
+              <li
+                key={model}
+                className="max-md:last:odd:col-span-2 max-md:last:odd:mx-auto max-md:last:odd:w-[calc(50%-0.5rem)]"
+              >
                 <figure className="group">
                   <Image
                     src={photo}

@@ -448,4 +448,47 @@ export const designers: Designer[] = [
       },
     },
   },
+  {
+    id: "tadeu-ariclenes",
+    name: "Tadeu Ariclenes",
+    country: { pt: "Angola", en: "Angola", fr: "Angola" },
+    role: {
+      pt: "Designer de moda e fundador da Tadeu Ariclenes Brand",
+      en: "Fashion designer and founder of Tadeu Ariclenes Brand",
+      fr: "Créateur de mode et fondateur de Tadeu Ariclenes Brand",
+    },
+    photo: "/designers/tadeu-ariclenes.webp",
+    logo: {
+      src: "/designers/logo-tadeu-ariclenes.webp",
+      width: 560,
+      height: 475,
+      alt: "Tadeu Ariclenes",
+      background: "#FFFFFF",
+    },
+    quote: {
+      pt: "«The Man Behind Women»",
+      en: "“The Man Behind Women”",
+      fr: "« The Man Behind Women »",
+    },
+    bio: {
+      pt: [
+        "Tadeu Ariclenes Chambassuco Somavie, nascido em 1998 no município do Lobito, província de Benguela, é um designer de moda, diretor criativo, empreendedor e influenciador digital angolano, reconhecido pela sua abordagem contemporânea ao luxo africano e pela capacidade de transformar a moda em expressão artística e cultural.",
+        "Fundador da Tadeu Ariclenes Brand, criada em 2016, destaca-se pela conceção de peças sofisticadas, silhuetas marcantes e narrativas visuais que unem elegância, identidade africana e modernidade. Para Tadeu, a marca representa um tributo às mulheres, inspirado pelo apoio, proteção e dedicação que sempre recebeu ao longo da sua vida, visão refletida no slogan da marca.",
+        "Apesar da sua formação em Recursos Humanos, Tadeu construiu o seu percurso de forma autodidata, movido pela paixão pela moda e pela criação. Com uma carreira de cerca de 10 anos, formações em Portugal e na África do Sul, diversas coleções lançadas e presença em várias passarelas, iniciou a sua trajetória no quintal da casa da sua avó, utilizando uma máquina de costura doméstica.",
+        "Hoje, é considerado um dos nomes emergentes da nova geração da moda angolana, levando uma visão autêntica, sofisticada e contemporânea da moda africana para o cenário internacional.",
+      ],
+      en: [
+        "Tadeu Ariclenes Chambassuco Somavie, born in 1998 in the municipality of Lobito, Benguela province, is an Angolan fashion designer, creative director, entrepreneur and digital influencer, recognised for his contemporary approach to African luxury and for his ability to turn fashion into artistic and cultural expression.",
+        "Founder of Tadeu Ariclenes Brand, created in 2016, he stands out for sophisticated pieces, striking silhouettes and visual narratives that unite elegance, African identity and modernity. For Tadeu, the brand is a tribute to women, inspired by the support, protection and dedication he has received throughout his life, a vision reflected in the brand's slogan.",
+        "Although he trained in Human Resources, Tadeu is a self-taught designer, driven by a passion for fashion and creation. With a career of around 10 years, courses in Portugal and South Africa, several collections launched and a presence on various runways, he began his journey in the backyard of his grandmother's house, using a domestic sewing machine.",
+        "Today he is considered one of the emerging names of the new generation of Angolan fashion, taking an authentic, sophisticated and contemporary vision of African fashion to the international stage.",
+      ],
+      fr: [
+        "Tadeu Ariclenes Chambassuco Somavie, né en 1998 dans la municipalité de Lobito, province de Benguela, est un créateur de mode, directeur artistique, entrepreneur et influenceur numérique angolais, reconnu pour son approche contemporaine du luxe africain et pour sa capacité à transformer la mode en expression artistique et culturelle.",
+        "Fondateur de Tadeu Ariclenes Brand, créée en 2016, il se distingue par des pièces sophistiquées, des silhouettes marquantes et des récits visuels qui unissent élégance, identité africaine et modernité. Pour Tadeu, la marque est un hommage aux femmes, inspiré par le soutien, la protection et le dévouement qu'il a toujours reçus au long de sa vie, une vision reflétée dans le slogan de la marque.",
+        "Malgré une formation en ressources humaines, Tadeu a construit son parcours en autodidacte, porté par sa passion pour la mode et la création. Avec une carrière d'une dizaine d'années, des formations au Portugal et en Afrique du Sud, plusieurs collections lancées et une présence sur de nombreux podiums, il a commencé son parcours dans la cour de la maison de sa grand-mère, avec une machine à coudre domestique.",
+        "Aujourd'hui, il est considéré comme l'un des noms émergents de la nouvelle génération de la mode angolaise, portant une vision authentique, sophistiquée et contemporaine de la mode africaine sur la scène internationale.",
+      ],
+    },
+  },
 ];
